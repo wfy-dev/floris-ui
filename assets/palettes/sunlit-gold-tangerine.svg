@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" role="img" aria-label="Sunlit Gold &amp; Tangerine Lily color palette">
+  <rect width="840" height="168" rx="16" fill="#F7F7F5" stroke="#DDD6C5" stroke-width="1.2" />
+  <text x="24" y="33" fill="#2C2421" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">Sunlit Gold &amp; Tangerine Lily</text>
+  <text x="24" y="52" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Vibrant · Energetic · Retro Pop</text>
+  <rect x="708" y="19" width="108" height="24" rx="12" fill="#C94F08" />
+  <text x="762" y="35" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">7 Swatches</text>
+  
+  <g transform="translate(24, 66)">
+    <rect width="104" height="66" rx="10" fill="#F2B818" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#F2B818</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Sunny Gold</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dominant</text>
+  </g>
+  <g transform="translate(138, 66)">
+    <rect width="104" height="66" rx="10" fill="#E86310" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#E86310</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Tangerine</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dominant</text>
+  </g>
+  <g transform="translate(252, 66)">
+    <rect width="104" height="66" rx="10" fill="#F7F7F5" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#F7F7F5</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Daisy White</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Supporting</text>
+  </g>
+  <g transform="translate(366, 66)">
+    <rect width="104" height="66" rx="10" fill="#8294DC" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#8294DC</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Periwinkle</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Supporting</text>
+  </g>
+  <g transform="translate(480, 66)">
+    <rect width="104" height="66" rx="10" fill="#698330" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#698330</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Foliage Green</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Supporting</text>
+  </g>
+  <g transform="translate(594, 66)">
+    <rect width="104" height="66" rx="10" fill="#453935" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#453935</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Speckled Umber</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Grounding</text>
+  </g>
+  <g transform="translate(708, 66)">
+    <rect width="104" height="66" rx="10" fill="#EAE4D2" stroke="#DDD6C5" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#EAE4D2</text>
+    <text x="2" y="83" fill="#2C2421" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Warm Ecru</text>
+    <text x="2" y="97" fill="#635954" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Background</text>
+  </g>
+</svg>

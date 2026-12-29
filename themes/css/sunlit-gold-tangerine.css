@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Sunlit Gold & Tangerine Lily (金阳玫瑰黄 · 橘染百合) --- */
+[data-theme="sunlit-gold-tangerine"],
+[data-theme="sunlit-gold-tangerine"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F7F5;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAE4D2;
+  --floris-surface-tint: #FFF3E8;
+  --floris-fg: #2C2421;
+  --floris-fg-muted: #635954;
+  --floris-primary: #C94F08;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #E9EEFA;
+  --floris-secondary-fg: #2F3D7A;
+  --floris-accent: #698330;
+  --floris-accent-soft: #F2B818;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD6C5;
+  --floris-ring: #E86310;
+  --floris-success: #587327;
+  --floris-warning: #C48A06;
+  --floris-danger: #C83B28;
+  --floris-swatch-sunny-gold: #F2B818;
+  --floris-swatch-tangerine: #E86310;
+  --floris-swatch-daisy-white: #F7F7F5;
+  --floris-swatch-periwinkle: #8294DC;
+  --floris-swatch-foliage-green: #698330;
+  --floris-swatch-speckled-umber: #453935;
+  --floris-swatch-warm-ecru: #EAE4D2;
+}
+
+[data-theme="sunlit-gold-tangerine"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #1A1614;
+  --floris-surface: #241F1C;
+  --floris-surface-alt: #2F2824;
+  --floris-surface-tint: #362417;
+  --floris-fg: #F7F7F5;
+  --floris-fg-muted: #B8AEA8;
+  --floris-primary: #F2B818;
+  --floris-primary-fg: #1A1614;
+  --floris-secondary: #242B47;
+  --floris-secondary-fg: #B7C4F4;
+  --floris-accent: #F27B30;
+  --floris-accent-soft: #698330;
+  --floris-accent-fg: #1A1614;
+  --floris-border: #3E3530;
+  --floris-ring: #F2B818;
+  --floris-success: #96B554;
+  --floris-warning: #F2B818;
+  --floris-danger: #EE6B58;
+  --floris-swatch-sunny-gold: #F2B818;
+  --floris-swatch-tangerine: #E86310;
+  --floris-swatch-daisy-white: #F7F7F5;
+  --floris-swatch-periwinkle: #8294DC;
+  --floris-swatch-foliage-green: #698330;
+  --floris-swatch-speckled-umber: #453935;
+  --floris-swatch-warm-ecru: #EAE4D2;
+}
+

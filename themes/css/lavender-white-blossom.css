@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Lavender & White Blossom (紫罗兰 · 纯白花瓣) --- */
+[data-theme="lavender-white-blossom"],
+[data-theme="lavender-white-blossom"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #FAF8F4;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #F1EFE8;
+  --floris-surface-tint: #F2EEF8;
+  --floris-fg: #2E261F;
+  --floris-fg-muted: #65635B;
+  --floris-primary: #6E5A94;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #E9EFE4;
+  --floris-secondary-fg: #384621;
+  --floris-accent: #687A38;
+  --floris-accent-soft: #A692C6;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DFDDD4;
+  --floris-ring: #A692C6;
+  --floris-success: #587338;
+  --floris-warning: #AE892C;
+  --floris-danger: #B34B54;
+  --floris-swatch-lavender-violet: #A692C6;
+  --floris-swatch-pure-white: #FAF8F4;
+  --floris-swatch-sage-celadon: #8C9384;
+  --floris-swatch-celadon-green: #A8B89C;
+  --floris-swatch-warm-olive: #D4C992;
+  --floris-swatch-leaf-green: #687A38;
+  --floris-swatch-twig-brown: #43372B;
+}
+
+[data-theme="lavender-white-blossom"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #19171B;
+  --floris-surface: #232026;
+  --floris-surface-alt: #2C2930;
+  --floris-surface-tint: #2B2538;
+  --floris-fg: #FAF8F4;
+  --floris-fg-muted: #B4B1BA;
+  --floris-primary: #B8A5D8;
+  --floris-primary-fg: #19171B;
+  --floris-secondary: #2A3327;
+  --floris-secondary-fg: #C2D1B7;
+  --floris-accent: #D4C992;
+  --floris-accent-soft: #687A38;
+  --floris-accent-fg: #19171B;
+  --floris-border: #3A3640;
+  --floris-ring: #B8A5D8;
+  --floris-success: #8EB066;
+  --floris-warning: #D4C992;
+  --floris-danger: #DE7A82;
+  --floris-swatch-lavender-violet: #A692C6;
+  --floris-swatch-pure-white: #FAF8F4;
+  --floris-swatch-sage-celadon: #8C9384;
+  --floris-swatch-celadon-green: #A8B89C;
+  --floris-swatch-warm-olive: #D4C992;
+  --floris-swatch-leaf-green: #687A38;
+  --floris-swatch-twig-brown: #43372B;
+}
+

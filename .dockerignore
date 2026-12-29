@@ -1,0 +1,13 @@
+# Never include reference raster images or git metadata in Docker builds
+*.webp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.psd
+source-images/
+references/
+.git
+.github
+node_modules
+*.log

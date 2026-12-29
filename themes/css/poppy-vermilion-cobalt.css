@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Poppy Vermilion & Cobalt Blue (虞美人红 · 钴蓝) --- */
+[data-theme="poppy-vermilion-cobalt"],
+[data-theme="poppy-vermilion-cobalt"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #FAF7EE;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #F1ECE0;
+  --floris-surface-tint: #FDF0EB;
+  --floris-fg: #101E1A;
+  --floris-fg-muted: #4B5753;
+  --floris-primary: #1D3E6B;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FCE7DF;
+  --floris-secondary-fg: #8F230E;
+  --floris-accent: #C42F12;
+  --floris-accent-soft: #E29882;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD6C7;
+  --floris-ring: #1D3E6B;
+  --floris-success: #4E6B20;
+  --floris-warning: #C7580C;
+  --floris-danger: #C42F12;
+  --floris-swatch-poppy-vermilion: #D93616;
+  --floris-swatch-vibrant-tangerine: #E86315;
+  --floris-swatch-petal-ivory: #FAF7EE;
+  --floris-swatch-cobalt-blue: #1D3E6B;
+  --floris-swatch-soft-coral: #E29882;
+  --floris-swatch-stem-olive: #657D29;
+  --floris-swatch-dark-emerald: #101E1A;
+}
+
+[data-theme="poppy-vermilion-cobalt"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #101A17;
+  --floris-surface: #172420;
+  --floris-surface-alt: #20302B;
+  --floris-surface-tint: #2B1F1B;
+  --floris-fg: #FAF7EE;
+  --floris-fg-muted: #A8B5B0;
+  --floris-primary: #F07549;
+  --floris-primary-fg: #101A17;
+  --floris-secondary: #1A304F;
+  --floris-secondary-fg: #BDD4F5;
+  --floris-accent: #E86315;
+  --floris-accent-soft: #657D29;
+  --floris-accent-fg: #101A17;
+  --floris-border: #2D3F39;
+  --floris-ring: #F07549;
+  --floris-success: #96B552;
+  --floris-warning: #F29A4B;
+  --floris-danger: #F26449;
+  --floris-swatch-poppy-vermilion: #D93616;
+  --floris-swatch-vibrant-tangerine: #E86315;
+  --floris-swatch-petal-ivory: #FAF7EE;
+  --floris-swatch-cobalt-blue: #1D3E6B;
+  --floris-swatch-soft-coral: #E29882;
+  --floris-swatch-stem-olive: #657D29;
+  --floris-swatch-dark-emerald: #101E1A;
+}
+

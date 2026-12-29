@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Coastal Sailboat & Seafoam (深海青蓝 · 海雾青绿) --- */
+[data-theme="coastal-sailboat-seafoam"],
+[data-theme="coastal-sailboat-seafoam"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F3F2EC;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #E8E5DC;
+  --floris-surface-tint: #E6F2F1;
+  --floris-fg: #16272B;
+  --floris-fg-muted: #4D5E63;
+  --floris-primary: #1A6470;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #DCECE9;
+  --floris-secondary-fg: #14444C;
+  --floris-accent: #5E3328;
+  --floris-accent-soft: #5F9991;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D4D3C9;
+  --floris-ring: #1A6470;
+  --floris-success: #2B7A68;
+  --floris-warning: #9E7432;
+  --floris-danger: #A83B2E;
+  --floris-swatch-deep-teal: #1A6470;
+  --floris-swatch-slate-blue: #3E688A;
+  --floris-swatch-seafoam-aqua: #5F9991;
+  --floris-swatch-impasto-cream: #E8E4D8;
+  --floris-swatch-mist-blue-gray: #8FA2A9;
+  --floris-swatch-wet-sand: #8A7C67;
+  --floris-swatch-hull-umber: #5E3328;
+}
+
+[data-theme="coastal-sailboat-seafoam"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #111A1D;
+  --floris-surface: #182428;
+  --floris-surface-alt: #213136;
+  --floris-surface-tint: #1B3033;
+  --floris-fg: #EEF1EE;
+  --floris-fg-muted: #9FB1B5;
+  --floris-primary: #6EC2B7;
+  --floris-primary-fg: #0F1B1D;
+  --floris-secondary: #1D3947;
+  --floris-secondary-fg: #B4D7EB;
+  --floris-accent: #D69F7E;
+  --floris-accent-soft: #3E688A;
+  --floris-accent-fg: #111A1D;
+  --floris-border: #2B3E44;
+  --floris-ring: #6EC2B7;
+  --floris-success: #6EC2B7;
+  --floris-warning: #DFB062;
+  --floris-danger: #E57568;
+  --floris-swatch-deep-teal: #1A6470;
+  --floris-swatch-slate-blue: #3E688A;
+  --floris-swatch-seafoam-aqua: #5F9991;
+  --floris-swatch-impasto-cream: #E8E4D8;
+  --floris-swatch-mist-blue-gray: #8FA2A9;
+  --floris-swatch-wet-sand: #8A7C67;
+  --floris-swatch-hull-umber: #5E3328;
+}
+

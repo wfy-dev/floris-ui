@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Golden Trumpet & Plumbago (明艳金黄 · 蓝雪浅蓝) --- */
+[data-theme="golden-trumpet-plumbago"],
+[data-theme="golden-trumpet-plumbago"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F6F6F3;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #ECECE6;
+  --floris-surface-tint: #EEF0FA;
+  --floris-fg: #151414;
+  --floris-fg-muted: #565759;
+  --floris-primary: #3A5263;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FFF3BF;
+  --floris-secondary-fg: #4A3800;
+  --floris-accent: #5D3F31;
+  --floris-accent-soft: #8391DC;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D8D9D5;
+  --floris-ring: #466275;
+  --floris-success: #3A7858;
+  --floris-warning: #A88000;
+  --floris-danger: #B83D32;
+  --floris-swatch-golden-yellow: #F8C60C;
+  --floris-swatch-periwinkle-blue: #8391DC;
+  --floris-swatch-denim-slate: #466275;
+  --floris-swatch-brushed-pewter: #A59E94;
+  --floris-swatch-mahogany-brown: #5D3F31;
+  --floris-swatch-mist-gray: #C5C8C7;
+  --floris-swatch-glazed-black: #151414;
+}
+
+[data-theme="golden-trumpet-plumbago"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #141416;
+  --floris-surface: #1E1E22;
+  --floris-surface-alt: #28292E;
+  --floris-surface-tint: #252736;
+  --floris-fg: #F5F5F2;
+  --floris-fg-muted: #AEAFB5;
+  --floris-primary: #F8C60C;
+  --floris-primary-fg: #141416;
+  --floris-secondary: #262C47;
+  --floris-secondary-fg: #C5CEFA;
+  --floris-accent: #99A6EB;
+  --floris-accent-soft: #466275;
+  --floris-accent-fg: #141416;
+  --floris-border: #36373E;
+  --floris-ring: #F8C60C;
+  --floris-success: #75C299;
+  --floris-warning: #F8C60C;
+  --floris-danger: #EB7065;
+  --floris-swatch-golden-yellow: #F8C60C;
+  --floris-swatch-periwinkle-blue: #8391DC;
+  --floris-swatch-denim-slate: #466275;
+  --floris-swatch-brushed-pewter: #A59E94;
+  --floris-swatch-mahogany-brown: #5D3F31;
+  --floris-swatch-mist-gray: #C5C8C7;
+  --floris-swatch-glazed-black: #151414;
+}
+

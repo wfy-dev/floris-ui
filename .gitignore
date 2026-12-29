@@ -1,0 +1,50 @@
+# =============================================================================
+# Floris UI — .gitignore
+# =============================================================================
+# IMPORTANT: Reference / inspiration raster images placed in this workspace
+# MUST NEVER be committed to the open-source repository.
+# Only original vector SVGs inside assets/palettes/ are tracked.
+# =============================================================================
+
+# Reference & source raster images (never publish third-party photos)
+*.webp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.heic
+*.avif
+*.psd
+*.raw
+source-images/
+references/
+inspiration/
+
+# Allow only intentionally committed project assets if ever needed
+# !assets/brand/*.png
+
+# Dependencies & build caches
+node_modules/
+.npm
+.pnpm-store/
+.yarn/
+.cache/
+.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Logs & local env
+*.log
+.env
+.env.local

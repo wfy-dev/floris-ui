@@ -1,0 +1,34 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Tailwind CSS v4 @theme Integration
+ * Usage:
+ *   @import "tailwindcss";
+ *   @import "./themes/css/floris-themes.css";
+ *   @import "./themes/tailwind/floris-v4.css";
+ * ============================================================================ */
+
+@theme inline {
+  --color-background: var(--floris-bg);
+  --color-surface: var(--floris-surface);
+  --color-surface-alt: var(--floris-surface-alt);
+  --color-surface-tint: var(--floris-surface-tint);
+  --color-foreground: var(--floris-fg);
+  --color-muted-foreground: var(--floris-fg-muted);
+
+  --color-primary: var(--floris-primary);
+  --color-primary-foreground: var(--floris-primary-fg);
+  --color-secondary: var(--floris-secondary);
+  --color-secondary-foreground: var(--floris-secondary-fg);
+  --color-accent: var(--floris-accent);
+  --color-accent-soft: var(--floris-accent-soft);
+  --color-accent-foreground: var(--floris-accent-fg);
+
+  --color-border: var(--floris-border);
+  --color-ring: var(--floris-ring);
+  --color-success: var(--floris-success);
+  --color-warning: var(--floris-warning);
+  --color-destructive: var(--floris-danger);
+
+  --font-serif: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}

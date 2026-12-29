@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- A Thousand Li of Rivers (千里江山 · 青绿古金) --- */
+[data-theme="thousand-li-rivers"],
+[data-theme="thousand-li-rivers"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F4F0E2;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAE3CE;
+  --floris-surface-tint: #E5F4F1;
+  --floris-fg: #21211C;
+  --floris-fg-muted: #58574E;
+  --floris-primary: #09739C;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #D9EFE8;
+  --floris-secondary-fg: #14523E;
+  --floris-accent: #8A6436;
+  --floris-accent-soft: #2CA87E;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D9D0B8;
+  --floris-ring: #0B91C4;
+  --floris-success: #1F7A5B;
+  --floris-warning: #9E772B;
+  --floris-danger: #B84435;
+  --floris-swatch-azurite-blue: #0B91C4;
+  --floris-swatch-malachite-green: #2CA87E;
+  --floris-swatch-aged-silk-gold: #C5A05B;
+  --floris-swatch-moss-olive: #728B45;
+  --floris-swatch-ochre-umber: #8A6436;
+  --floris-swatch-turquoise-cyan: #1B9FA0;
+  --floris-swatch-pine-smoke-ink: #21211C;
+}
+
+[data-theme="thousand-li-rivers"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #151816;
+  --floris-surface: #1D221F;
+  --floris-surface-alt: #262D29;
+  --floris-surface-tint: #162C2B;
+  --floris-fg: #F3EFE2;
+  --floris-fg-muted: #AAB3AC;
+  --floris-primary: #3FC4B8;
+  --floris-primary-fg: #101A19;
+  --floris-secondary: #1B3A35;
+  --floris-secondary-fg: #9BE5D4;
+  --floris-accent: #D9B56F;
+  --floris-accent-soft: #0B91C4;
+  --floris-accent-fg: #151816;
+  --floris-border: #313B36;
+  --floris-ring: #3FC4B8;
+  --floris-success: #5CD1A5;
+  --floris-warning: #E3BF71;
+  --floris-danger: #E57566;
+  --floris-swatch-azurite-blue: #0B91C4;
+  --floris-swatch-malachite-green: #2CA87E;
+  --floris-swatch-aged-silk-gold: #C5A05B;
+  --floris-swatch-moss-olive: #728B45;
+  --floris-swatch-ochre-umber: #8A6436;
+  --floris-swatch-turquoise-cyan: #1B9FA0;
+  --floris-swatch-pine-smoke-ink: #21211C;
+}
+

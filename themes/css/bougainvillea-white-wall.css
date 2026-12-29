@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Bougainvillea & White Wall (绛红三角梅 · 宣纸白) --- */
+[data-theme="bougainvillea-white-wall"],
+[data-theme="bougainvillea-white-wall"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F4F1EB;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAE5DC;
+  --floris-surface-tint: #FAEBF0;
+  --floris-fg: #262523;
+  --floris-fg-muted: #565654;
+  --floris-primary: #B02756;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #F7DFE7;
+  --floris-secondary-fg: #6E1735;
+  --floris-accent: #BD5A60;
+  --floris-accent-soft: #D8638C;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D9D4C9;
+  --floris-ring: #C23062;
+  --floris-success: #3E7A5B;
+  --floris-warning: #B57B2A;
+  --floris-danger: #B8333D;
+  --floris-swatch-bougainvillea-magenta: #C23062;
+  --floris-swatch-rose-pink: #D8638C;
+  --floris-swatch-xuan-white: #EFECE5;
+  --floris-swatch-tile-gray: #565654;
+  --floris-swatch-charcoal-ink: #2B2A28;
+  --floris-swatch-stone-moss-gray: #8B8579;
+  --floris-swatch-terracotta-red: #BD5A60;
+}
+
+[data-theme="bougainvillea-white-wall"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #191817;
+  --floris-surface: #232120;
+  --floris-surface-alt: #2E2B29;
+  --floris-surface-tint: #361E27;
+  --floris-fg: #EFECE5;
+  --floris-fg-muted: #B3AEA6;
+  --floris-primary: #EB789F;
+  --floris-primary-fg: #191817;
+  --floris-secondary: #452030;
+  --floris-secondary-fg: #F9C6D7;
+  --floris-accent: #E07980;
+  --floris-accent-soft: #C23062;
+  --floris-accent-fg: #191817;
+  --floris-border: #3B3734;
+  --floris-ring: #EB789F;
+  --floris-success: #7BC29D;
+  --floris-warning: #E0AA5B;
+  --floris-danger: #EE707A;
+  --floris-swatch-bougainvillea-magenta: #C23062;
+  --floris-swatch-rose-pink: #D8638C;
+  --floris-swatch-xuan-white: #EFECE5;
+  --floris-swatch-tile-gray: #565654;
+  --floris-swatch-charcoal-ink: #2B2A28;
+  --floris-swatch-stone-moss-gray: #8B8579;
+  --floris-swatch-terracotta-red: #BD5A60;
+}
+

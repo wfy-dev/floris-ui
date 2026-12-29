@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Antique Gold & Rust Rose (锈红玫瑰 · 古董鎏金) --- */
+[data-theme="antique-gold-rust-rose"],
+[data-theme="antique-gold-rust-rose"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F1E8;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #ECE3D5;
+  --floris-surface-tint: #E6F3F2;
+  --floris-fg: #2B1D16;
+  --floris-fg-muted: #63534A;
+  --floris-primary: #9C3D22;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #DFEEEB;
+  --floris-secondary-fg: #165450;
+  --floris-accent: #1E7A75;
+  --floris-accent-soft: #C58E2B;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD1C0;
+  --floris-ring: #9C3D22;
+  --floris-success: #227A74;
+  --floris-warning: #9E6E16;
+  --floris-danger: #A6331E;
+  --floris-swatch-rust-rose: #9C3D22;
+  --floris-swatch-antique-gold: #C58E2B;
+  --floris-swatch-auburn-rust: #74311E;
+  --floris-swatch-warm-peach: #DFB38A;
+  --floris-swatch-slate-teal: #3F5B67;
+  --floris-swatch-turquoise-gem: #289690;
+  --floris-swatch-dark-umber: #2B1D16;
+}
+
+[data-theme="antique-gold-rust-rose"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #1A1310;
+  --floris-surface: #241B17;
+  --floris-surface-alt: #30241E;
+  --floris-surface-tint: #162C2B;
+  --floris-fg: #F5EDE3;
+  --floris-fg-muted: #B8A89E;
+  --floris-primary: #E0A948;
+  --floris-primary-fg: #1A1310;
+  --floris-secondary: #1B3A3B;
+  --floris-secondary-fg: #8EE0DB;
+  --floris-accent: #3EC2BA;
+  --floris-accent-soft: #9C3D22;
+  --floris-accent-fg: #1A1310;
+  --floris-border: #403129;
+  --floris-ring: #E0A948;
+  --floris-success: #4FC7BF;
+  --floris-warning: #E5B355;
+  --floris-danger: #E56D55;
+  --floris-swatch-rust-rose: #9C3D22;
+  --floris-swatch-antique-gold: #C58E2B;
+  --floris-swatch-auburn-rust: #74311E;
+  --floris-swatch-warm-peach: #DFB38A;
+  --floris-swatch-slate-teal: #3F5B67;
+  --floris-swatch-turquoise-gem: #289690;
+  --floris-swatch-dark-umber: #2B1D16;
+}
+

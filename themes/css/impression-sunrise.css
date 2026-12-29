@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Impression, Sunrise (印象日出 · 晨曦朱橙) --- */
+[data-theme="impression-sunrise"],
+[data-theme="impression-sunrise"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F2F3F0;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #E6E8E4;
+  --floris-surface-tint: #FDF0EB;
+  --floris-fg: #1E3140;
+  --floris-fg-muted: #536470;
+  --floris-primary: #3A5E78;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FCE5DD;
+  --floris-secondary-fg: #8F2E14;
+  --floris-accent: #CC4825;
+  --floris-accent-soft: #E0A07A;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D3D8D6;
+  --floris-ring: #426884;
+  --floris-success: #3E7A66;
+  --floris-warning: #B8762C;
+  --floris-danger: #CC4825;
+  --floris-swatch-sunrise-vermilion: #E9613D;
+  --floris-swatch-misty-cerulean: #638BA7;
+  --floris-swatch-dawn-apricot: #E0A07A;
+  --floris-swatch-harbor-slate: #426884;
+  --floris-swatch-sea-mist-gray: #94A9A4;
+  --floris-swatch-hazy-beige: #C0AB92;
+  --floris-swatch-boat-silhouette: #1E3140;
+}
+
+[data-theme="impression-sunrise"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #131C24;
+  --floris-surface: #1B2732;
+  --floris-surface-alt: #243442;
+  --floris-surface-tint: #2E221F;
+  --floris-fg: #EFF2F0;
+  --floris-fg-muted: #9FB0BD;
+  --floris-primary: #F07B5B;
+  --floris-primary-fg: #131C24;
+  --floris-secondary: #233B4E;
+  --floris-secondary-fg: #BBD6EA;
+  --floris-accent: #E0A07A;
+  --floris-accent-soft: #638BA7;
+  --floris-accent-fg: #131C24;
+  --floris-border: #2E4050;
+  --floris-ring: #F07B5B;
+  --floris-success: #75BA9F;
+  --floris-warning: #E5AA63;
+  --floris-danger: #F27457;
+  --floris-swatch-sunrise-vermilion: #E9613D;
+  --floris-swatch-misty-cerulean: #638BA7;
+  --floris-swatch-dawn-apricot: #E0A07A;
+  --floris-swatch-harbor-slate: #426884;
+  --floris-swatch-sea-mist-gray: #94A9A4;
+  --floris-swatch-hazy-beige: #C0AB92;
+  --floris-swatch-boat-silhouette: #1E3140;
+}
+

@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Golden Sunflowers & Warm Earth (金盏向阳黄 · 暖棕) --- */
+[data-theme="golden-sunflowers-earth"],
+[data-theme="golden-sunflowers-earth"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F5F4EE;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #ECEADF;
+  --floris-surface-tint: #FBF3E0;
+  --floris-fg: #1D1C1D;
+  --floris-fg-muted: #5B5751;
+  --floris-primary: #855219;
+  --floris-primary-fg: #FFFDF8;
+  --floris-secondary: #F8E5B8;
+  --floris-secondary-fg: #451508;
+  --floris-accent: #451508;
+  --floris-accent-soft: #E89E14;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD9CC;
+  --floris-ring: #E89E14;
+  --floris-success: #586E2B;
+  --floris-warning: #C47D0B;
+  --floris-danger: #A8331E;
+  --floris-swatch-golden-yellow: #E89E14;
+  --floris-swatch-dark-chocolate: #451508;
+  --floris-swatch-amber-ochre: #855219;
+  --floris-swatch-olive-bud: #697835;
+  --floris-swatch-ivory-cream: #F5F4EE;
+  --floris-swatch-sage-gray: #939B93;
+  --floris-swatch-dark-charcoal: #1D1C1D;
+}
+
+[data-theme="golden-sunflowers-earth"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #181615;
+  --floris-surface: #221F1D;
+  --floris-surface-alt: #2C2825;
+  --floris-surface-tint: #33281A;
+  --floris-fg: #F5F4EE;
+  --floris-fg-muted: #B4AEA5;
+  --floris-primary: #E89E14;
+  --floris-primary-fg: #181615;
+  --floris-secondary: #3B2817;
+  --floris-secondary-fg: #F5CF7E;
+  --floris-accent: #D88930;
+  --floris-accent-soft: #697835;
+  --floris-accent-fg: #181615;
+  --floris-border: #3A342E;
+  --floris-ring: #E89E14;
+  --floris-success: #94AC59;
+  --floris-warning: #F0B43B;
+  --floris-danger: #E06B52;
+  --floris-swatch-golden-yellow: #E89E14;
+  --floris-swatch-dark-chocolate: #451508;
+  --floris-swatch-amber-ochre: #855219;
+  --floris-swatch-olive-bud: #697835;
+  --floris-swatch-ivory-cream: #F5F4EE;
+  --floris-swatch-sage-gray: #939B93;
+  --floris-swatch-dark-charcoal: #1D1C1D;
+}
+

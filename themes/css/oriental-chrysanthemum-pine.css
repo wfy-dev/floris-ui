@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Oriental Chrysanthemum & Pine (翠龙菊绿 · 冬青赤红) --- */
+[data-theme="oriental-chrysanthemum-pine"],
+[data-theme="oriental-chrysanthemum-pine"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F6F8EF;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #ECEEE2;
+  --floris-surface-tint: #EDF5DF;
+  --floris-fg: #241B17;
+  --floris-fg-muted: #5E564E;
+  --floris-primary: #2B5421;
+  --floris-primary-fg: #F6F8EF;
+  --floris-secondary: #E5F1CC;
+  --floris-secondary-fg: #213E1A;
+  --floris-accent: #C8221B;
+  --floris-accent-soft: #D2E89F;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D8D6C8;
+  --floris-ring: #2B5421;
+  --floris-success: #2B5421;
+  --floris-warning: #B8551E;
+  --floris-danger: #C8221B;
+  --floris-swatch-chrysanthemum-green: #D2E89F;
+  --floris-swatch-winterberry-red: #C8221B;
+  --floris-swatch-pine-green: #2B5421;
+  --floris-swatch-chrysanthemum-white: #F6F8EF;
+  --floris-swatch-rosewood-black: #241B17;
+  --floris-swatch-warm-taupe: #9E8C76;
+  --floris-swatch-ochre-amber: #B8551E;
+}
+
+[data-theme="oriental-chrysanthemum-pine"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #181411;
+  --floris-surface: #221C18;
+  --floris-surface-alt: #2C2520;
+  --floris-surface-tint: #1E291C;
+  --floris-fg: #F6F8EF;
+  --floris-fg-muted: #B7B0A6;
+  --floris-primary: #D2E89F;
+  --floris-primary-fg: #181411;
+  --floris-secondary: #1F361A;
+  --floris-secondary-fg: #D2E89F;
+  --floris-accent: #E34B44;
+  --floris-accent-soft: #B8551E;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #3B322B;
+  --floris-ring: #D2E89F;
+  --floris-success: #8BC374;
+  --floris-warning: #DE8049;
+  --floris-danger: #EB5852;
+  --floris-swatch-chrysanthemum-green: #D2E89F;
+  --floris-swatch-winterberry-red: #C8221B;
+  --floris-swatch-pine-green: #2B5421;
+  --floris-swatch-chrysanthemum-white: #F6F8EF;
+  --floris-swatch-rosewood-black: #241B17;
+  --floris-swatch-warm-taupe: #9E8C76;
+  --floris-swatch-ochre-amber: #B8551E;
+}
+

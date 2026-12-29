@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Clematis & Cobalt Blue (暮紫铁线莲 · 钴蓝) --- */
+[data-theme="clematis-cobalt-blue"],
+[data-theme="clematis-cobalt-blue"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F4F3F6;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAE8EE;
+  --floris-surface-tint: #F4EEF8;
+  --floris-fg: #1D1422;
+  --floris-fg-muted: #585261;
+  --floris-primary: #4A195A;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #E8EBF8;
+  --floris-secondary-fg: #1341A4;
+  --floris-accent: #1341A4;
+  --floris-accent-soft: #9477A8;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D8D6DE;
+  --floris-ring: #4A195A;
+  --floris-success: #337A5B;
+  --floris-warning: #A88618;
+  --floris-danger: #8F1E2C;
+  --floris-swatch-plum-violet: #4A195A;
+  --floris-swatch-burgundy-wine: #58111A;
+  --floris-swatch-cobalt-blue: #1341A4;
+  --floris-swatch-butter-yellow: #ECCD61;
+  --floris-swatch-lilac-mist: #9477A8;
+  --floris-swatch-slate-blue: #8A9FA9;
+  --floris-swatch-mist-gray: #C4C7C8;
+}
+
+[data-theme="clematis-cobalt-blue"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #141018;
+  --floris-surface: #1E1824;
+  --floris-surface-alt: #282030;
+  --floris-surface-tint: #251B2E;
+  --floris-fg: #F3F1F6;
+  --floris-fg-muted: #B3ACBD;
+  --floris-primary: #ECCD61;
+  --floris-primary-fg: #141018;
+  --floris-secondary: #301E3D;
+  --floris-secondary-fg: #DFC7F0;
+  --floris-accent: #8FAFF5;
+  --floris-accent-soft: #9477A8;
+  --floris-accent-fg: #141018;
+  --floris-border: #3A3045;
+  --floris-ring: #ECCD61;
+  --floris-success: #72C29D;
+  --floris-warning: #ECCD61;
+  --floris-danger: #EB6B7A;
+  --floris-swatch-plum-violet: #4A195A;
+  --floris-swatch-burgundy-wine: #58111A;
+  --floris-swatch-cobalt-blue: #1341A4;
+  --floris-swatch-butter-yellow: #ECCD61;
+  --floris-swatch-lilac-mist: #9477A8;
+  --floris-swatch-slate-blue: #8A9FA9;
+  --floris-swatch-mist-gray: #C4C7C8;
+}
+

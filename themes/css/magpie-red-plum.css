@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Magpie & Red Plum (朱砂梅红 · 焦墨) --- */
+[data-theme="magpie-red-plum"],
+[data-theme="magpie-red-plum"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F4F0E4;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAE4D5;
+  --floris-surface-tint: #FBECE8;
+  --floris-fg: #23211E;
+  --floris-fg-muted: #5E5B55;
+  --floris-primary: #B83324;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #F6DFD8;
+  --floris-secondary-fg: #751E15;
+  --floris-accent: #996D2A;
+  --floris-accent-soft: #E36F56;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DCD5C5;
+  --floris-ring: #C93B2B;
+  --floris-success: #3E7553;
+  --floris-warning: #B37E29;
+  --floris-danger: #B83324;
+  --floris-swatch-cinnabar-red: #C93B2B;
+  --floris-swatch-coral-vermilion: #E36F56;
+  --floris-swatch-mist-blush: #F1CFC4;
+  --floris-swatch-xuan-paper: #F4F0E4;
+  --floris-swatch-charcoal-ink: #23211E;
+  --floris-swatch-ink-wash-gray: #6B6862;
+  --floris-swatch-stamen-ochre: #C7954B;
+}
+
+[data-theme="magpie-red-plum"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #181614;
+  --floris-surface: #221F1C;
+  --floris-surface-alt: #2D2925;
+  --floris-surface-tint: #36211E;
+  --floris-fg: #F4F0E4;
+  --floris-fg-muted: #B5AFA5;
+  --floris-primary: #F07F68;
+  --floris-primary-fg: #181614;
+  --floris-secondary: #45221D;
+  --floris-secondary-fg: #FAD0C7;
+  --floris-accent: #DDA95B;
+  --floris-accent-soft: #C93B2B;
+  --floris-accent-fg: #181614;
+  --floris-border: #3B3630;
+  --floris-ring: #F07F68;
+  --floris-success: #79B890;
+  --floris-warning: #E5B45C;
+  --floris-danger: #F26F61;
+  --floris-swatch-cinnabar-red: #C93B2B;
+  --floris-swatch-coral-vermilion: #E36F56;
+  --floris-swatch-mist-blush: #F1CFC4;
+  --floris-swatch-xuan-paper: #F4F0E4;
+  --floris-swatch-charcoal-ink: #23211E;
+  --floris-swatch-ink-wash-gray: #6B6862;
+  --floris-swatch-stamen-ochre: #C7954B;
+}
+

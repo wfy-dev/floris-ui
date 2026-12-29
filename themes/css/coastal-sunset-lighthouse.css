@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Coastal Sunset & Lighthouse (落日珊瑚 · 碧海青蓝) --- */
+[data-theme="coastal-sunset-lighthouse"],
+[data-theme="coastal-sunset-lighthouse"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F2E9;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EFE7DA;
+  --floris-surface-tint: #FEF0E8;
+  --floris-fg: #2C1E1A;
+  --floris-fg-muted: #63534E;
+  --floris-primary: #2F767F;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FDE7DA;
+  --floris-secondary-fg: #8A3314;
+  --floris-accent: #CC4338;
+  --floris-accent-soft: #F48C59;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DFD6C7;
+  --floris-ring: #49959E;
+  --floris-success: #2F7D63;
+  --floris-warning: #BA7E18;
+  --floris-danger: #CC4338;
+  --floris-swatch-sunset-coral: #F48C59;
+  --floris-swatch-golden-glow: #FCE28B;
+  --floris-swatch-crimson-rose: #E85A4F;
+  --floris-swatch-coastal-teal: #49959E;
+  --floris-swatch-twilight-mauve: #8E7BA3;
+  --floris-swatch-cream-white: #F5EFE4;
+  --floris-swatch-cliff-umber: #4A332D;
+}
+
+[data-theme="coastal-sunset-lighthouse"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #1B1514;
+  --floris-surface: #251D1B;
+  --floris-surface-alt: #302624;
+  --floris-surface-tint: #202E30;
+  --floris-fg: #F5EFE4;
+  --floris-fg-muted: #B8ABA6;
+  --floris-primary: #F49A6E;
+  --floris-primary-fg: #1B1514;
+  --floris-secondary: #1D373B;
+  --floris-secondary-fg: #A3DDE3;
+  --floris-accent: #FCE28B;
+  --floris-accent-soft: #8E7BA3;
+  --floris-accent-fg: #1B1514;
+  --floris-border: #3E322F;
+  --floris-ring: #F49A6E;
+  --floris-success: #6BC7A6;
+  --floris-warning: #FCE28B;
+  --floris-danger: #F2746A;
+  --floris-swatch-sunset-coral: #F48C59;
+  --floris-swatch-golden-glow: #FCE28B;
+  --floris-swatch-crimson-rose: #E85A4F;
+  --floris-swatch-coastal-teal: #49959E;
+  --floris-swatch-twilight-mauve: #8E7BA3;
+  --floris-swatch-cream-white: #F5EFE4;
+  --floris-swatch-cliff-umber: #4A332D;
+}
+

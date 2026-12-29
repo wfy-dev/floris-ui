@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Blue Forest & White Egrets (深林群青 · 雾林天蓝) --- */
+[data-theme="blue-forest-egrets"],
+[data-theme="blue-forest-egrets"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F5F6F2;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #E9EFEA;
+  --floris-surface-tint: #E8F0FA;
+  --floris-fg: #16253A;
+  --floris-fg-muted: #4C5E73;
+  --floris-primary: #235296;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #DFEFE0;
+  --floris-secondary-fg: #1F4D2A;
+  --floris-accent: #3F784B;
+  --floris-accent-soft: #5F8EC9;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D3DCE4;
+  --floris-ring: #235296;
+  --floris-success: #3E7A4C;
+  --floris-warning: #9E821E;
+  --floris-danger: #B8433E;
+  --floris-swatch-deep-forest-blue: #235296;
+  --floris-swatch-misty-cerulean: #5F8EC9;
+  --floris-swatch-pale-sky-blue: #C4D7EC;
+  --floris-swatch-wetland-moss: #5F9268;
+  --floris-swatch-tender-meadow: #9CC69A;
+  --floris-swatch-egret-ivory: #F5F6F2;
+  --floris-swatch-firefly-gold: #E9D47C;
+}
+
+[data-theme="blue-forest-egrets"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #101824;
+  --floris-surface: #172233;
+  --floris-surface-alt: #1F2E45;
+  --floris-surface-tint: #182D26;
+  --floris-fg: #F5F6F2;
+  --floris-fg-muted: #9FB3C9;
+  --floris-primary: #7EAEEC;
+  --floris-primary-fg: #0F1824;
+  --floris-secondary: #1D382B;
+  --floris-secondary-fg: #A8DBA8;
+  --floris-accent: #E9D47C;
+  --floris-accent-soft: #5F8EC9;
+  --floris-accent-fg: #101824;
+  --floris-border: #2A3D59;
+  --floris-ring: #7EAEEC;
+  --floris-success: #82C78E;
+  --floris-warning: #E9D47C;
+  --floris-danger: #EB756F;
+  --floris-swatch-deep-forest-blue: #235296;
+  --floris-swatch-misty-cerulean: #5F8EC9;
+  --floris-swatch-pale-sky-blue: #C4D7EC;
+  --floris-swatch-wetland-moss: #5F9268;
+  --floris-swatch-tender-meadow: #9CC69A;
+  --floris-swatch-egret-ivory: #F5F6F2;
+  --floris-swatch-firefly-gold: #E9D47C;
+}
+

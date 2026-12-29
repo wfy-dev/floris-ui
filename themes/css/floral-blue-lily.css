@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Floral Blue & Lily (克莱因钴蓝 · 百合白) --- */
+[data-theme="floral-blue-lily"],
+[data-theme="floral-blue-lily"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F6F4EE;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EDE9DF;
+  --floris-surface-tint: #EBF0FC;
+  --floris-fg: #1F1B1E;
+  --floris-fg-muted: #59575C;
+  --floris-primary: #0F38B8;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #E3E9FA;
+  --floris-secondary-fg: #0E2B8A;
+  --floris-accent: #B73D19;
+  --floris-accent-soft: #8FA7E5;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D8D6CF;
+  --floris-ring: #0F38B8;
+  --floris-success: #2D7A56;
+  --floris-warning: #C1781A;
+  --floris-danger: #B73D19;
+  --floris-swatch-cobalt-blue: #0F38B8;
+  --floris-swatch-periwinkle: #8FA7E5;
+  --floris-swatch-lily-ivory: #F6F4EE;
+  --floris-swatch-rust-orange: #B73D19;
+  --floris-swatch-warm-ecru: #E6DCBF;
+  --floris-swatch-mist-gray: #C4C5C8;
+  --floris-swatch-dark-espresso: #1F1B1E;
+}
+
+[data-theme="floral-blue-lily"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #151418;
+  --floris-surface: #1F1D23;
+  --floris-surface-alt: #28262E;
+  --floris-surface-tint: #1E253B;
+  --floris-fg: #F6F4EE;
+  --floris-fg-muted: #B0B1B8;
+  --floris-primary: #8FA7E5;
+  --floris-primary-fg: #111626;
+  --floris-secondary: #222E52;
+  --floris-secondary-fg: #C9D6F8;
+  --floris-accent: #E66B45;
+  --floris-accent-soft: #0F38B8;
+  --floris-accent-fg: #151418;
+  --floris-border: #33313B;
+  --floris-ring: #8FA7E5;
+  --floris-success: #6AC296;
+  --floris-warning: #E8B054;
+  --floris-danger: #EB6E4A;
+  --floris-swatch-cobalt-blue: #0F38B8;
+  --floris-swatch-periwinkle: #8FA7E5;
+  --floris-swatch-lily-ivory: #F6F4EE;
+  --floris-swatch-rust-orange: #B73D19;
+  --floris-swatch-warm-ecru: #E6DCBF;
+  --floris-swatch-mist-gray: #C4C5C8;
+  --floris-swatch-dark-espresso: #1F1B1E;
+}
+

@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Blue Peony & Ink Wash (水墨青蓝 · 宣纸米) --- */
+[data-theme="blue-peony-ink-wash"],
+[data-theme="blue-peony-ink-wash"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F4F2E8;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #E8E4D3;
+  --floris-surface-tint: #EBF0F7;
+  --floris-fg: #222320;
+  --floris-fg-muted: #5B5C57;
+  --floris-primary: #2E538E;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #DDE6F2;
+  --floris-secondary-fg: #1D3761;
+  --floris-accent: #9B7C14;
+  --floris-accent-soft: #6892C5;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D4CFC0;
+  --floris-ring: #2E538E;
+  --floris-success: #3A735A;
+  --floris-warning: #A88218;
+  --floris-danger: #B5443C;
+  --floris-swatch-ultramarine-blue: #2E538E;
+  --floris-swatch-mineral-blue: #6892C5;
+  --floris-swatch-mist-blue: #B5C7DB;
+  --floris-swatch-xuan-paper: #E2DEC9;
+  --floris-swatch-ink-black: #222320;
+  --floris-swatch-ink-wash-gray: #7F807A;
+  --floris-swatch-stamen-gold: #D9B63E;
+}
+
+[data-theme="blue-peony-ink-wash"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #16181A;
+  --floris-surface: #1E2125;
+  --floris-surface-alt: #272C31;
+  --floris-surface-tint: #1F2B3D;
+  --floris-fg: #F1EFE6;
+  --floris-fg-muted: #A8ABB0;
+  --floris-primary: #7EA7DA;
+  --floris-primary-fg: #12161C;
+  --floris-secondary: #223452;
+  --floris-secondary-fg: #C5D9F2;
+  --floris-accent: #D9B63E;
+  --floris-accent-soft: #6892C5;
+  --floris-accent-fg: #16181A;
+  --floris-border: #333940;
+  --floris-ring: #7EA7DA;
+  --floris-success: #75B898;
+  --floris-warning: #E3C354;
+  --floris-danger: #E07770;
+  --floris-swatch-ultramarine-blue: #2E538E;
+  --floris-swatch-mineral-blue: #6892C5;
+  --floris-swatch-mist-blue: #B5C7DB;
+  --floris-swatch-xuan-paper: #E2DEC9;
+  --floris-swatch-ink-black: #222320;
+  --floris-swatch-ink-wash-gray: #7F807A;
+  --floris-swatch-stamen-gold: #D9B63E;
+}
+

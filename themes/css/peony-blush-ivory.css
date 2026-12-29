@@ -1,0 +1,67 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Peony Blush & Ivory (芍药粉 · 奶油白) --- */
+:root,
+[data-theme="peony-blush-ivory"],
+[data-theme="peony-blush-ivory"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F6F0;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #F3F2E8;
+  --floris-surface-tint: #F9EDF0;
+  --floris-fg: #201E1F;
+  --floris-fg-muted: #5E5653;
+  --floris-primary: #4A392E;
+  --floris-primary-fg: #FAF9F5;
+  --floris-secondary: #F1D2DA;
+  --floris-secondary-fg: #3D2A2E;
+  --floris-accent: #C96B85;
+  --floris-accent-soft: #E99CB0;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD7C9;
+  --floris-ring: #C96B85;
+  --floris-success: #4B7A58;
+  --floris-warning: #B57C2E;
+  --floris-danger: #B5454A;
+  --floris-swatch-peony-pink: #E99CB0;
+  --floris-swatch-cream-ivory: #F3F2E8;
+  --floris-swatch-soft-blush: #F1D2DA;
+  --floris-swatch-mist-gray: #C5C6C4;
+  --floris-swatch-vintage-paper: #CFC6B1;
+  --floris-swatch-walnut-brown: #4A392E;
+  --floris-swatch-dark-espresso: #201E1F;
+}
+
+:root[data-mode="dark"],
+[data-theme="peony-blush-ivory"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #1A1718;
+  --floris-surface: #231F20;
+  --floris-surface-alt: #2D2729;
+  --floris-surface-tint: #33252A;
+  --floris-fg: #F3F2E8;
+  --floris-fg-muted: #B8B2AE;
+  --floris-primary: #E99CB0;
+  --floris-primary-fg: #1A1718;
+  --floris-secondary: #3D3029;
+  --floris-secondary-fg: #F1D2DA;
+  --floris-accent: #F1D2DA;
+  --floris-accent-soft: #4A392E;
+  --floris-accent-fg: #1A1718;
+  --floris-border: #3A3335;
+  --floris-ring: #E99CB0;
+  --floris-success: #7BB88C;
+  --floris-warning: #DFAD62;
+  --floris-danger: #E07A7F;
+  --floris-swatch-peony-pink: #E99CB0;
+  --floris-swatch-cream-ivory: #F3F2E8;
+  --floris-swatch-soft-blush: #F1D2DA;
+  --floris-swatch-mist-gray: #C5C6C4;
+  --floris-swatch-vintage-paper: #CFC6B1;
+  --floris-swatch-walnut-brown: #4A392E;
+  --floris-swatch-dark-espresso: #201E1F;
+}
+

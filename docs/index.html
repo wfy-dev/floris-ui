@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="peony-blush-ivory" data-mode="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floris UI — Modern Web & Mobile Color System, Motion & AI Prompts</title>
+  <meta name="description" content="8 curated color palettes engineered into accessible Light & Dark UI/UX design tokens, 60fps motion primitives, and ready-to-use AI prompts for Web & Mobile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./floris-themes.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Hidden SVG Optical Refraction Filter for Apple-style Liquid Glass (feDisplacementMap) -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="floris-liquid-refract" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.014 0.022" numOctaves="2" seed="7" result="noise" />
+        <feGaussianBlur in="noise" stdDeviation="2.4" result="softNoise" />
+        <feDisplacementMap in="SourceGraphic" in2="softNoise" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="floris-liquid-lens" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018 0.018" numOctaves="2" seed="11" result="lensNoise" />
+        <feGaussianBlur in="lensNoise" stdDeviation="1.8" result="smoothLens" />
+        <feDisplacementMap in="SourceGraphic" in2="smoothLens" scale="26" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <!-- SVG Gooey Metaball Filter for Viscous Liquid Tab Switching -->
+      <filter id="floris-gooey">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="blur" />
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" result="goo" />
+        <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- 60fps Fluid Silk + Magnetic Constellation Particle Canvas -->
+  <canvas id="fluidCanvas" class="fluid-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-grain" aria-hidden="true"></div>
+
+  <!-- Spring-Physics Pointer Follower Aura -->
+  <div id="cursorAura" class="cursor-aura" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.5" />
+            <path d="M12 4.5C15.5 7.5 15.5 16.5 12 19.5C8.5 16.5 8.5 7.5 12 4.5Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.3" />
+            <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-name">Floris UI</span>
+        <span class="brand-badge">v1.1</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#motion" data-i18n="navMotion">Motion Lab</a>
+        <a href="#playground" data-i18n="navPlayground">Web &amp; Mobile</a>
+        <a href="#prompts" data-i18n="navPrompts">AI Prompts</a>
+        <a href="#export" data-i18n="navExport">Tokens</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="langToggle" class="icon-pill" type="button" title="Switch language">EN / 中文</button>
+        <button id="modeToggle" class="icon-pill" type="button" aria-label="Toggle dark mode">
+          <span class="mode-icon" id="modeIcon">◐</span>
+          <span id="modeLabel">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-eyebrow reveal-item" style="--delay: 0ms">
+        <span class="pulse-dot"></span>
+        <span data-i18n="heroBadge">Open-Source Web &amp; Mobile Color System · Motion · AI Prompts</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="reveal-line" style="--delay: 70ms" data-i18n="heroLine1">Color &amp; motion crafted for</span>
+        <span class="reveal-line hero-morph-wrap" style="--delay: 150ms">
+          <span id="morphWord" class="hero-italic aurora-text">Web Interfaces.</span>
+        </span>
+      </h1>
+
+      <p class="hero-subtitle reveal-item" style="--delay: 230ms" data-i18n="heroSub">
+        8 curated palettes engineered into WCAG-verified Light &amp; Dark tokens, interactive 60fps motion primitives, and copy-ready AI Prompts for Cursor, v0, Antigravity &amp; Claude.
+      </p>
+
+      <div class="hero-cta reveal-item" style="--delay: 310ms">
+        <a href="#playground" class="btn btn-primary btn-shimmer magnetic burst-btn" data-i18n="ctaExplore">Preview Mobile &amp; Web</a>
+        <a href="#prompts" class="btn btn-outline magnetic" data-i18n="ctaPrompts">Copy AI Prompt ✦</a>
+      </div>
+
+      <!-- Theme Switcher Dock (Circular View Transition Ripple) -->
+      <div class="theme-dock reveal-item" style="--delay: 380ms">
+        <div class="theme-dock-header">
+          <span class="dock-label" data-i18n="activeThemeLabel">Active Theme · Click for Ripple Transition</span>
+          <div class="dock-header-right">
+            <span class="dock-meta" id="activeThemeMeta">—</span>
+            <button class="prompt-trigger-btn" data-prompt-key="ripple-theme" type="button">✦ 提示词</button>
+          </div>
+        </div>
+        <div class="theme-pills" id="themePills" role="tablist" aria-label="Color themes"></div>
+      </div>
+    </section>
+
+    <!-- Infinite Marquee Strip -->
+    <section class="marquee-wrap" aria-label="Token highlights">
+      <div class="marquee-track" id="marqueeTrack"></div>
+    </section>
+
+    <!-- Section 1: Interactive Motion Lab -->
+    <section id="motion" class="section container scroll-reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">01 · INTERACTIVE MOTION LAB</span>
+          <h2 class="section-title" data-i18n="motionTitle">Tactile 60fps motion powered by theme tokens</h2>
+          <p class="section-desc" data-i18n="motionDesc">Drag the 3D card deck, tilt the specular card, glide across the physics dock, or trigger particle bursts.</p>
+        </div>
+      </div>
+
+      <div class="bento-motion-grid">
+        <!-- Widget 1: Draggable 3D Card Stack -->
+        <div class="stack-card-box spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-primary">Draggable 3D Stack</span>
+              <h3 data-i18n="stackTitle">Drag or flick cards to cycle</h3>
+            </div>
+            <div class="card-head-actions">
+              <button class="prompt-trigger-btn" data-prompt-key="card-stack" type="button">✦ 提示词</button>
+              <button class="btn btn-outline btn-sm" id="nextStackBtn" type="button">Next →</button>
+            </div>
+          </div>
+          <div class="card-stack" id="cardStack"></div>
+        </div>
+
+        <!-- Widget 2: 3D Layered Holo Specular Glare Card -->
+        <div class="holo-stage">
+          <div class="holo-card" id="holoCard">
+            <div class="holo-glare" id="holoGlare"></div>
+            <div class="holo-orb-glow" aria-hidden="true"></div>
+            <div class="holo-content">
+              <div class="holo-top">
+                <span class="badge badge-accent">3D Specular Tilt</span>
+                <div class="card-head-actions">
+                  <span class="holo-chip-mono" id="holoThemeTag">peony-blush</span>
+                  <button class="prompt-trigger-btn" data-prompt-key="holo-tilt" type="button">✦ 提示词</button>
+                </div>
+              </div>
+              <div class="holo-mid">
+                <h3 data-i18n="holoTitle">Layered Depth &amp; Specular Glare</h3>
+                <p data-i18n="holoDesc">Move your pointer across this surface to experience floating Z-axis typography and theme-tinted holographic sheen.</p>
+              </div>
+              <div class="holo-bottom">
+                <div class="holo-swatches" id="holoSwatches"></div>
+                <button class="btn btn-primary btn-sm burst-btn" type="button">Burst ✦</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget 3: Interactive WebGL GLSL Shader Studio (Silk / Liquid Chrome / MetaBalls) -->
+        <div class="shader-card border-beam-card">
+          <div class="shader-inner">
+            <canvas id="shaderCanvas" class="shader-canvas"></canvas>
+
+            <div class="shader-overlay-top">
+              <div class="shader-mode-pills" id="shaderModePills">
+                <button class="shader-pill active" data-smode="0" type="button">Silk Fluid</button>
+                <button class="shader-pill" data-smode="1" type="button">Liquid Chrome</button>
+                <button class="shader-pill" data-smode="2" type="button">MetaBalls</button>
+              </div>
+              <div class="shader-top-actions">
+                <button class="shader-export-btn" data-prompt-key="webgl-shader" type="button">✦ 提示词</button>
+                <button class="shader-export-btn" id="exportWallpaperBtn" type="button" title="Download current shader frame as PNG">↓ PNG</button>
+              </div>
+            </div>
+
+            <div class="shader-overlay-bottom">
+              <div>
+                <span class="shader-kicker">WEBGL GLSL · WALLPAPER &amp; HERO GENERATOR</span>
+                <strong id="shaderCaption" data-i18n="shaderCaptionDefault">同色系动态背景生成器 · 滑动鼠标搅动流体，右上角导出 PNG</strong>
+              </div>
+              <span class="shader-badge">60fps GPU</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget 4: macOS Physics Magnification Dock (All 23 Themes) -->
+        <div class="dock-card spotlight-card">
+          <div class="dock-card-head">
+            <div>
+              <span class="badge badge-soft">Physics Magnification Dock · 23 Themes</span>
+              <h3 data-i18n="dockTitle">Glide &amp; click to ripple-switch</h3>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="mac-dock" type="button">✦ 提示词</button>
+          </div>
+          <p class="dock-sub" data-i18n="dockHint">Hover icons for cosine spring scaling · Scroll horizontally for all 23 themes.</p>
+          <div class="mac-dock-wrap">
+            <div class="mac-dock" id="macDock"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Web & Mobile UI Playground -->
+    <section id="playground" class="section container scroll-reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">02 · WEB &amp; MOBILE UI/UX PREVIEW</span>
+          <h2 class="section-title" data-i18n="playgroundTitle">Redesigned Mobile App &amp; Web Interfaces</h2>
+          <p class="section-desc" data-i18n="playgroundDesc">Tap the mobile bottom bar to switch between 4 live screens, or trigger a Dynamic Island notification.</p>
+        </div>
+
+        <div class="segmented-tabs" id="templateTabs" role="tablist">
+          <div class="segmented-indicator" id="templateIndicator"></div>
+          <button class="seg-tab active" data-tab="mobile" role="tab" aria-selected="true" data-i18n="tabMobile">Mobile App</button>
+          <button class="seg-tab" data-tab="saas" role="tab" aria-selected="false" data-i18n="tabSaas">Web SaaS</button>
+          <button class="seg-tab" data-tab="editorial" role="tab" aria-selected="false" data-i18n="tabEditorial">Web Editorial</button>
+          <button class="seg-tab" data-tab="components" role="tab" aria-selected="false" data-i18n="tabComponents">Component Lab</button>
+        </div>
+      </div>
+
+      <div class="playground-stage border-beam-card">
+        <!-- Panel A: Redesigned Rich Interactive Mobile App Showcase -->
+        <div class="template-panel active" data-panel="mobile">
+          <div class="mobile-studio">
+            <!-- Left: Realistic Titanium iPhone 16 Pro Hardware + Liquid Glass OS -->
+            <div class="phone-device">
+              <div class="phone-hardware">
+                <!-- Physical Titanium Side Buttons -->
+                <span class="hw-btn hw-action" aria-hidden="true"></span>
+                <span class="hw-btn hw-vol-up" aria-hidden="true"></span>
+                <span class="hw-btn hw-vol-down" aria-hidden="true"></span>
+                <span class="hw-btn hw-power" aria-hidden="true"></span>
+
+                <div class="phone-bezel">
+                  <div class="phone-screen glass-mode-liquid" id="phoneScreen" data-radius="soft">
+                    <!-- Dynamic Depth Mesh Wallpaper so Liquid Glass refraction is unmistakably visible! -->
+                    <div class="ios-wallpaper" aria-hidden="true">
+                      <span class="wp-orb wp-orb-1"></span>
+                      <span class="wp-orb wp-orb-2"></span>
+                      <span class="wp-orb wp-orb-3"></span>
+                      <span class="wp-grid-lines"></span>
+                    </div>
+
+                    <!-- Draggable Liquid Glass Refraction Droplet Lens -->
+                    <div class="liquid-lens-handle" id="liquidLens" title="Drag this Liquid Glass droplet across the screen!">
+                      <span>◎</span>
+                    </div>
+
+                    <!-- Status Bar + Interactive Dynamic Island -->
+                  <div class="ios-statusbar">
+                    <span class="ios-time">9:41</span>
+                    <div class="dynamic-island" id="dynamicIsland">
+                      <span class="island-dot"></span>
+                      <span class="island-text" id="islandText">Theme Synced</span>
+                    </div>
+                    <span class="ios-icons" aria-hidden="true">
+                      <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2.5" height="4" rx="0.8"/><rect x="3.8" y="4" width="2.5" height="6" rx="0.8"/><rect x="7.6" y="2" width="2.5" height="8" rx="0.8"/><rect x="11.4" y="0" width="2.5" height="10" rx="0.8"/></svg>
+                      <svg width="18" height="10" viewBox="0 0 20 10" fill="none"><rect x="0.7" y="0.7" width="16" height="8.6" rx="2.2" stroke="currentColor" stroke-width="1.2"/><rect x="2.4" y="2.4" width="11.5" height="5.2" rx="1" fill="currentColor"/><rect x="17.8" y="3.2" width="1.6" height="3.6" rx="0.6" fill="currentColor"/></svg>
+                    </span>
+                  </div>
+
+                  <!-- Scrollable 4-Screen Viewport -->
+                  <div class="ios-screens">
+                    <!-- Mobile Screen 1: Interactive Home (Search + Filter + Clickable Sheet + FAB) -->
+                    <div class="ios-screen active" data-mscreen="home">
+                      <div class="m-top-row">
+                        <div>
+                          <span class="m-sub">FLORIS MOBILE · INTERACTIVE</span>
+                          <h4 class="m-h1" id="mobileThemeTitle">Peony Blush</h4>
+                        </div>
+                        <button class="m-avatar burst-btn" id="mNotifyBtn" type="button" title="Trigger Dynamic Island">🔔</button>
+                      </div>
+
+                      <div class="m-search-box">
+                        <span>⌕</span>
+                        <input type="text" id="mSearchInput" placeholder="Search cards (e.g. Dark, Motion)..." />
+                      </div>
+
+                      <div class="m-hero-banner" id="mHeroBanner">
+                        <div class="m-banner-top">
+                          <span class="m-pill-light">Active Palette</span>
+                          <span class="m-banner-score" id="mobileContrastValue">15.3:1</span>
+                        </div>
+                        <h5>Tap any card below to inspect</h5>
+                        <p>Scrollable viewport · Bottom sheet · Live filters</p>
+                        <div class="m-banner-swatches" id="mobileSwatches"></div>
+                      </div>
+
+                      <div class="m-filter-row" id="mFilterRow">
+                        <button class="m-chip active" data-filter="all" type="button">All</button>
+                        <button class="m-chip" data-filter="ui" type="button">UI Kit</button>
+                        <button class="m-chip" data-filter="motion" type="button">Motion</button>
+                        <button class="m-chip" data-filter="a11y" type="button">A11y</button>
+                      </div>
+
+                      <div class="m-card-list" id="mCardList">
+                        <button class="m-feed-card" data-cat="ui" data-sheet-title="Adaptive Surface Hierarchy" data-sheet-desc="Uses warm ivory canvas (--floris-bg) + crisp card elevation (--floris-surface) with zero harsh #000000 glare." type="button">
+                          <span class="m-tile-ico">✦</span>
+                          <div class="m-feed-text">
+                            <strong>Adaptive Surface Hierarchy</strong>
+                            <span>UI Kit · Tap for Bottom Sheet</span>
+                          </div>
+                          <span class="m-arrow">›</span>
+                        </button>
+                        <button class="m-feed-card" data-cat="motion" data-sheet-title="Spring Sheet & Island Physics" data-sheet-desc="All drawers, tabs, and Dynamic Island notifications use spring easing cubic-bezier(0.22, 1, 0.36, 1) at 60fps." type="button">
+                          <span class="m-tile-ico is-accent">◈</span>
+                          <div class="m-feed-text">
+                            <strong>Spring Sheet &amp; Island Physics</strong>
+                            <span>Motion · Tap for details</span>
+                          </div>
+                          <span class="m-arrow">›</span>
+                        </button>
+                        <button class="m-feed-card" data-cat="a11y" data-sheet-title="WCAG AAA Dark & Light Audit" data-sheet-desc="Every palette separates pastel brand accents from high-contrast foreground text tokens for effortless mobile reading." type="button">
+                          <span class="m-tile-ico">◐</span>
+                          <div class="m-feed-text">
+                            <strong>WCAG AAA Dark &amp; Light Audit</strong>
+                            <span>A11y · 44×44pt Touch Safe</span>
+                          </div>
+                          <span class="m-arrow">›</span>
+                        </button>
+                      </div>
+
+                      <!-- Floating Action Button -->
+                      <button class="m-fab burst-btn" id="mFabBtn" type="button" title="Quick Action">＋</button>
+                    </div>
+
+                    <!-- Mobile Screen 2: Interactive Analytics (7D / 30D / 90D + Bar Tooltip) -->
+                    <div class="ios-screen" data-mscreen="stats">
+                      <div class="m-top-row">
+                        <div>
+                          <span class="m-sub">INTERACTIVE INSIGHTS</span>
+                          <h4 class="m-h1">Usage Rhythm</h4>
+                        </div>
+                        <span class="badge badge-secondary" id="mStatsDelta">+24%</span>
+                      </div>
+
+                      <div class="m-range-tabs" id="mRangeTabs">
+                        <button class="m-range-btn active" data-range="7d" type="button">7D</button>
+                        <button class="m-range-btn" data-range="30d" type="button">30D</button>
+                        <button class="m-range-btn" data-range="90d" type="button">90D</button>
+                      </div>
+
+                      <div class="m-ring-card">
+                        <svg class="m-ring-svg" viewBox="0 0 120 120">
+                          <circle class="m-ring-bg" cx="60" cy="60" r="48" />
+                          <circle class="m-ring-fill" id="mRingFill" cx="60" cy="60" r="48" />
+                        </svg>
+                        <div class="m-ring-label">
+                          <strong id="mRingPct">86%</strong>
+                          <span id="mRingSub">Weekly Goal</span>
+                        </div>
+                      </div>
+
+                      <div class="m-bar-header">
+                        <span>Tap any bar to inspect</span>
+                        <strong id="mBarReadout">Thu · 95 pts</strong>
+                      </div>
+                      <div class="m-mini-bars" id="mMiniBars"></div>
+                    </div>
+
+                    <!-- Mobile Screen 3: Interactive Focus Player (Scrub + Track Switch + Like) -->
+                    <div class="ios-screen" data-mscreen="player">
+                      <div class="m-top-row">
+                        <div>
+                          <span class="m-sub">NOW PLAYING</span>
+                          <h4 class="m-h1">Ambient Focus</h4>
+                        </div>
+                        <button class="m-like-btn" id="mLikeBtn" type="button" aria-label="Like track">♡</button>
+                      </div>
+
+                      <div class="m-album-art" id="mAlbumArt">
+                        <div class="m-eq-bars" id="mEqBars">
+                          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <small id="mTrackBadge">Spatial Soundscape · 24-bit</small>
+                      </div>
+
+                      <div class="m-track-meta">
+                        <strong id="mTrackTitle">Morning Light &amp; Rain</strong>
+                        <span id="mTrackArtist">Floris Studio · Track 1 / 3</span>
+                      </div>
+
+                      <div class="m-scrub-wrap">
+                        <input type="range" class="m-scrub" id="mScrub" min="0" max="200" value="92" />
+                        <div class="m-scrub-times">
+                          <span id="mTimeNow">01:32</span>
+                          <span>03:20</span>
+                        </div>
+                      </div>
+
+                      <div class="m-player-controls">
+                        <button class="m-ctrl-btn" id="mPrevTrack" type="button" aria-label="Previous">⏮</button>
+                        <button class="m-ctrl-play burst-btn" id="mPlayBtn" type="button" aria-label="Play or Pause">❚❚</button>
+                        <button class="m-ctrl-btn" id="mNextTrack" type="button" aria-label="Next">⏭</button>
+                      </div>
+                    </div>
+
+                    <!-- Mobile Screen 4: Live In-Phone Theme & Radius Studio -->
+                    <div class="ios-screen" data-mscreen="settings">
+                      <div class="m-top-row">
+                        <div>
+                          <span class="m-sub">LIVE CONTROLS</span>
+                          <h4 class="m-h1">Style Studio</h4>
+                        </div>
+                      </div>
+
+                      <div class="m-settings-list">
+                        <div class="m-setting-block">
+                          <span class="m-sub">TAP TO SWITCH PALETTE</span>
+                          <div class="m-theme-grid" id="mThemeGrid"></div>
+                        </div>
+
+                        <div class="m-setting-block">
+                          <span class="m-sub">CORNER RADIUS</span>
+                          <div class="m-range-tabs" id="mRadiusTabs">
+                            <button class="m-range-btn" data-rad="sharp" type="button">Sharp</button>
+                            <button class="m-range-btn active" data-rad="soft" type="button">Soft</button>
+                            <button class="m-range-btn" data-rad="pill" type="button">Round</button>
+                          </div>
+                        </div>
+
+                        <div class="switch-row">
+                          <div><strong>OLED Dark Mode</strong><span>Syncs entire page</span></div>
+                          <label class="switch"><input type="checkbox" id="mobileDarkSwitch" /><span class="slider"></span></label>
+                        </div>
+                      </div>
+
+                      <button class="btn btn-primary btn-shimmer phone-cta burst-btn" id="mobileApplyBtn" type="button">Test Dynamic Island Alert</button>
+                    </div>
+                  </div>
+
+                  <!-- In-Phone iOS Bottom Sheet Drawer -->
+                  <div class="m-sheet-backdrop" id="mSheetBackdrop"></div>
+                  <div class="m-bottom-sheet" id="mBottomSheet" aria-hidden="true">
+                    <div class="m-sheet-handle"></div>
+                    <div class="m-sheet-head">
+                      <h5 id="mSheetTitle">Card Detail</h5>
+                      <button class="m-sheet-close" id="mSheetClose" type="button">✕</button>
+                    </div>
+                    <p id="mSheetDesc"></p>
+                    <button class="btn btn-primary btn-sm phone-cta" id="mSheetAction" type="button">Got It ✦</button>
+                  </div>
+
+                  <!-- Frosted / Liquid Glass Floating Bottom Tab Bar with Gooey Metaball Liquid Indicator -->
+                  <nav class="ios-tabbar liquid-glass" id="phoneTabbar" aria-label="Mobile screens">
+                    <div class="gooey-layer" aria-hidden="true">
+                      <span class="gooey-blob blob-main" id="tabBlobMain"></span>
+                      <span class="gooey-blob blob-trail" id="tabBlobTrail"></span>
+                    </div>
+                    <button class="ios-tab active" data-target="home" type="button"><span>⌂</span><small>Home</small></button>
+                    <button class="ios-tab" data-target="stats" type="button"><span>◔</span><small>Stats</small></button>
+                    <button class="ios-tab" data-target="player" type="button"><span>♫</span><small>Focus</small></button>
+                    <button class="ios-tab" data-target="settings" type="button"><span>⚙</span><small>Style</small></button>
+                  </nav>
+                  <div class="phone-home-indicator"></div>
+                </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Companion Mobile Design Controls & Glass Material Switcher -->
+            <div class="mobile-controls-panel">
+              <div class="mobile-panel-top">
+                <span class="badge badge-secondary">iOS 26 Liquid Glass · Open-Source SVG Refraction</span>
+                <button class="prompt-trigger-btn" data-prompt-key="liquid-glass-mobile" type="button">✦ 液态玻璃 + 粘黏 Tab 提示词</button>
+              </div>
+              <h3 data-i18n="mobilePanelTitle">Liquid Glass &amp; Frosted Glass Mobile UI</h3>
+              <p data-i18n="mobilePanelDesc">
+                Built with SVG <code>feDisplacementMap</code> optical refraction, specular rim highlights, and frosted depth over a live animated wallpaper. Drag the floating Liquid Glass droplet on screen to watch refraction in real time.
+              </p>
+
+              <!-- Glass Material Switcher -->
+              <div class="glass-mode-bar" id="glassModeBar">
+                <button class="glass-mode-btn active" data-gmode="liquid" type="button">💧 Liquid Glass (液态玻璃)</button>
+                <button class="glass-mode-btn" data-gmode="frosted" type="button">❄️ Frosted Glass (磨砂毛玻璃)</button>
+              </div>
+
+              <div class="mobile-action-grid">
+                <button class="spotlight-card mobile-trigger-card burst-btn" id="triggerIslandBtn" type="button">
+                  <span class="trigger-ico">✦</span>
+                  <div>
+                    <strong>Trigger Dynamic Island</strong>
+                    <span>Live spring pill toast</span>
+                  </div>
+                </button>
+                <button class="spotlight-card mobile-trigger-card" id="openDemoSheetBtn" type="button">
+                  <span class="trigger-ico">⬆</span>
+                  <div>
+                    <strong>Open Bottom Sheet</strong>
+                    <span>Slide-up iOS modal drawer</span>
+                  </div>
+                </button>
+                <button class="spotlight-card mobile-trigger-card" id="cycleMobileScreenBtn" type="button">
+                  <span class="trigger-ico">⇥</span>
+                  <div>
+                    <strong>Next Mobile Screen</strong>
+                    <span>Home → Stats → Focus → Style</span>
+                  </div>
+                </button>
+                <button class="spotlight-card mobile-trigger-card" id="mobileModeBtn" type="button">
+                  <span class="trigger-ico">◐</span>
+                  <div>
+                    <strong>Toggle Light / Dark</strong>
+                    <span>Circular ripple transition</span>
+                  </div>
+                </button>
+              </div>
+
+              <div class="spotlight-card mobile-spec-card">
+                <span class="aside-label">Mobile Ergonomics &amp; Token Specs</span>
+                <ul class="mobile-spec-list">
+                  <li><span>Touch Target Minimum</span><code>44 × 44 pt</code></li>
+                  <li><span>Bottom Safe-Area Glass</span><code>backdrop-filter: blur(20px)</code></li>
+                  <li><span>Body Contrast (Light / Dark)</span><code id="mobileSpecContrast">15.3:1 / 15.8:1</code></li>
+                  <li><span>Frameworks Ready</span><code>SwiftUI · Flutter · React Native</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel B: Web SaaS Dashboard -->
+        <div class="template-panel" data-panel="saas">
+          <div class="saas-grid">
+            <div class="kpi-row">
+              <div class="spotlight-card kpi-card">
+                <span class="kpi-label">Monthly Active Teams</span>
+                <div class="kpi-value" data-ticker="14820">14,820</div>
+                <span class="kpi-trend trend-up">+18.4% vs last month</span>
+              </div>
+              <div class="spotlight-card kpi-card">
+                <span class="kpi-label">Design Token Adoption</span>
+                <div class="kpi-value" data-ticker="96.4" data-suffix="%">96.4%</div>
+                <span class="kpi-trend trend-up">WCAG AA/AAA Verified</span>
+              </div>
+              <div class="spotlight-card kpi-card">
+                <span class="kpi-label">Avg. Contrast Score</span>
+                <div class="kpi-value" id="saasContrastValue">12.4:1</div>
+                <span class="kpi-trend trend-accent">Body / Background</span>
+              </div>
+            </div>
+
+            <div class="saas-main-row">
+              <div class="spotlight-card chart-card">
+                <div class="card-head">
+                  <div>
+                    <h4>Theme Adoption Velocity</h4>
+                    <p>Weekly token downloads across CSS, Tailwind &amp; shadcn/ui</p>
+                  </div>
+                  <span class="badge badge-accent">Live Palette</span>
+                </div>
+                <div class="bar-chart" id="barChart">
+                  <div class="bar-col"><div class="bar-fill" style="--h: 48%"></div><span>Mon</span></div>
+                  <div class="bar-col"><div class="bar-fill" style="--h: 66%"></div><span>Tue</span></div>
+                  <div class="bar-col"><div class="bar-fill" style="--h: 58%"></div><span>Wed</span></div>
+                  <div class="bar-col"><div class="bar-fill bar-accent" style="--h: 92%"></div><span>Thu</span></div>
+                  <div class="bar-col"><div class="bar-fill" style="--h: 74%"></div><span>Fri</span></div>
+                  <div class="bar-col"><div class="bar-fill" style="--h: 84%"></div><span>Sat</span></div>
+                  <div class="bar-col"><div class="bar-fill bar-soft" style="--h: 62%"></div><span>Sun</span></div>
+                </div>
+              </div>
+
+              <div class="spotlight-card activity-card">
+                <div class="card-head">
+                  <h4>System Status</h4>
+                </div>
+                <div class="status-list">
+                  <div class="status-item"><span class="status-dot is-success"></span><div><strong>CSS Variables</strong><span>18 semantic + 7 raw swatches</span></div><span class="badge badge-soft">Ready</span></div>
+                  <div class="status-item"><span class="status-dot is-warning"></span><div><strong>Tailwind v4 @theme</strong><span>Zero-config inline tokens</span></div><span class="badge badge-soft">Synced</span></div>
+                  <div class="status-item"><span class="status-dot is-danger"></span><div><strong>Dark Mode Pairs</strong><span>Grounded low-glare surfaces</span></div><span class="badge badge-soft">Active</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel C: Web Editorial -->
+        <div class="template-panel" data-panel="editorial">
+          <div class="editorial-grid">
+            <article class="editorial-main">
+              <div class="editorial-meta">
+                <span class="badge badge-secondary">Issue 04 · Color Craft</span>
+                <span class="meta-dot">•</span>
+                <span>6 min read</span>
+              </div>
+              <h3 class="editorial-headline">Why warm grounded neutrals outperform pure black in calm interfaces</h3>
+              <p class="editorial-lead">
+                Pure <code>#000000</code> and <code>#FFFFFF</code> create harsh luminance vibration. By anchoring typography in espresso, charcoal, or rosewood tones and letting ivory carry the canvas, reading feels tactile and unhurried.
+              </p>
+              <blockquote class="editorial-quote">
+                "Good color does not shout for attention — it creates quiet hierarchy where content breathes."
+              </blockquote>
+              <div class="editorial-footer">
+                <div class="author-chip">
+                  <span class="avatar-dot">FL</span>
+                  <div>
+                    <strong>Floris Design Notes</strong>
+                    <span>Typography &amp; Color Systems</span>
+                  </div>
+                </div>
+                <button class="btn btn-primary btn-sm magnetic burst-btn" type="button">Read Essay →</button>
+              </div>
+            </article>
+
+            <aside class="editorial-aside">
+              <div class="spotlight-card aside-card">
+                <span class="aside-label">Semantic Mapping</span>
+                <ul class="token-mini-list" id="editorialTokenList"></ul>
+              </div>
+              <div class="spotlight-card aside-card">
+                <span class="aside-label">Typography Pairing</span>
+                <div class="type-specimen">
+                  <div class="type-serif">Aa Bb 汉字</div>
+                  <p>Cormorant Garamond / Noto Serif SC for expressive display headings, paired with Plus Jakarta Sans for UI clarity.</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- Panel D: Component & Form Lab -->
+        <div class="template-panel" data-panel="components">
+          <div class="comp-grid">
+            <div class="spotlight-card comp-box">
+              <h4>Buttons &amp; Hierarchy</h4>
+              <div class="comp-row">
+                <button class="btn btn-primary burst-btn" type="button">Primary Action</button>
+                <button class="btn btn-secondary burst-btn" type="button">Secondary</button>
+                <button class="btn btn-accent burst-btn" type="button">Accent CTA</button>
+                <button class="btn btn-outline" type="button">Outline</button>
+              </div>
+              <div class="comp-row">
+                <span class="badge badge-primary">Dominant</span>
+                <span class="badge badge-secondary">Supporting</span>
+                <span class="badge badge-accent">Accent</span>
+                <span class="badge badge-soft">Muted Surface</span>
+              </div>
+            </div>
+
+            <div class="spotlight-card comp-box">
+              <h4>Form Controls &amp; Focus Rings</h4>
+              <div class="form-stack">
+                <label class="field">
+                  <span>Workspace Name</span>
+                  <input type="text" class="input" value="Floris Design Studio" />
+                </label>
+                <div class="switch-row">
+                  <div>
+                    <strong>High-contrast focus ring</strong>
+                    <span>Uses <code>--floris-ring</code> token</span>
+                  </div>
+                  <label class="switch">
+                    <input type="checkbox" checked />
+                    <span class="slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="spotlight-card comp-box comp-wide">
+              <h4>Semantic Feedback States</h4>
+              <div class="alert-grid">
+                <div class="alert alert-success"><strong>Success</strong> — Palette contrast meets WCAG AA/AAA standards.</div>
+                <div class="alert alert-warning"><strong>Notice</strong> — Use dark foreground text on pastel surfaces.</div>
+                <div class="alert alert-danger"><strong>Alert</strong> — Destructive actions use theme-harmonized red.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: AI Prompt Studio (One-Click Copy for Cursor / v0 / Antigravity / Claude) -->
+    <section id="prompts" class="section container scroll-reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">03 · AI PROMPT STUDIO</span>
+          <h2 class="section-title" data-i18n="promptTitle">Drop Floris UI into any AI coding tool</h2>
+          <p class="section-desc" data-i18n="promptDesc">Auto-hydrated with the currently active palette's exact hex tokens, WCAG rules, and motion guidelines — paste directly into Cursor, Antigravity, v0, Bolt, or Claude.</p>
+        </div>
+      </div>
+
+      <div class="code-window border-beam-card">
+        <div class="code-toolbar">
+          <div class="code-tabs" id="promptTabs">
+            <button class="code-tab active" data-prompt="web" type="button" data-i18n="promptTabWeb">Web UI Prompt</button>
+            <button class="code-tab" data-prompt="mobile" type="button" data-i18n="promptTabMobile">Mobile App Prompt</button>
+            <button class="code-tab" data-prompt="rules" type="button" data-i18n="promptTabRules">Cursor / AGENTS.md Rule</button>
+          </div>
+          <button class="btn btn-primary btn-sm burst-btn" id="copyPromptBtn" type="button" data-i18n="copyPromptBtn">Copy AI Prompt ✦</button>
+        </div>
+        <pre class="code-block prompt-block"><code id="promptOutput"></code></pre>
+      </div>
+    </section>
+
+    <!-- Section 4: Palette Inspector & WCAG Audit -->
+    <section id="palettes" class="section container scroll-reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">04 · COLOR ARCHITECTURE</span>
+          <h2 class="section-title" id="paletteHeading">Peony Blush &amp; Ivory</h2>
+          <p class="section-desc" id="paletteDesc"></p>
+        </div>
+        <div class="wcag-summary" id="wcagSummary"></div>
+      </div>
+
+      <div class="swatch-grid" id="swatchGrid"></div>
+    </section>
+
+    <!-- Section 5: One-Click Code Export -->
+    <section id="export" class="section container scroll-reveal">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">05 · DEVELOPER HANDOFF</span>
+          <h2 class="section-title" data-i18n="exportTitle">Copy production tokens in one click</h2>
+          <p class="section-desc" data-i18n="exportDesc">Export the currently active theme as CSS Variables, Tailwind CSS v4, shadcn/ui HSL variables, or W3C JSON.</p>
+        </div>
+      </div>
+
+      <div class="code-window border-beam-card">
+        <div class="code-toolbar">
+          <div class="code-tabs" id="codeTabs">
+            <button class="code-tab active" data-format="css" type="button">CSS Variables</button>
+            <button class="code-tab" data-format="tailwind" type="button">Tailwind v4</button>
+            <button class="code-tab" data-format="shadcn" type="button">shadcn/ui</button>
+            <button class="code-tab" data-format="json" type="button">JSON Tokens</button>
+          </div>
+          <button class="btn btn-primary btn-sm burst-btn" id="copyCodeBtn" type="button">Copy Snippet</button>
+        </div>
+        <pre class="code-block"><code id="codeOutput"></code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-inner">
+      <div>
+        <strong>Floris UI</strong> · Modern Web &amp; Mobile Color System
+        <p class="footer-sub">MIT Licensed · Open-Source Design Tokens, Motion Primitives &amp; AI Prompts.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#motion">Motion Lab</a>
+        <a href="#playground">Web &amp; Mobile</a>
+        <a href="#prompts">AI Prompts</a>
+        <a href="#export">Tokens</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Liquid Glass Per-Interaction Prompt Modal -->
+  <div class="prompt-modal-backdrop" id="promptModalBackdrop" aria-hidden="true">
+    <div class="prompt-modal" role="dialog" aria-modal="true" aria-labelledby="promptModalTitle">
+      <div class="prompt-modal-head">
+        <div>
+          <span class="section-kicker" id="promptModalTag">INTERACTION PROMPT</span>
+          <h3 id="promptModalTitle">Interaction AI Prompt</h3>
+        </div>
+        <button class="m-sheet-close" id="promptModalClose" type="button" aria-label="Close">✕</button>
+      </div>
+      <p class="prompt-modal-sub" id="promptModalSub">Auto-hydrated with the active theme's exact hex tokens &amp; engineering parameters.</p>
+      <pre class="code-block prompt-modal-code"><code id="promptModalCode"></code></pre>
+      <div class="prompt-modal-foot">
+        <button class="btn btn-outline btn-sm" id="promptModalDismiss" type="button">Close</button>
+        <button class="btn btn-primary btn-sm burst-btn" id="promptModalCopy" type="button">Copy Prompt ✦</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

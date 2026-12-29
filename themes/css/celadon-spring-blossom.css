@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Celadon & Spring Blossom (青瓷绿 · 春日嫩芽) --- */
+[data-theme="celadon-spring-blossom"],
+[data-theme="celadon-spring-blossom"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F5F4EE;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #ECECE2;
+  --floris-surface-tint: #EAF3EE;
+  --floris-fg: #242719;
+  --floris-fg-muted: #595E47;
+  --floris-primary: #4A512A;
+  --floris-primary-fg: #F8F8F2;
+  --floris-secondary: #DCECE4;
+  --floris-secondary-fg: #253D32;
+  --floris-accent: #5D6136;
+  --floris-accent-soft: #B8D67C;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D7D6C8;
+  --floris-ring: #5D6136;
+  --floris-success: #3F7A5A;
+  --floris-warning: #B48322;
+  --floris-danger: #B6534C;
+  --floris-swatch-spring-lime: #B8D67C;
+  --floris-swatch-celadon-mist: #A6CCBA;
+  --floris-swatch-orchid-ivory: #F5F4EE;
+  --floris-swatch-sakura-blush: #F0D3CE;
+  --floris-swatch-warm-olive: #A89F6B;
+  --floris-swatch-branch-moss: #5D6136;
+  --floris-swatch-orchid-gold: #E4BA57;
+}
+
+[data-theme="celadon-spring-blossom"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #181B14;
+  --floris-surface: #21251B;
+  --floris-surface-alt: #2A3023;
+  --floris-surface-tint: #23302A;
+  --floris-fg: #F5F4EE;
+  --floris-fg-muted: #AEB5A0;
+  --floris-primary: #B8D67C;
+  --floris-primary-fg: #181B14;
+  --floris-secondary: #283B33;
+  --floris-secondary-fg: #A6CCBA;
+  --floris-accent: #E4BA57;
+  --floris-accent-soft: #5D6136;
+  --floris-accent-fg: #181B14;
+  --floris-border: #363D2E;
+  --floris-ring: #A6CCBA;
+  --floris-success: #7FC9A1;
+  --floris-warning: #E4BA57;
+  --floris-danger: #E08880;
+  --floris-swatch-spring-lime: #B8D67C;
+  --floris-swatch-celadon-mist: #A6CCBA;
+  --floris-swatch-orchid-ivory: #F5F4EE;
+  --floris-swatch-sakura-blush: #F0D3CE;
+  --floris-swatch-warm-olive: #A89F6B;
+  --floris-swatch-branch-moss: #5D6136;
+  --floris-swatch-orchid-gold: #E4BA57;
+}
+

@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Lakeside Serenity at Dusk (落日暖金 · 湖畔雾蓝) --- */
+[data-theme="lakeside-serenity-dusk"],
+[data-theme="lakeside-serenity-dusk"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F4F1E8;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAE5D8;
+  --floris-surface-tint: #EDF2F8;
+  --floris-fg: #2D2720;
+  --floris-fg-muted: #5F5950;
+  --floris-primary: #4D5A78;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #F8E8CC;
+  --floris-secondary-fg: #4B3618;
+  --floris-accent: #B8662B;
+  --floris-accent-soft: #8FA6C7;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DBD5C8;
+  --floris-ring: #686E89;
+  --floris-success: #566E36;
+  --floris-warning: #B37524;
+  --floris-danger: #B8473A;
+  --floris-swatch-sunset-gold: #F0C67F;
+  --floris-swatch-lakeside-blue: #8FA6C7;
+  --floris-swatch-meadow-olive: #7B8854;
+  --floris-swatch-goose-ivory: #EFEAE0;
+  --floris-swatch-distant-slate: #686E89;
+  --floris-swatch-dusk-apricot: #E39458;
+  --floris-swatch-reed-umber: #4B4236;
+}
+
+[data-theme="lakeside-serenity-dusk"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #1A1815;
+  --floris-surface: #24211D;
+  --floris-surface-alt: #2F2B26;
+  --floris-surface-tint: #232936;
+  --floris-fg: #EFEAE0;
+  --floris-fg-muted: #B3ADA2;
+  --floris-primary: #F0C67F;
+  --floris-primary-fg: #1A1815;
+  --floris-secondary: #293347;
+  --floris-secondary-fg: #C5D5ED;
+  --floris-accent: #E39458;
+  --floris-accent-soft: #7B8854;
+  --floris-accent-fg: #1A1815;
+  --floris-border: #3D3831;
+  --floris-ring: #F0C67F;
+  --floris-success: #98B36A;
+  --floris-warning: #F0C67F;
+  --floris-danger: #E57A6D;
+  --floris-swatch-sunset-gold: #F0C67F;
+  --floris-swatch-lakeside-blue: #8FA6C7;
+  --floris-swatch-meadow-olive: #7B8854;
+  --floris-swatch-goose-ivory: #EFEAE0;
+  --floris-swatch-distant-slate: #686E89;
+  --floris-swatch-dusk-apricot: #E39458;
+  --floris-swatch-reed-umber: #4B4236;
+}
+

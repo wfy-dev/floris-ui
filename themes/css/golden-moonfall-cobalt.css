@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Golden Moonfall & Cobalt Night (鎏金月黄 · 钴蓝夜云) --- */
+[data-theme="golden-moonfall-cobalt"],
+[data-theme="golden-moonfall-cobalt"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F5F6FA;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EAEDF5;
+  --floris-surface-tint: #FFF8DE;
+  --floris-fg: #0D1528;
+  --floris-fg-muted: #4C566E;
+  --floris-primary: #103784;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FEF0A6;
+  --floris-secondary-fg: #4A2C00;
+  --floris-accent: #C46404;
+  --floris-accent-soft: #3E90DC;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D4DAE8;
+  --floris-ring: #103784;
+  --floris-success: #1F7A5A;
+  --floris-warning: #B86904;
+  --floris-danger: #C43B2B;
+  --floris-swatch-golden-moon: #F8C81E;
+  --floris-swatch-amber-cascade: #EF840B;
+  --floris-swatch-cobalt-night: #103784;
+  --floris-swatch-cerulean-glow: #3E90DC;
+  --floris-swatch-luminous-cream: #FEF0A6;
+  --floris-swatch-deep-navy: #091944;
+  --floris-swatch-starry-black: #0B0D0F;
+}
+
+[data-theme="golden-moonfall-cobalt"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #0B101D;
+  --floris-surface: #121A2E;
+  --floris-surface-alt: #1A2540;
+  --floris-surface-tint: #262317;
+  --floris-fg: #F5F4EE;
+  --floris-fg-muted: #A1AEC9;
+  --floris-primary: #F8C81E;
+  --floris-primary-fg: #0B101D;
+  --floris-secondary: #183269;
+  --floris-secondary-fg: #B8D4FA;
+  --floris-accent: #EF840B;
+  --floris-accent-soft: #3E90DC;
+  --floris-accent-fg: #0B101D;
+  --floris-border: #263559;
+  --floris-ring: #F8C81E;
+  --floris-success: #5CC99B;
+  --floris-warning: #F8C81E;
+  --floris-danger: #F06A5B;
+  --floris-swatch-golden-moon: #F8C81E;
+  --floris-swatch-amber-cascade: #EF840B;
+  --floris-swatch-cobalt-night: #103784;
+  --floris-swatch-cerulean-glow: #3E90DC;
+  --floris-swatch-luminous-cream: #FEF0A6;
+  --floris-swatch-deep-navy: #091944;
+  --floris-swatch-starry-black: #0B0D0F;
+}
+

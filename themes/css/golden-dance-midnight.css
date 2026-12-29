@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Golden Dance & Midnight Blue (星辉金黄 · 午夜普蓝) --- */
+[data-theme="golden-dance-midnight"],
+[data-theme="golden-dance-midnight"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F6F5F0;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EBE9E0;
+  --floris-surface-tint: #FEF8E4;
+  --floris-fg: #081829;
+  --floris-fg-muted: #46586B;
+  --floris-primary: #0D2C4A;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FBE8A6;
+  --floris-secondary-fg: #4A3104;
+  --floris-accent: #A66A0F;
+  --floris-accent-soft: #3F7694;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D7D8D4;
+  --floris-ring: #1E5580;
+  --floris-success: #2B7A62;
+  --floris-warning: #A86E10;
+  --floris-danger: #B83C32;
+  --floris-swatch-sunlit-gold: #F6C844;
+  --floris-swatch-amber-reflection: #D68E22;
+  --floris-swatch-midnight-prussian: #0D2C4A;
+  --floris-swatch-twilight-blue: #1E5580;
+  --floris-swatch-warm-highlight: #FBE8A6;
+  --floris-swatch-mist-teal: #3F7694;
+  --floris-swatch-abyssal-navy: #081829;
+}
+
+[data-theme="golden-dance-midnight"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #081421;
+  --floris-surface: #0E2033;
+  --floris-surface-alt: #152D45;
+  --floris-surface-tint: #262318;
+  --floris-fg: #F6F4EC;
+  --floris-fg-muted: #9AB0C4;
+  --floris-primary: #F6C844;
+  --floris-primary-fg: #081421;
+  --floris-secondary: #143857;
+  --floris-secondary-fg: #B8D9F2;
+  --floris-accent: #FBE8A6;
+  --floris-accent-soft: #3F7694;
+  --floris-accent-fg: #081421;
+  --floris-border: #203B57;
+  --floris-ring: #F6C844;
+  --floris-success: #62C4A5;
+  --floris-warning: #F6C844;
+  --floris-danger: #EB6F65;
+  --floris-swatch-sunlit-gold: #F6C844;
+  --floris-swatch-amber-reflection: #D68E22;
+  --floris-swatch-midnight-prussian: #0D2C4A;
+  --floris-swatch-twilight-blue: #1E5580;
+  --floris-swatch-warm-highlight: #FBE8A6;
+  --floris-swatch-mist-teal: #3F7694;
+  --floris-swatch-abyssal-navy: #081829;
+}
+

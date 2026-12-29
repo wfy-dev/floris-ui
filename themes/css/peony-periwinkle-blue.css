@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Peony & Periwinkle Blue (芍药粉 · 蓝雪浅紫蓝) --- */
+[data-theme="peony-periwinkle-blue"],
+[data-theme="peony-periwinkle-blue"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F5F2;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EFECE6;
+  --floris-surface-tint: #F1F3FC;
+  --floris-fg: #1A1719;
+  --floris-fg-muted: #5D595D;
+  --floris-primary: #4A5CB8;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FAE5EB;
+  --floris-secondary-fg: #6B243B;
+  --floris-accent: #C75A7B;
+  --floris-accent-soft: #798CDC;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DBD7D0;
+  --floris-ring: #798CDC;
+  --floris-success: #3D7E62;
+  --floris-warning: #B87E2A;
+  --floris-danger: #C0435B;
+  --floris-swatch-peony-pink: #EE99AF;
+  --floris-swatch-periwinkle-blue: #798CDC;
+  --floris-swatch-blush-petal: #F7BAC7;
+  --floris-swatch-orchid-mauve: #E2B7CE;
+  --floris-swatch-glazed-black: #1A1719;
+  --floris-swatch-vintage-paper: #D6CDAE;
+  --floris-swatch-muted-gray: #C7C5C2;
+}
+
+[data-theme="peony-periwinkle-blue"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #151316;
+  --floris-surface: #1E1B20;
+  --floris-surface-alt: #28242B;
+  --floris-surface-tint: #262335;
+  --floris-fg: #F5F2F4;
+  --floris-fg-muted: #B3AEB5;
+  --floris-primary: #93A4EB;
+  --floris-primary-fg: #151316;
+  --floris-secondary: #38242D;
+  --floris-secondary-fg: #F7BAC7;
+  --floris-accent: #EE99AF;
+  --floris-accent-soft: #798CDC;
+  --floris-accent-fg: #151316;
+  --floris-border: #36313A;
+  --floris-ring: #EE99AF;
+  --floris-success: #73C09E;
+  --floris-warning: #E2B05E;
+  --floris-danger: #EC7B90;
+  --floris-swatch-peony-pink: #EE99AF;
+  --floris-swatch-periwinkle-blue: #798CDC;
+  --floris-swatch-blush-petal: #F7BAC7;
+  --floris-swatch-orchid-mauve: #E2B7CE;
+  --floris-swatch-glazed-black: #1A1719;
+  --floris-swatch-vintage-paper: #D6CDAE;
+  --floris-swatch-muted-gray: #C7C5C2;
+}
+

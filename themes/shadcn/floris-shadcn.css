@@ -1,0 +1,1088 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — shadcn/ui Compatible HSL Variables
+ * Drop into your globals.css and toggle with data-theme="<id>" + .dark
+ * ============================================================================ */
+
+/* Peony Blush & Ivory */
+:root,
+[data-theme="peony-blush-ivory"] {
+  --background: 51 30% 95%;
+  --foreground: 330 3% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 330 3% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 330 3% 12%;
+  --primary: 24 23% 24%;
+  --primary-foreground: 48 33% 97%;
+  --secondary: 345 53% 88%;
+  --secondary-foreground: 347 18% 20%;
+  --muted: 55 31% 93%;
+  --muted-foreground: 16 6% 35%;
+  --accent: 343 47% 60%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 357 45% 49%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 42 23% 83%;
+  --input: 42 23% 83%;
+  --ring: 343 47% 60%;
+  --radius: 0.75rem;
+}
+
+.dark,
+.dark[data-theme="peony-blush-ivory"] {
+  --background: 340 6% 10%;
+  --foreground: 55 31% 93%;
+  --card: 345 6% 13%;
+  --card-foreground: 55 31% 93%;
+  --popover: 345 6% 13%;
+  --popover-foreground: 55 31% 93%;
+  --primary: 344 64% 76%;
+  --primary-foreground: 340 6% 10%;
+  --secondary: 21 20% 20%;
+  --secondary-foreground: 345 53% 88%;
+  --muted: 340 7% 16%;
+  --muted-foreground: 24 7% 70%;
+  --accent: 345 53% 88%;
+  --accent-foreground: 340 6% 10%;
+  --destructive: 357 62% 68%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 343 6% 21%;
+  --input: 343 6% 21%;
+  --ring: 344 64% 76%;
+  --radius: 0.75rem;
+}
+
+/* Celadon & Spring Blossom */
+[data-theme="celadon-spring-blossom"] {
+  --background: 51 26% 95%;
+  --foreground: 73 22% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 73 22% 13%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 73 22% 13%;
+  --primary: 71 32% 24%;
+  --primary-foreground: 60 30% 96%;
+  --secondary: 150 30% 89%;
+  --secondary-foreground: 153 24% 19%;
+  --muted: 60 21% 91%;
+  --muted-foreground: 73 14% 32%;
+  --accent: 66 28% 30%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 4 42% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 56 16% 81%;
+  --input: 56 16% 81%;
+  --ring: 66 28% 30%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="celadon-spring-blossom"] {
+  --background: 86 15% 9%;
+  --foreground: 51 26% 95%;
+  --card: 84 16% 13%;
+  --card-foreground: 51 26% 95%;
+  --popover: 84 16% 13%;
+  --popover-foreground: 51 26% 95%;
+  --primary: 80 52% 66%;
+  --primary-foreground: 86 15% 9%;
+  --secondary: 155 19% 19%;
+  --secondary-foreground: 152 27% 73%;
+  --muted: 88 16% 16%;
+  --muted-foreground: 80 12% 67%;
+  --accent: 42 72% 62%;
+  --accent-foreground: 86 15% 9%;
+  --destructive: 5 61% 69%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 88 14% 21%;
+  --input: 88 14% 21%;
+  --ring: 152 27% 73%;
+  --radius: 0.75rem;
+}
+
+/* Floral Blue & Lily */
+[data-theme="floral-blue-lily"] {
+  --background: 45 31% 95%;
+  --foreground: 315 7% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 315 7% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 315 7% 11%;
+  --primary: 225 85% 39%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 224 70% 94%;
+  --secondary-foreground: 226 82% 30%;
+  --muted: 43 28% 90%;
+  --muted-foreground: 264 3% 35%;
+  --accent: 14 76% 41%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 14 76% 41%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 47 10% 83%;
+  --input: 47 10% 83%;
+  --ring: 225 85% 39%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="floral-blue-lily"] {
+  --background: 255 9% 9%;
+  --foreground: 45 31% 95%;
+  --card: 260 9% 13%;
+  --card-foreground: 45 31% 95%;
+  --popover: 260 9% 13%;
+  --popover-foreground: 45 31% 95%;
+  --primary: 223 62% 73%;
+  --primary-foreground: 226 38% 11%;
+  --secondary: 225 41% 23%;
+  --secondary-foreground: 223 77% 88%;
+  --muted: 255 10% 16%;
+  --muted-foreground: 233 5% 71%;
+  --accent: 14 76% 59%;
+  --accent-foreground: 255 9% 9%;
+  --destructive: 13 80% 61%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 252 9% 21%;
+  --input: 252 9% 21%;
+  --ring: 223 62% 73%;
+  --radius: 0.75rem;
+}
+
+/* Peony & Periwinkle Blue */
+[data-theme="peony-periwinkle-blue"] {
+  --background: 36 24% 96%;
+  --foreground: 320 6% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 320 6% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 320 6% 10%;
+  --primary: 230 44% 51%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 343 68% 94%;
+  --secondary-foreground: 341 50% 28%;
+  --muted: 40 22% 92%;
+  --muted-foreground: 300 2% 36%;
+  --accent: 342 49% 57%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 348 50% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 38 13% 84%;
+  --input: 38 13% 84%;
+  --ring: 228 59% 67%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="peony-periwinkle-blue"] {
+  --background: 280 7% 8%;
+  --foreground: 320 13% 95%;
+  --card: 276 8% 12%;
+  --card-foreground: 320 13% 95%;
+  --popover: 276 8% 12%;
+  --popover-foreground: 320 13% 95%;
+  --primary: 228 69% 75%;
+  --primary-foreground: 280 7% 8%;
+  --secondary: 333 22% 18%;
+  --secondary-foreground: 347 79% 85%;
+  --muted: 274 9% 15%;
+  --muted-foreground: 283 5% 70%;
+  --accent: 344 71% 77%;
+  --accent-foreground: 280 7% 8%;
+  --destructive: 349 75% 70%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 273 8% 21%;
+  --input: 273 8% 21%;
+  --ring: 344 71% 77%;
+  --radius: 0.75rem;
+}
+
+/* Golden Sunflowers & Warm Earth */
+[data-theme="golden-sunflowers-earth"] {
+  --background: 51 26% 95%;
+  --foreground: 300 2% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 300 2% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 300 2% 11%;
+  --primary: 32 68% 31%;
+  --primary-foreground: 43 100% 99%;
+  --secondary: 42 82% 85%;
+  --secondary-foreground: 13 79% 15%;
+  --muted: 51 25% 90%;
+  --muted-foreground: 36 6% 34%;
+  --accent: 13 79% 15%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 9 70% 39%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 46 20% 83%;
+  --input: 46 20% 83%;
+  --ring: 39 84% 49%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="golden-sunflowers-earth"] {
+  --background: 20 7% 9%;
+  --foreground: 51 26% 95%;
+  --card: 24 8% 12%;
+  --card-foreground: 51 26% 95%;
+  --popover: 24 8% 12%;
+  --popover-foreground: 51 26% 95%;
+  --primary: 39 84% 49%;
+  --primary-foreground: 20 7% 9%;
+  --secondary: 28 44% 16%;
+  --secondary-foreground: 41 86% 73%;
+  --muted: 26 9% 16%;
+  --muted-foreground: 36 9% 68%;
+  --accent: 32 68% 52%;
+  --accent-foreground: 20 7% 9%;
+  --destructive: 11 70% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 30 12% 20%;
+  --input: 30 12% 20%;
+  --ring: 39 84% 49%;
+  --radius: 0.75rem;
+}
+
+/* Lavender & White Blossom */
+[data-theme="lavender-white-blossom"] {
+  --background: 40 37% 97%;
+  --foreground: 28 19% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 28 19% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 28 19% 15%;
+  --primary: 261 24% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 93 26% 92%;
+  --secondary-foreground: 83 36% 20%;
+  --muted: 47 24% 93%;
+  --muted-foreground: 48 5% 38%;
+  --accent: 76 37% 35%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 355 41% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 49 15% 85%;
+  --input: 49 15% 85%;
+  --ring: 263 31% 67%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="lavender-white-blossom"] {
+  --background: 270 8% 10%;
+  --foreground: 40 37% 97%;
+  --card: 270 9% 14%;
+  --card-foreground: 40 37% 97%;
+  --popover: 270 9% 14%;
+  --popover-foreground: 40 37% 97%;
+  --primary: 262 40% 75%;
+  --primary-foreground: 270 8% 10%;
+  --secondary: 105 13% 18%;
+  --secondary-foreground: 95 22% 77%;
+  --muted: 266 8% 17%;
+  --muted-foreground: 260 6% 71%;
+  --accent: 50 43% 70%;
+  --accent-foreground: 270 8% 10%;
+  --destructive: 355 60% 67%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 264 8% 23%;
+  --input: 264 8% 23%;
+  --ring: 262 40% 75%;
+  --radius: 0.75rem;
+}
+
+/* Sunlit Gold & Tangerine Lily */
+[data-theme="sunlit-gold-tangerine"] {
+  --background: 60 11% 96%;
+  --foreground: 16 14% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 16 14% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 16 14% 15%;
+  --primary: 22 92% 41%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 63% 95%;
+  --secondary-foreground: 229 44% 33%;
+  --muted: 45 36% 87%;
+  --muted-foreground: 20 8% 36%;
+  --accent: 79 46% 35%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 7 67% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 42 26% 82%;
+  --input: 42 26% 82%;
+  --ring: 23 87% 49%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="sunlit-gold-tangerine"] {
+  --background: 20 13% 9%;
+  --foreground: 60 11% 96%;
+  --card: 23 13% 13%;
+  --card-foreground: 60 11% 96%;
+  --popover: 23 13% 13%;
+  --popover-foreground: 60 11% 96%;
+  --primary: 44 89% 52%;
+  --primary-foreground: 20 13% 9%;
+  --secondary: 228 33% 21%;
+  --secondary-foreground: 227 73% 84%;
+  --muted: 22 13% 16%;
+  --muted-foreground: 23 10% 69%;
+  --accent: 23 88% 57%;
+  --accent-foreground: 20 13% 9%;
+  --destructive: 8 82% 64%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 21 13% 22%;
+  --input: 21 13% 22%;
+  --ring: 44 89% 52%;
+  --radius: 0.75rem;
+}
+
+/* Oriental Chrysanthemum & Pine */
+[data-theme="oriental-chrysanthemum-pine"] {
+  --background: 73 39% 95%;
+  --foreground: 18 22% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 18 22% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 18 22% 12%;
+  --primary: 108 44% 23%;
+  --primary-foreground: 73 39% 95%;
+  --secondary: 79 57% 87%;
+  --secondary-foreground: 108 41% 17%;
+  --muted: 70 26% 91%;
+  --muted-foreground: 30 9% 34%;
+  --accent: 2 76% 45%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 2 76% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 53 17% 82%;
+  --input: 53 17% 82%;
+  --ring: 108 44% 23%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="oriental-chrysanthemum-pine"] {
+  --background: 26 17% 8%;
+  --foreground: 73 39% 95%;
+  --card: 24 17% 11%;
+  --card-foreground: 73 39% 95%;
+  --popover: 24 17% 11%;
+  --popover-foreground: 73 39% 95%;
+  --primary: 78 61% 77%;
+  --primary-foreground: 26 17% 8%;
+  --secondary: 109 35% 16%;
+  --secondary-foreground: 78 61% 77%;
+  --muted: 25 16% 15%;
+  --muted-foreground: 35 11% 68%;
+  --accent: 3 74% 58%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 2 79% 62%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 26 16% 20%;
+  --input: 26 16% 20%;
+  --ring: 78 61% 77%;
+  --radius: 0.75rem;
+}
+
+/* Poppy Vermilion & Cobalt Blue */
+[data-theme="poppy-vermilion-cobalt"] {
+  --background: 45 55% 96%;
+  --foreground: 163 30% 9%;
+  --card: 0 0% 100%;
+  --card-foreground: 163 30% 9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 163 30% 9%;
+  --primary: 215 57% 27%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 17 83% 93%;
+  --secondary-foreground: 10 82% 31%;
+  --muted: 42 38% 91%;
+  --muted-foreground: 160 7% 32%;
+  --accent: 10 83% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 10 83% 42%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 41 24% 82%;
+  --input: 41 24% 82%;
+  --ring: 215 57% 27%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="poppy-vermilion-cobalt"] {
+  --background: 162 24% 8%;
+  --foreground: 45 55% 96%;
+  --card: 162 22% 12%;
+  --card-foreground: 45 55% 96%;
+  --popover: 162 22% 12%;
+  --popover-foreground: 45 55% 96%;
+  --primary: 16 85% 61%;
+  --primary-foreground: 162 24% 8%;
+  --secondary: 215 50% 21%;
+  --secondary-foreground: 215 74% 85%;
+  --muted: 161 20% 16%;
+  --muted-foreground: 157 8% 68%;
+  --accent: 22 83% 50%;
+  --accent-foreground: 162 24% 8%;
+  --destructive: 10 87% 62%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 160 17% 21%;
+  --input: 160 17% 21%;
+  --ring: 16 85% 61%;
+  --radius: 0.75rem;
+}
+
+/* Blue Peony & Ink Wash */
+[data-theme="blue-peony-ink-wash"] {
+  --background: 50 35% 93%;
+  --foreground: 80 4% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 80 4% 13%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 80 4% 13%;
+  --primary: 217 51% 37%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 214 45% 91%;
+  --secondary-foreground: 217 54% 25%;
+  --muted: 49 31% 87%;
+  --muted-foreground: 72 3% 35%;
+  --accent: 46 77% 34%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 4 50% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 45 19% 79%;
+  --input: 45 19% 79%;
+  --ring: 217 51% 37%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="blue-peony-ink-wash"] {
+  --background: 210 8% 9%;
+  --foreground: 49 28% 92%;
+  --card: 214 10% 13%;
+  --card-foreground: 49 28% 92%;
+  --popover: 214 10% 13%;
+  --popover-foreground: 49 28% 92%;
+  --primary: 213 55% 67%;
+  --primary-foreground: 216 22% 9%;
+  --secondary: 218 41% 23%;
+  --secondary-foreground: 213 63% 86%;
+  --muted: 210 11% 17%;
+  --muted-foreground: 218 5% 67%;
+  --accent: 46 67% 55%;
+  --accent-foreground: 210 8% 9%;
+  --destructive: 4 64% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 212 11% 23%;
+  --input: 212 11% 23%;
+  --ring: 213 55% 67%;
+  --radius: 0.75rem;
+}
+
+/* Bougainvillea & White Wall */
+[data-theme="bougainvillea-white-wall"] {
+  --background: 40 29% 94%;
+  --foreground: 40 4% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 40 4% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 40 4% 14%;
+  --primary: 339 64% 42%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 340 60% 92%;
+  --secondary-foreground: 339 65% 26%;
+  --muted: 39 25% 89%;
+  --muted-foreground: 60 1% 33%;
+  --accent: 356 43% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 355 57% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 41 17% 82%;
+  --input: 41 17% 82%;
+  --ring: 339 60% 47%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="bougainvillea-white-wall"] {
+  --background: 30 4% 9%;
+  --foreground: 42 24% 92%;
+  --card: 20 4% 13%;
+  --card-foreground: 42 24% 92%;
+  --popover: 20 4% 13%;
+  --popover-foreground: 42 24% 92%;
+  --primary: 340 74% 70%;
+  --primary-foreground: 30 4% 9%;
+  --secondary: 334 37% 20%;
+  --secondary-foreground: 340 81% 88%;
+  --muted: 24 6% 17%;
+  --muted-foreground: 37 8% 68%;
+  --accent: 356 62% 68%;
+  --accent-foreground: 30 4% 9%;
+  --destructive: 355 79% 69%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 26 6% 22%;
+  --input: 26 6% 22%;
+  --ring: 340 74% 70%;
+  --radius: 0.75rem;
+}
+
+/* Magpie & Red Plum */
+[data-theme="magpie-red-plum"] {
+  --background: 45 42% 93%;
+  --foreground: 36 8% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 36 8% 13%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 36 8% 13%;
+  --primary: 6 67% 43%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 14 63% 91%;
+  --secondary-foreground: 6 70% 27%;
+  --muted: 43 33% 88%;
+  --muted-foreground: 40 5% 35%;
+  --accent: 36 57% 38%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 6 67% 43%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 42 25% 82%;
+  --input: 42 25% 82%;
+  --ring: 6 65% 48%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="magpie-red-plum"] {
+  --background: 30 9% 9%;
+  --foreground: 45 42% 93%;
+  --card: 30 10% 12%;
+  --card-foreground: 45 42% 93%;
+  --popover: 30 10% 12%;
+  --popover-foreground: 45 42% 93%;
+  --primary: 10 82% 67%;
+  --primary-foreground: 30 9% 9%;
+  --secondary: 8 41% 19%;
+  --secondary-foreground: 11 84% 88%;
+  --muted: 30 10% 16%;
+  --muted-foreground: 37 10% 68%;
+  --accent: 36 66% 61%;
+  --accent-foreground: 30 9% 9%;
+  --destructive: 6 85% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 33 10% 21%;
+  --input: 33 10% 21%;
+  --ring: 10 82% 67%;
+  --radius: 0.75rem;
+}
+
+/* A Thousand Li of Rivers */
+[data-theme="thousand-li-rivers"] {
+  --background: 47 45% 92%;
+  --foreground: 60 8% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 60 8% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 60 8% 12%;
+  --primary: 197 89% 32%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 161 41% 89%;
+  --secondary-foreground: 161 61% 20%;
+  --muted: 45 40% 86%;
+  --muted-foreground: 54 6% 33%;
+  --accent: 33 44% 38%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 7 55% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 44 30% 79%;
+  --input: 44 30% 79%;
+  --ring: 197 89% 41%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="thousand-li-rivers"] {
+  --background: 140 7% 9%;
+  --foreground: 46 41% 92%;
+  --card: 144 8% 12%;
+  --card-foreground: 46 41% 92%;
+  --popover: 144 8% 12%;
+  --popover-foreground: 46 41% 92%;
+  --primary: 175 53% 51%;
+  --primary-foreground: 174 24% 8%;
+  --secondary: 170 36% 17%;
+  --secondary-foreground: 166 59% 75%;
+  --muted: 146 8% 16%;
+  --muted-foreground: 133 6% 68%;
+  --accent: 40 58% 64%;
+  --accent-foreground: 140 7% 9%;
+  --destructive: 7 71% 65%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 150 9% 21%;
+  --input: 150 9% 21%;
+  --ring: 175 53% 51%;
+  --radius: 0.75rem;
+}
+
+/* Coastal Sunset & Lighthouse */
+[data-theme="coastal-sunset-lighthouse"] {
+  --background: 39 47% 94%;
+  --foreground: 13 26% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 13 26% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 13 26% 14%;
+  --primary: 187 46% 34%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 22 90% 92%;
+  --secondary-foreground: 16 75% 31%;
+  --muted: 37 40% 90%;
+  --muted-foreground: 14 12% 35%;
+  --accent: 4 59% 51%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 4 59% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 38 27% 83%;
+  --input: 38 27% 83%;
+  --ring: 186 37% 45%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="coastal-sunset-lighthouse"] {
+  --background: 9 15% 9%;
+  --foreground: 39 46% 93%;
+  --card: 12 16% 13%;
+  --card-foreground: 39 46% 93%;
+  --popover: 12 16% 13%;
+  --popover-foreground: 39 46% 93%;
+  --primary: 20 86% 69%;
+  --primary-foreground: 9 15% 9%;
+  --secondary: 188 34% 17%;
+  --secondary-foreground: 186 53% 76%;
+  --muted: 10 14% 16%;
+  --muted-foreground: 17 11% 69%;
+  --accent: 46 95% 77%;
+  --accent-foreground: 9 15% 9%;
+  --destructive: 4 84% 68%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 12 14% 21%;
+  --input: 12 14% 21%;
+  --ring: 20 86% 69%;
+  --radius: 0.75rem;
+}
+
+/* Golden Moonfall & Cobalt Night */
+[data-theme="golden-moonfall-cobalt"] {
+  --background: 228 33% 97%;
+  --foreground: 222 51% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 51% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 51% 10%;
+  --primary: 220 78% 29%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 50 98% 82%;
+  --secondary-foreground: 36 100% 15%;
+  --muted: 224 35% 94%;
+  --muted-foreground: 222 18% 36%;
+  --accent: 30 96% 39%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 6 64% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 222 30% 87%;
+  --input: 222 30% 87%;
+  --ring: 220 78% 29%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="golden-moonfall-cobalt"] {
+  --background: 223 45% 8%;
+  --foreground: 51 26% 95%;
+  --card: 223 44% 13%;
+  --card-foreground: 51 26% 95%;
+  --popover: 223 44% 13%;
+  --popover-foreground: 51 26% 95%;
+  --primary: 47 94% 55%;
+  --primary-foreground: 223 45% 8%;
+  --secondary: 221 63% 25%;
+  --secondary-foreground: 215 87% 85%;
+  --muted: 223 42% 18%;
+  --muted-foreground: 220 27% 71%;
+  --accent: 32 91% 49%;
+  --accent-foreground: 223 45% 8%;
+  --destructive: 6 83% 65%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 222 40% 25%;
+  --input: 222 40% 25%;
+  --ring: 47 94% 55%;
+  --radius: 0.75rem;
+}
+
+/* Coastal Sailboat & Seafoam */
+[data-theme="coastal-sailboat-seafoam"] {
+  --background: 51 23% 94%;
+  --foreground: 191 32% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 191 32% 13%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 191 32% 13%;
+  --primary: 188 62% 27%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 169 30% 89%;
+  --secondary-foreground: 189 58% 19%;
+  --muted: 45 21% 89%;
+  --muted-foreground: 194 13% 35%;
+  --accent: 12 40% 26%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 6 57% 42%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 55 11% 81%;
+  --input: 55 11% 81%;
+  --ring: 188 62% 27%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="coastal-sailboat-seafoam"] {
+  --background: 195 26% 9%;
+  --foreground: 120 10% 94%;
+  --card: 195 25% 13%;
+  --card-foreground: 120 10% 94%;
+  --popover: 195 25% 13%;
+  --popover-foreground: 120 10% 94%;
+  --primary: 172 41% 60%;
+  --primary-foreground: 189 32% 9%;
+  --secondary: 200 42% 20%;
+  --secondary-foreground: 202 58% 81%;
+  --muted: 194 24% 17%;
+  --muted-foreground: 191 13% 67%;
+  --accent: 22 52% 67%;
+  --accent-foreground: 195 26% 9%;
+  --destructive: 6 71% 65%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 194 23% 22%;
+  --input: 194 23% 22%;
+  --ring: 172 41% 60%;
+  --radius: 0.75rem;
+}
+
+/* Impression, Sunrise */
+[data-theme="impression-sunrise"] {
+  --background: 80 11% 95%;
+  --foreground: 206 36% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 206 36% 18%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 206 36% 18%;
+  --primary: 205 35% 35%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 15 84% 93%;
+  --secondary-foreground: 13 75% 32%;
+  --muted: 90 8% 90%;
+  --muted-foreground: 205 15% 38%;
+  --accent: 13 69% 47%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 13 69% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 156 6% 84%;
+  --input: 156 6% 84%;
+  --ring: 205 33% 39%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="impression-sunrise"] {
+  --background: 208 31% 11%;
+  --foreground: 140 10% 94%;
+  --card: 209 30% 15%;
+  --card-foreground: 140 10% 94%;
+  --popover: 209 30% 15%;
+  --popover-foreground: 140 10% 94%;
+  --primary: 13 83% 65%;
+  --primary-foreground: 208 31% 11%;
+  --secondary: 207 38% 22%;
+  --secondary-foreground: 206 53% 83%;
+  --muted: 208 29% 20%;
+  --muted-foreground: 206 19% 68%;
+  --accent: 22 62% 68%;
+  --accent-foreground: 208 31% 11%;
+  --destructive: 11 86% 65%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 208 27% 25%;
+  --input: 208 27% 25%;
+  --ring: 13 83% 65%;
+  --radius: 0.75rem;
+}
+
+/* Golden Dance & Midnight Blue */
+[data-theme="golden-dance-midnight"] {
+  --background: 50 25% 95%;
+  --foreground: 211 67% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 211 67% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 211 67% 10%;
+  --primary: 210 70% 17%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 47 91% 82%;
+  --secondary-foreground: 39 90% 15%;
+  --muted: 49 22% 90%;
+  --muted-foreground: 211 21% 35%;
+  --accent: 36 83% 35%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 4 57% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 75 5% 84%;
+  --input: 75 5% 84%;
+  --ring: 206 62% 31%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="golden-dance-midnight"] {
+  --background: 211 61% 8%;
+  --foreground: 48 36% 95%;
+  --card: 211 57% 13%;
+  --card-foreground: 48 36% 95%;
+  --popover: 211 57% 13%;
+  --popover-foreground: 48 36% 95%;
+  --primary: 44 91% 62%;
+  --primary-foreground: 211 61% 8%;
+  --secondary: 208 63% 21%;
+  --secondary-foreground: 206 69% 84%;
+  --muted: 210 53% 18%;
+  --muted-foreground: 209 26% 69%;
+  --accent: 47 91% 82%;
+  --accent-foreground: 211 61% 8%;
+  --destructive: 4 77% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 211 46% 23%;
+  --input: 211 46% 23%;
+  --ring: 44 91% 62%;
+  --radius: 0.75rem;
+}
+
+/* Lakeside Serenity at Dusk */
+[data-theme="lakeside-serenity-dusk"] {
+  --background: 45 35% 93%;
+  --foreground: 32 17% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 32 17% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 32 17% 15%;
+  --primary: 222 22% 39%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 38 76% 89%;
+  --secondary-foreground: 35 52% 19%;
+  --muted: 43 30% 88%;
+  --muted-foreground: 36 9% 34%;
+  --accent: 25 62% 45%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 6 52% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 41 21% 82%;
+  --input: 41 21% 82%;
+  --ring: 229 14% 47%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="lakeside-serenity-dusk"] {
+  --background: 36 11% 9%;
+  --foreground: 40 32% 91%;
+  --card: 34 11% 13%;
+  --card-foreground: 40 32% 91%;
+  --popover: 34 11% 13%;
+  --popover-foreground: 40 32% 91%;
+  --primary: 38 79% 72%;
+  --primary-foreground: 36 11% 9%;
+  --secondary: 220 27% 22%;
+  --secondary-foreground: 216 53% 85%;
+  --muted: 33 11% 17%;
+  --muted-foreground: 39 10% 67%;
+  --accent: 26 71% 62%;
+  --accent-foreground: 36 11% 9%;
+  --destructive: 7 70% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 35 11% 22%;
+  --input: 35 11% 22%;
+  --ring: 38 79% 72%;
+  --radius: 0.75rem;
+}
+
+/* Blue Forest & White Egrets */
+[data-theme="blue-forest-egrets"] {
+  --background: 75 18% 96%;
+  --foreground: 215 45% 16%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 45% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 45% 16%;
+  --primary: 215 62% 36%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 124 33% 91%;
+  --secondary-foreground: 134 43% 21%;
+  --muted: 130 16% 93%;
+  --muted-foreground: 212 20% 37%;
+  --accent: 133 31% 36%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 2 50% 48%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 208 24% 86%;
+  --input: 208 24% 86%;
+  --ring: 215 62% 36%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="blue-forest-egrets"] {
+  --background: 216 38% 10%;
+  --foreground: 75 18% 96%;
+  --card: 216 38% 15%;
+  --card-foreground: 75 18% 96%;
+  --popover: 216 38% 15%;
+  --popover-foreground: 75 18% 96%;
+  --primary: 214 74% 71%;
+  --primary-foreground: 214 41% 10%;
+  --secondary: 151 32% 17%;
+  --secondary-foreground: 120 41% 76%;
+  --muted: 216 38% 20%;
+  --muted-foreground: 211 28% 71%;
+  --accent: 48 71% 70%;
+  --accent-foreground: 216 38% 10%;
+  --destructive: 3 76% 68%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 216 36% 26%;
+  --input: 216 36% 26%;
+  --ring: 214 74% 71%;
+  --radius: 0.75rem;
+}
+
+/* Antique Gold & Rust Rose */
+[data-theme="antique-gold-rust-rose"] {
+  --background: 36 48% 94%;
+  --foreground: 20 32% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 20 32% 13%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 32% 13%;
+  --primary: 13 64% 37%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 168 31% 90%;
+  --secondary-foreground: 176 58% 21%;
+  --muted: 37 38% 88%;
+  --muted-foreground: 22 14% 34%;
+  --accent: 177 61% 30%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 9 69% 38%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 35 30% 81%;
+  --input: 35 30% 81%;
+  --ring: 13 64% 37%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="antique-gold-rust-rose"] {
+  --background: 18 24% 8%;
+  --foreground: 33 47% 93%;
+  --card: 18 22% 12%;
+  --card-foreground: 33 47% 93%;
+  --popover: 18 22% 12%;
+  --popover-foreground: 33 47% 93%;
+  --primary: 38 71% 58%;
+  --primary-foreground: 18 24% 8%;
+  --secondary: 182 37% 17%;
+  --secondary-foreground: 176 57% 72%;
+  --muted: 20 23% 15%;
+  --muted-foreground: 23 15% 67%;
+  --accent: 176 52% 50%;
+  --accent-foreground: 18 24% 8%;
+  --destructive: 10 73% 62%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 21 22% 21%;
+  --input: 21 22% 21%;
+  --ring: 38 71% 58%;
+  --radius: 0.75rem;
+}
+
+/* Clematis & Cobalt Blue */
+[data-theme="clematis-cobalt-blue"] {
+  --background: 260 14% 96%;
+  --foreground: 279 26% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 279 26% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 279 26% 11%;
+  --primary: 285 57% 23%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 229 53% 94%;
+  --secondary-foreground: 221 79% 36%;
+  --muted: 260 15% 92%;
+  --muted-foreground: 264 8% 35%;
+  --accent: 221 79% 36%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 353 65% 34%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 255 11% 85%;
+  --input: 255 11% 85%;
+  --ring: 285 57% 23%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="clematis-cobalt-blue"] {
+  --background: 270 20% 8%;
+  --foreground: 264 22% 95%;
+  --card: 270 20% 12%;
+  --card-foreground: 264 22% 95%;
+  --popover: 270 20% 12%;
+  --popover-foreground: 264 22% 95%;
+  --primary: 47 79% 65%;
+  --primary-foreground: 270 20% 8%;
+  --secondary: 275 34% 18%;
+  --secondary-foreground: 275 58% 86%;
+  --muted: 270 20% 16%;
+  --muted-foreground: 265 11% 71%;
+  --accent: 221 84% 76%;
+  --accent-foreground: 270 20% 8%;
+  --destructive: 353 76% 67%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 269 18% 23%;
+  --input: 269 18% 23%;
+  --ring: 47 79% 65%;
+  --radius: 0.75rem;
+}
+
+/* Golden Trumpet & Plumbago */
+[data-theme="golden-trumpet-plumbago"] {
+  --background: 60 14% 96%;
+  --foreground: 0 2% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 2% 8%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 2% 8%;
+  --primary: 205 26% 31%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 49 100% 87%;
+  --secondary-foreground: 45 100% 15%;
+  --muted: 60 14% 91%;
+  --muted-foreground: 220 2% 34%;
+  --accent: 19 31% 28%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 5 57% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 75 5% 84%;
+  --input: 75 5% 84%;
+  --ring: 204 25% 37%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="golden-trumpet-plumbago"] {
+  --background: 240 5% 8%;
+  --foreground: 60 13% 95%;
+  --card: 240 6% 13%;
+  --card-foreground: 60 13% 95%;
+  --popover: 240 6% 13%;
+  --popover-foreground: 60 13% 95%;
+  --primary: 47 94% 51%;
+  --primary-foreground: 240 5% 8%;
+  --secondary: 229 30% 21%;
+  --secondary-foreground: 230 84% 88%;
+  --muted: 230 7% 17%;
+  --muted-foreground: 231 5% 70%;
+  --accent: 230 67% 76%;
+  --accent-foreground: 240 5% 8%;
+  --destructive: 5 77% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 232 7% 23%;
+  --input: 232 7% 23%;
+  --ring: 47 94% 51%;
+  --radius: 0.75rem;
+}
+

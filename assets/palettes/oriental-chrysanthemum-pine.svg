@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" role="img" aria-label="Oriental Chrysanthemum &amp; Pine color palette">
+  <rect width="840" height="168" rx="16" fill="#F6F8EF" stroke="#D8D6C8" stroke-width="1.2" />
+  <text x="24" y="33" fill="#241B17" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700">Oriental Chrysanthemum &amp; Pine</text>
+  <text x="24" y="52" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Neo-Chinese · Regal · Classical Zen</text>
+  <rect x="708" y="19" width="108" height="24" rx="12" fill="#2B5421" />
+  <text x="762" y="35" text-anchor="middle" fill="#F6F8EF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">7 Swatches</text>
+  
+  <g transform="translate(24, 66)">
+    <rect width="104" height="66" rx="10" fill="#D2E89F" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#D2E89F</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Chrysanthemum Green</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dominant</text>
+  </g>
+  <g transform="translate(138, 66)">
+    <rect width="104" height="66" rx="10" fill="#C8221B" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#C8221B</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Winterberry Red</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Accent</text>
+  </g>
+  <g transform="translate(252, 66)">
+    <rect width="104" height="66" rx="10" fill="#2B5421" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#2B5421</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Pine Green</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Supporting</text>
+  </g>
+  <g transform="translate(366, 66)">
+    <rect width="104" height="66" rx="10" fill="#F6F8EF" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#F6F8EF</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Chrysanthemum White</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Dominant</text>
+  </g>
+  <g transform="translate(480, 66)">
+    <rect width="104" height="66" rx="10" fill="#241B17" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#241B17</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Rosewood Black</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Grounding</text>
+  </g>
+  <g transform="translate(594, 66)">
+    <rect width="104" height="66" rx="10" fill="#9E8C76" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#1E1C1A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#9E8C76</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Warm Taupe</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Background</text>
+  </g>
+  <g transform="translate(708, 66)">
+    <rect width="104" height="66" rx="10" fill="#B8551E" stroke="#D8D6C8" stroke-opacity="0.45" />
+    <text x="10" y="54" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">#B8551E</text>
+    <text x="2" y="83" fill="#241B17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Ochre Amber</text>
+    <text x="2" y="97" fill="#5E564E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10">Supporting</text>
+  </g>
+</svg>

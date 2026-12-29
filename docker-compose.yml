@@ -1,0 +1,11 @@
+name: floris-ui
+
+services:
+  floris-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: floris-ui-showcase
+    ports:
+      - "8088:80"
+    restart: unless-stopped
