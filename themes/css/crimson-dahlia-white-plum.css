@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Crimson Dahlia & White Plum (墨红丝绒 · 玉梅霜白) --- */
+[data-theme="crimson-dahlia-white-plum"],
+[data-theme="crimson-dahlia-white-plum"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F4EA;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EFEBE0;
+  --floris-surface-tint: #F8ECEE;
+  --floris-fg: #242220;
+  --floris-fg-muted: #5C544D;
+  --floris-primary: #8F1D2C;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #EFE5E6;
+  --floris-secondary-fg: #4A0E17;
+  --floris-accent: #4A0E17;
+  --floris-accent-soft: #B23A48;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD7CB;
+  --floris-ring: #8F1D2C;
+  --floris-success: #3F6F52;
+  --floris-warning: #A67228;
+  --floris-danger: #B23A48;
+  --floris-swatch-velvet-burgundy: #4A0E17;
+  --floris-swatch-crimson-chrysanthemum: #8F1D2C;
+  --floris-swatch-ruby-orchid: #B23A48;
+  --floris-swatch-silk-ivory: #F3EFE0;
+  --floris-swatch-plum-blossom-white: #E6E3DC;
+  --floris-swatch-gnarled-bark: #4E3C2D;
+  --floris-swatch-aged-bronze: #242220;
+}
+
+[data-theme="crimson-dahlia-white-plum"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #171414;
+  --floris-surface: #211C1C;
+  --floris-surface-alt: #2C2524;
+  --floris-surface-tint: #331B1F;
+  --floris-fg: #F3EFE0;
+  --floris-fg-muted: #B8AFA6;
+  --floris-primary: #E06B79;
+  --floris-primary-fg: #1A0E10;
+  --floris-secondary: #3D1C22;
+  --floris-secondary-fg: #F2C6CC;
+  --floris-accent: #F3EFE0;
+  --floris-accent-soft: #8F1D2C;
+  --floris-accent-fg: #171414;
+  --floris-border: #3D3433;
+  --floris-ring: #E06B79;
+  --floris-success: #76B890;
+  --floris-warning: #DFAD61;
+  --floris-danger: #EB7380;
+  --floris-swatch-velvet-burgundy: #4A0E17;
+  --floris-swatch-crimson-chrysanthemum: #8F1D2C;
+  --floris-swatch-ruby-orchid: #B23A48;
+  --floris-swatch-silk-ivory: #F3EFE0;
+  --floris-swatch-plum-blossom-white: #E6E3DC;
+  --floris-swatch-gnarled-bark: #4E3C2D;
+  --floris-swatch-aged-bronze: #242220;
+}
+

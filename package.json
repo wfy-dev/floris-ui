@@ -1,7 +1,7 @@
 {
   "name": "floris-ui",
   "version": "1.0.0",
-  "description": "Botanical Editorial Color System & Interactive UI/UX Kit — 8 curated light & dark themes for CSS Variables, Tailwind CSS v4, shadcn/ui, and Figma.",
+  "description": "Botanical Editorial Color System & Interactive UI/UX Kit — 27 curated light & dark themes for CSS Variables, Tailwind CSS v4, shadcn/ui, and Figma.",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",

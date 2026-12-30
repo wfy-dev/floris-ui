@@ -2582,6 +2582,447 @@
           "danger": "#EB7065"
         }
       }
+    },
+    {
+      "id": "blue-chrysanthemum-porcelain",
+      "name": "Blue Chrysanthemum & Porcelain",
+      "nameZh": "青花靛蓝 · 冰蓝菊影",
+      "mood": "Eastern Elegance · Porcelain · Warm Wood",
+      "moodZh": "东方雅韵 · 青花素瓷 · 温润木案",
+      "useCases": [
+        "Cultural Brand",
+        "Tea & Ceramics",
+        "Editorial Portfolio"
+      ],
+      "useCasesZh": [
+        "国风品牌",
+        "茶器瓷艺",
+        "美学作品集"
+      ],
+      "description": "Crisp porcelain blue and frost sky blooms paired with pine needle green, warm wall peach, and rich walnut wood.",
+      "descriptionZh": "清冷雅致的蓝菊与苍翠蓬莱松在暖调灯光与深褐木案衬托下，青花瓷瓶温润古朴，尽显东方雅韵。",
+      "swatches": [
+        {
+          "key": "porcelain-blue",
+          "name": "Porcelain Blue",
+          "nameZh": "青花靛蓝",
+          "hex": "#3D6FA6",
+          "role": "Dominant"
+        },
+        {
+          "key": "frost-sky-blue",
+          "name": "Frost Sky Blue",
+          "nameZh": "冰蓝菊影",
+          "hex": "#7BA5CE",
+          "role": "Dominant"
+        },
+        {
+          "key": "pine-needle-green",
+          "name": "Pine Needle Green",
+          "nameZh": "蓬莱苍绿",
+          "hex": "#234224",
+          "role": "Supporting"
+        },
+        {
+          "key": "warm-wall-peach",
+          "name": "Warm Wall Peach",
+          "nameZh": "暖灯壁杏",
+          "hex": "#E8C9AE",
+          "role": "Background"
+        },
+        {
+          "key": "porcelain-ivory",
+          "name": "Porcelain Ivory",
+          "nameZh": "素瓷米白",
+          "hex": "#F0EBE1",
+          "role": "Supporting"
+        },
+        {
+          "key": "walnut-wood",
+          "name": "Walnut Wood",
+          "nameZh": "胡桃木褐",
+          "hex": "#6B472E",
+          "role": "Supporting"
+        },
+        {
+          "key": "dark-curtain-brown",
+          "name": "Dark Curtain Brown",
+          "nameZh": "帷幕深褐",
+          "hex": "#332118",
+          "role": "Grounding"
+        }
+      ],
+      "modes": {
+        "light": {
+          "bg": "#F6F2EB",
+          "surface": "#FFFFFF",
+          "surfaceAlt": "#F0EBE1",
+          "surfaceTint": "#EAF1F8",
+          "fg": "#241812",
+          "fgMuted": "#5C4D43",
+          "primary": "#3D6FA6",
+          "primaryFg": "#FFFFFF",
+          "secondary": "#F2E2D4",
+          "secondaryFg": "#4A301F",
+          "accent": "#234224",
+          "accentSoft": "#7BA5CE",
+          "accentFg": "#FFFFFF",
+          "border": "#DED6C8",
+          "ring": "#3D6FA6",
+          "success": "#2E6B47",
+          "warning": "#A87226",
+          "danger": "#B2433E"
+        },
+        "dark": {
+          "bg": "#17120F",
+          "surface": "#211A16",
+          "surfaceAlt": "#2B231D",
+          "surfaceTint": "#1D2733",
+          "fg": "#F3EFE7",
+          "fgMuted": "#B6ABA0",
+          "primary": "#7BA5CE",
+          "primaryFg": "#121820",
+          "secondary": "#38281D",
+          "secondaryFg": "#E8C9AE",
+          "accent": "#E8C9AE",
+          "accentSoft": "#3D6FA6",
+          "accentFg": "#17120F",
+          "border": "#3B3028",
+          "ring": "#7BA5CE",
+          "success": "#6FBF8E",
+          "warning": "#E2AE61",
+          "danger": "#E07872"
+        }
+      }
+    },
+    {
+      "id": "crimson-dahlia-white-plum",
+      "name": "Crimson Dahlia & White Plum",
+      "nameZh": "墨红丝绒 · 玉梅霜白",
+      "mood": "Dramatic Oriental · Velvet · Poised",
+      "moodZh": "东方美学 · 浓烈深沉 · 古雅张力",
+      "useCases": [
+        "Luxury Fashion",
+        "Art Exhibition",
+        "Wine & Culinary"
+      ],
+      "useCasesZh": [
+        "高定美学",
+        "艺术策展",
+        "酒饮私宴"
+      ],
+      "description": "Deep velvet burgundy and crimson chrysanthemum blossoms poised over silk ivory, white plum, gnarled bark, and aged bronze.",
+      "descriptionZh": "浓烈深沉的墨红与绛红花朵在素雅米白底色上舒展，白梅轻盈点缀，古枝与玄铁花器稳重托底，尽显东方美学张力。",
+      "swatches": [
+        {
+          "key": "velvet-burgundy",
+          "name": "Velvet Burgundy",
+          "nameZh": "墨红丝绒",
+          "hex": "#4A0E17",
+          "role": "Dominant"
+        },
+        {
+          "key": "crimson-chrysanthemum",
+          "name": "Crimson Chrysanthemum",
+          "nameZh": "绛红菊影",
+          "hex": "#8F1D2C",
+          "role": "Dominant"
+        },
+        {
+          "key": "ruby-orchid",
+          "name": "Ruby Orchid",
+          "nameZh": "茜红花蕊",
+          "hex": "#B23A48",
+          "role": "Accent"
+        },
+        {
+          "key": "silk-ivory",
+          "name": "Silk Ivory",
+          "nameZh": "素绫米白",
+          "hex": "#F3EFE0",
+          "role": "Background"
+        },
+        {
+          "key": "plum-blossom-white",
+          "name": "Plum Blossom White",
+          "nameZh": "玉梅霜白",
+          "hex": "#E6E3DC",
+          "role": "Supporting"
+        },
+        {
+          "key": "gnarled-bark",
+          "name": "Gnarled Bark",
+          "nameZh": "古枝枯褐",
+          "hex": "#4E3C2D",
+          "role": "Supporting"
+        },
+        {
+          "key": "aged-bronze",
+          "name": "Aged Bronze",
+          "nameZh": "玄铁古器",
+          "hex": "#242220",
+          "role": "Grounding"
+        }
+      ],
+      "modes": {
+        "light": {
+          "bg": "#F7F4EA",
+          "surface": "#FFFFFF",
+          "surfaceAlt": "#EFEBE0",
+          "surfaceTint": "#F8ECEE",
+          "fg": "#242220",
+          "fgMuted": "#5C544D",
+          "primary": "#8F1D2C",
+          "primaryFg": "#FFFFFF",
+          "secondary": "#EFE5E6",
+          "secondaryFg": "#4A0E17",
+          "accent": "#4A0E17",
+          "accentSoft": "#B23A48",
+          "accentFg": "#FFFFFF",
+          "border": "#DDD7CB",
+          "ring": "#8F1D2C",
+          "success": "#3F6F52",
+          "warning": "#A67228",
+          "danger": "#B23A48"
+        },
+        "dark": {
+          "bg": "#171414",
+          "surface": "#211C1C",
+          "surfaceAlt": "#2C2524",
+          "surfaceTint": "#331B1F",
+          "fg": "#F3EFE0",
+          "fgMuted": "#B8AFA6",
+          "primary": "#E06B79",
+          "primaryFg": "#1A0E10",
+          "secondary": "#3D1C22",
+          "secondaryFg": "#F2C6CC",
+          "accent": "#F3EFE0",
+          "accentSoft": "#8F1D2C",
+          "accentFg": "#171414",
+          "border": "#3D3433",
+          "ring": "#E06B79",
+          "success": "#76B890",
+          "warning": "#DFAD61",
+          "danger": "#EB7380"
+        }
+      }
+    },
+    {
+      "id": "butterfly-ranunculus-pond",
+      "name": "Butterfly Ranunculus & Pond Vase",
+      "nameZh": "鹅黄花影 · 天青釉蓝",
+      "mood": "Monet Spring · Luminous · Airy",
+      "moodZh": "莫奈春日 · 清透轻盈 · 池塘釉彩",
+      "useCases": [
+        "Lifestyle App",
+        "Botanical Studio",
+        "Creative Blog"
+      ],
+      "useCasesZh": [
+        "生活方式 App",
+        "花艺工作室",
+        "轻盈博客"
+      ],
+      "description": "Luminous petal white and butter yellow ranunculus paired with sky glaze, cobalt ripple, stem green, and stamen gold.",
+      "descriptionZh": "清透的霜白与嫩黄花瓣轻盈舒展，与釉面斑驳的蓝绿睡莲瓶相映，宛如莫奈笔下的春日池塘。",
+      "swatches": [
+        {
+          "key": "petal-white",
+          "name": "Petal White",
+          "nameZh": "花瓣霜白",
+          "hex": "#F7F7EB",
+          "role": "Dominant"
+        },
+        {
+          "key": "butter-yellow",
+          "name": "Butter Yellow",
+          "nameZh": "鹅黄花影",
+          "hex": "#F2EA86",
+          "role": "Dominant"
+        },
+        {
+          "key": "sky-glaze",
+          "name": "Sky Glaze",
+          "nameZh": "天青釉蓝",
+          "hex": "#6EBEDB",
+          "role": "Dominant"
+        },
+        {
+          "key": "cobalt-ripple",
+          "name": "Cobalt Ripple",
+          "nameZh": "钴蓝水纹",
+          "hex": "#3A6DC2",
+          "role": "Supporting"
+        },
+        {
+          "key": "delphinium-blue",
+          "name": "Delphinium Blue",
+          "nameZh": "飞燕浅蓝",
+          "hex": "#87B0E0",
+          "role": "Accent"
+        },
+        {
+          "key": "stem-green",
+          "name": "Stem Green",
+          "nameZh": "嫩茎青绿",
+          "hex": "#89B35C",
+          "role": "Supporting"
+        },
+        {
+          "key": "stamen-gold",
+          "name": "Stamen Gold",
+          "nameZh": "花蕊明黄",
+          "hex": "#E8C138",
+          "role": "Accent"
+        }
+      ],
+      "modes": {
+        "light": {
+          "bg": "#F7F7EB",
+          "surface": "#FFFFFF",
+          "surfaceAlt": "#EFEFD9",
+          "surfaceTint": "#EBF5FA",
+          "fg": "#1B2838",
+          "fgMuted": "#516072",
+          "primary": "#3A6DC2",
+          "primaryFg": "#FFFFFF",
+          "secondary": "#FAF4C5",
+          "secondaryFg": "#4C4308",
+          "accent": "#4E732B",
+          "accentSoft": "#6EBEDB",
+          "accentFg": "#FFFFFF",
+          "border": "#D8DFD8",
+          "ring": "#3A6DC2",
+          "success": "#447A38",
+          "warning": "#9E7A08",
+          "danger": "#BE4646"
+        },
+        "dark": {
+          "bg": "#121820",
+          "surface": "#1A232E",
+          "surfaceAlt": "#232F3D",
+          "surfaceTint": "#1E3242",
+          "fg": "#F5F6EE",
+          "fgMuted": "#A5B4C4",
+          "primary": "#6EBEDB",
+          "primaryFg": "#0F1A22",
+          "secondary": "#31331D",
+          "secondaryFg": "#F2EA86",
+          "accent": "#F2EA86",
+          "accentSoft": "#3A6DC2",
+          "accentFg": "#121820",
+          "border": "#2E3D4F",
+          "ring": "#6EBEDB",
+          "success": "#89B35C",
+          "warning": "#E8C138",
+          "danger": "#E87676"
+        }
+      }
+    },
+    {
+      "id": "jinse-fifty-strings",
+      "name": "Jinse · Fifty Strings",
+      "nameZh": "锦瑟 · 雾蓝月白",
+      "mood": "Tang Poetry · Ethereal · Refined",
+      "moodZh": "唐诗雅韵 · 沧海月明 · 古雅清冷",
+      "useCases": [
+        "Music & Audio",
+        "Reading App",
+        "Cultural Museum"
+      ],
+      "useCasesZh": [
+        "国风音乐",
+        "诗词阅读",
+        "数字文博"
+      ],
+      "description": "Inspired by Li Shangyin's classic poem 'Jinse', blending mist blue and moon white with jade celadon, warm gold, dusk violet, and cuckoo crimson.",
+      "descriptionZh": "取意“锦瑟无端五十弦”，雾蓝与月白如沧海月明，玉青暖金衬以黛紫鹃红，清冷诗意、古雅隽永。",
+      "swatches": [
+        {
+          "key": "mist-blue",
+          "name": "Mist Blue",
+          "nameZh": "雾蓝",
+          "hex": "#6F8FA8",
+          "role": "Dominant"
+        },
+        {
+          "key": "moon-white",
+          "name": "Moon White",
+          "nameZh": "月白",
+          "hex": "#E8EEF0",
+          "role": "Background"
+        },
+        {
+          "key": "jade-celadon",
+          "name": "Jade Celadon",
+          "nameZh": "玉青",
+          "hex": "#A8C3B5",
+          "role": "Supporting"
+        },
+        {
+          "key": "warm-gold",
+          "name": "Warm Gold",
+          "nameZh": "暖金",
+          "hex": "#C9A45C",
+          "role": "Accent"
+        },
+        {
+          "key": "dusk-violet",
+          "name": "Dusk Violet",
+          "nameZh": "黛紫",
+          "hex": "#7A6B86",
+          "role": "Supporting"
+        },
+        {
+          "key": "cuckoo-crimson",
+          "name": "Cuckoo Crimson",
+          "nameZh": "鹃红",
+          "hex": "#8E3F45",
+          "role": "Accent"
+        }
+      ],
+      "modes": {
+        "light": {
+          "bg": "#F3F6F7",
+          "surface": "#FFFFFF",
+          "surfaceAlt": "#E8EEF0",
+          "surfaceTint": "#ECF2F0",
+          "fg": "#1E252B",
+          "fgMuted": "#525D68",
+          "primary": "#4B6982",
+          "primaryFg": "#FFFFFF",
+          "secondary": "#E2ECE7",
+          "secondaryFg": "#263B32",
+          "accent": "#8E3F45",
+          "accentSoft": "#C9A45C",
+          "accentFg": "#FFFFFF",
+          "border": "#D2DCE0",
+          "ring": "#6F8FA8",
+          "success": "#42755D",
+          "warning": "#9D782B",
+          "danger": "#8E3F45"
+        },
+        "dark": {
+          "bg": "#15191E",
+          "surface": "#1E242B",
+          "surfaceAlt": "#272F38",
+          "surfaceTint": "#252A36",
+          "fg": "#EDF1F3",
+          "fgMuted": "#A5B0BA",
+          "primary": "#8FB0C9",
+          "primaryFg": "#12171C",
+          "secondary": "#283630",
+          "secondaryFg": "#A8C3B5",
+          "accent": "#C9A45C",
+          "accentSoft": "#7A6B86",
+          "accentFg": "#15191E",
+          "border": "#343E4A",
+          "ring": "#8FB0C9",
+          "success": "#7FC2A1",
+          "warning": "#C9A45C",
+          "danger": "#D97880"
+        }
+      }
     }
   ]
 }

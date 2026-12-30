@@ -4,12 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Floris UI — Modern Web & Mobile Color System, Motion & AI Prompts</title>
-  <meta name="description" content="8 curated color palettes engineered into accessible Light & Dark UI/UX design tokens, 60fps motion primitives, and ready-to-use AI prompts for Web & Mobile." />
+  <meta name="description" content="27 curated color palettes engineered into accessible Light & Dark UI/UX design tokens, 60fps motion primitives, and ready-to-use AI prompts for Web & Mobile." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./floris-themes.css" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./floris-themes.css?v=20261231g" />
+  <link rel="stylesheet" href="./styles.css?v=20261231g" />
+  <link rel="stylesheet" href="./kit-library.css?v=20261231g" />
+  <link rel="stylesheet" href="./animations-lab.css?v=20261231g" />
+  <link rel="stylesheet" href="./micro-widgets.css?v=20261231g" />
 </head>
 <body>
   <!-- Hidden SVG Optical Refraction Filter for Apple-style Liquid Glass (feDisplacementMap) -->
@@ -89,7 +92,7 @@
       </h1>
 
       <p class="hero-subtitle reveal-item" style="--delay: 230ms" data-i18n="heroSub">
-        8 curated palettes engineered into WCAG-verified Light &amp; Dark tokens, interactive 60fps motion primitives, and copy-ready AI Prompts for Cursor, v0, Antigravity &amp; Claude.
+        27 curated palettes engineered into WCAG-verified Light &amp; Dark tokens, interactive 60fps motion primitives, and copy-ready AI Prompts for Cursor, v0, Antigravity &amp; Claude.
       </p>
 
       <div class="hero-cta reveal-item" style="--delay: 310ms">
@@ -108,6 +111,60 @@
         </div>
         <div class="theme-pills" id="themePills" role="tablist" aria-label="Color themes"></div>
       </div>
+
+      <!-- Master Category Tab Hub (Directly Below Palette Dock · 5 Selectable Tab Motion Styles) -->
+      <div class="master-tab-hub reveal-item" id="masterTabHub" style="--delay: 440ms">
+        <div class="master-hub-top">
+          <div class="master-hub-label">
+            <span class="dock-label" data-i18n="masterHubLabel">UI CATEGORY HUB · SELECT TAB MOTION STYLE</span>
+          </div>
+          <div class="master-style-bar">
+            <div class="tab-style-pills" id="tabStylePills" role="group" aria-label="Tab animation styles">
+              <button class="tab-style-btn active" data-tstyle="spring-pill" type="button">🫧 弹簧胶囊</button>
+              <button class="tab-style-btn" data-tstyle="gooey" type="button">💧 液态粘黏</button>
+              <button class="tab-style-btn" data-tstyle="neon-line" type="button">⚡ 激光底线</button>
+              <button class="tab-style-btn" data-tstyle="magnetic" type="button">🧲 磁吸浮块</button>
+              <button class="tab-style-btn" data-tstyle="beam-glow" type="button">✦ 极光边框</button>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="master-tab-switcher" type="button">✦ Tab 动效提示词</button>
+          </div>
+        </div>
+
+        <nav class="master-tabs style-spring-pill" id="masterTabs" role="tablist" aria-label="UI Categories">
+          <div class="master-gooey-layer" aria-hidden="true">
+            <span class="master-blob-main" id="masterBlobMain"></span>
+            <span class="master-blob-trail" id="masterBlobTrail"></span>
+          </div>
+          <div class="master-indicator" id="masterIndicator" aria-hidden="true"></div>
+          <button class="master-tab active" data-cat="trending" role="tab" aria-selected="true" type="button">
+            <span class="mt-ico">🏆</span><span data-i18n="catTrending">大厂顶流 UI</span><small class="mt-cnt">4</small>
+          </button>
+          <button class="master-tab" data-cat="motion" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">✦</span><span data-i18n="catMotion">炫酷动效</span><small class="mt-cnt">18</small>
+          </button>
+          <button class="master-tab" data-cat="mobile" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">📱</span><span data-i18n="catMobile">移动端 App</span><small class="mt-cnt">14</small>
+          </button>
+          <button class="master-tab" data-cat="web-kit" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">🖥️</span><span data-i18n="catWebKit">网页组件库</span><small class="mt-cnt">8</small>
+          </button>
+          <button class="master-tab" data-cat="widgets" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">🎛️</span><span data-i18n="catWidgets">百变小组件</span><small class="mt-cnt">8</small>
+          </button>
+          <button class="master-tab" data-cat="workspace" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">🤖</span><span data-i18n="catWorkspace">AI &amp; 办公</span><small class="mt-cnt">3</small>
+          </button>
+          <button class="master-tab" data-cat="commerce" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">🛍</span><span data-i18n="catCommerce">商业 &amp; 金融</span><small class="mt-cnt">3</small>
+          </button>
+          <button class="master-tab" data-cat="system" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">🧩</span><span data-i18n="catSystem">组件 &amp; 令牌</span><small class="mt-cnt">5</small>
+          </button>
+          <button class="master-tab" data-cat="all" role="tab" aria-selected="false" type="button">
+            <span class="mt-ico">⊞</span><span data-i18n="catAll">全部平铺</span>
+          </button>
+        </nav>
+      </div>
     </section>
 
     <!-- Infinite Marquee Strip -->
@@ -115,8 +172,194 @@
       <div class="marquee-track" id="marqueeTrack"></div>
     </section>
 
+    <!-- Section 0: Curated Trending Masterpieces (Raycast / VisionOS / Vercel Bento / Stripe) -->
+    <section id="trending" class="section container scroll-reveal is-inview" data-cat-section="trending">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">CURATED WORLD-CLASS UI · 2025/2026 TOP PATTERNS</span>
+          <h2 class="section-title" data-i18n="trendingTitle">World-class UI patterns synced to your active palette</h2>
+          <p class="section-desc" data-i18n="trendingDesc">Hand-picked flagship interfaces inspired by Linear, Raycast, Apple VisionOS, Vercel Bento &amp; Stripe — interactive out of the box with 1-click AI Prompts.</p>
+        </div>
+      </div>
+
+      <div class="trending-grid">
+        <!-- Showcase 1: Linear / Raycast ⌘K Command Palette -->
+        <div class="spotlight-card trend-card">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-primary">Linear / Raycast</span>
+              <strong>⌘K Command Palette</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-command-k" type="button">✦ 提示词</button>
+          </div>
+          <div class="cmdk-shell">
+            <div class="cmdk-input-row">
+              <span class="cmdk-search-ico">⌕</span>
+              <input type="text" id="cmdkInput" class="cmdk-input" placeholder="Search actions or themes (try 'dark', 'jinse', 'peony')..." />
+              <kbd class="cmdk-kbd">⌘K</kbd>
+            </div>
+            <div class="cmdk-list" id="cmdkList">
+              <button class="cmdk-item active" data-cmd="toggle-mode" type="button">
+                <span>◐ Toggle Light / Dark Mode</span><kbd>⇧D</kbd>
+              </button>
+              <button class="cmdk-item" data-cmd="theme:jinse-fifty-strings" type="button">
+                <span>🎨 Switch Theme → Jinse · Fifty Strings (锦瑟)</span><kbd>↵</kbd>
+              </button>
+              <button class="cmdk-item" data-cmd="theme:blue-chrysanthemum-porcelain" type="button">
+                <span>🎨 Switch Theme → Blue Chrysanthemum (青花靛蓝)</span><kbd>↵</kbd>
+              </button>
+              <button class="cmdk-item" data-cmd="theme:crimson-dahlia-white-plum" type="button">
+                <span>🎨 Switch Theme → Crimson Dahlia (墨红丝绒)</span><kbd>↵</kbd>
+              </button>
+              <button class="cmdk-item" data-cmd="goto:motion" type="button">
+                <span>✦ Jump to 12 Interactive Motion Lab Widgets</span><kbd>G M</kbd>
+              </button>
+              <button class="cmdk-item" data-cmd="copy-css" type="button">
+                <span>📋 Copy Active Theme CSS Variables</span><kbd>⌘C</kbd>
+              </button>
+            </div>
+            <div class="cmdk-foot">
+              <span>↑↓ Navigate · Click or Enter to run live</span>
+              <span id="cmdkStatus">6 commands ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase 2: Apple VisionOS Spatial Glass Control Center -->
+        <div class="spotlight-card trend-card">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-accent">Apple VisionOS</span>
+              <strong>Spatial Glass Control Center</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-visionos" type="button">✦ 提示词</button>
+          </div>
+          <div class="vision-stage" id="visionStage">
+            <div class="vision-env-orb vo-1"></div>
+            <div class="vision-env-orb vo-2"></div>
+            <div class="vision-layout">
+              <div class="vision-ornament" id="visionOrnament">
+                <button class="vo-btn active" data-vtab="spatial" type="button" title="Spatial">◎</button>
+                <button class="vo-btn" data-vtab="audio" type="button" title="Audio">♫</button>
+                <button class="vo-btn" data-vtab="env" type="button" title="Environment">◐</button>
+              </div>
+              <div class="vision-glass-window" id="visionWindow">
+                <div class="vision-win-head">
+                  <span class="vision-pill-badge">SPATIAL LAYER · DEPTH 24px</span>
+                  <strong id="visionOpacityVal">Blur 18px</strong>
+                </div>
+                <h4 id="visionHeadline">Immersive Spatial Workspace</h4>
+                <p id="visionSubcopy">Multi-layer optical glass floating over a dynamic ambient light field with specular edge illumination.</p>
+                <div class="vision-slider-row">
+                  <span>Glass Frosted Intensity</span>
+                  <input type="range" id="visionBlurSlider" min="4" max="32" value="18" />
+                </div>
+                <div class="vision-quick-row">
+                  <span class="vision-chip">✦ Eye-Tracking Hover</span>
+                  <span class="vision-chip">◈ Specular Rim</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase 3: Vercel / Aceternity Asymmetric Bento Architecture -->
+        <div class="spotlight-card trend-card">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-secondary">Vercel / Aceternity</span>
+              <strong>Asymmetric SaaS Bento Grid</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-vercel-bento" type="button">✦ 提示词</button>
+          </div>
+          <div class="vercel-bento">
+            <div class="vb-cell vb-wide">
+              <div class="vb-head">
+                <span class="vb-dot"></span>
+                <span>EDGE DEPLOY PIPELINE · LIVE</span>
+              </div>
+              <div class="vb-beam-flow">
+                <span class="vb-node">Tokens</span>
+                <span class="vb-line"><i class="vb-pulse"></i></span>
+                <span class="vb-node is-core">Floris Engine</span>
+                <span class="vb-line"><i class="vb-pulse"></i></span>
+                <span class="vb-node">Production</span>
+              </div>
+              <p>Zero-runtime CSS variables compiled to Tailwind v4, shadcn/ui &amp; Figma in 0.8s.</p>
+            </div>
+            <div class="vb-cell">
+              <span class="vb-kicker">LATENCY</span>
+              <strong class="vb-big">12ms</strong>
+              <span>Global Edge CDN</span>
+            </div>
+            <div class="vb-cell">
+              <span class="vb-kicker">CONTRAST</span>
+              <strong class="vb-big">AAA</strong>
+              <span>27 / 27 Verified</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase 4: Stripe Frictionless Express Checkout -->
+        <div class="spotlight-card trend-card">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-primary">Stripe Pattern</span>
+              <strong>Frictionless Express Checkout</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-stripe-checkout" type="button">✦ 提示词</button>
+          </div>
+          <div class="stripe-box">
+            <div class="stripe-summary">
+              <div>
+                <strong>Floris Studio Pro License</strong>
+                <span>Annual team access · 27 palettes + 20 UI Kits</span>
+              </div>
+              <strong class="stripe-price">$230.00</strong>
+            </div>
+            <div class="stripe-express-row">
+              <button class="stripe-express-btn burst-btn" id="stripeApplePay" type="button"> Pay</button>
+              <button class="stripe-express-btn is-link burst-btn" id="stripeLinkPay" type="button">✦ Pay with Link</button>
+            </div>
+            <div class="stripe-card-field">
+              <span>Card · Auto-detected</span>
+              <div class="stripe-input-mock">
+                <code>4242 •••• •••• 4242</code>
+                <span>12/28 · 842</span>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-shimmer phone-cta" id="stripePayBtn" type="button">Pay $230.00 Securely →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 0.5: Comprehensive Web UI Interactive Component Library (8 Categories) -->
+    <section id="webKitSection" class="section container scroll-reveal is-inview" data-cat-section="web-kit">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">WEB INTERACTIVE COMPONENT SYSTEM · 8 CATEGORIES + 8 STATES</span>
+          <h2 class="section-title" data-i18n="webKitTitle">网页端 8 大核心交互组件库 · 点击即体验 &amp; 一键复制提示词</h2>
+          <p class="section-desc" data-i18n="webKitDesc">覆盖表单校验、按钮操作、导航分页、表格树时间线、弹层反馈、穿梭轮播、滑块验证与 8 大交互状态，全部实时同步当前 27 套配色。</p>
+        </div>
+      </div>
+      <div id="webKitMount"></div>
+    </section>
+
+    <!-- Section 0.6: Multi-Style Micro-Widgets Gallery (Uiverse & 5 Design Aesthetics) -->
+    <section id="widgetsSection" class="section container scroll-reveal is-inview" data-cat-section="widgets">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">MULTI-STYLE MICRO-WIDGETS · UIVERSE &amp; 5 DESIGN AESTHETICS</span>
+          <h2 class="section-title" data-i18n="widgetsTitle">百变小组件风格对照墙 · 同一组件多种高级样式随心挑</h2>
+          <p class="section-desc" data-i18n="widgetsDesc">聚合 3D 按压、新粗野主义、粘土 3D、毛玻璃、新拟态与赛博发光流派，涵盖按钮、开关、纯 CSS 加载器、SVG 手绘复选框、卡片、OS 迷你小组件与创意输入框。</p>
+        </div>
+      </div>
+      <div id="microWidgetsMount"></div>
+    </section>
+
     <!-- Section 1: Interactive Motion Lab -->
-    <section id="motion" class="section container scroll-reveal">
+    <section id="motion" class="section container scroll-reveal" data-cat-section="motion">
       <div class="section-head">
         <div>
           <span class="section-kicker">01 · INTERACTIVE MOTION LAB</span>
@@ -193,21 +436,274 @@
           </div>
         </div>
 
-        <!-- Widget 4: macOS Physics Magnification Dock (All 23 Themes) -->
+        <!-- Widget 4: macOS Physics Magnification Dock (All 27 Themes) -->
         <div class="dock-card spotlight-card">
           <div class="dock-card-head">
             <div>
-              <span class="badge badge-soft">Physics Magnification Dock · 23 Themes</span>
+              <span class="badge badge-soft">Physics Magnification Dock · 27 Themes</span>
               <h3 data-i18n="dockTitle">Glide &amp; click to ripple-switch</h3>
             </div>
             <button class="prompt-trigger-btn" data-prompt-key="mac-dock" type="button">✦ 提示词</button>
           </div>
-          <p class="dock-sub" data-i18n="dockHint">Hover icons for cosine spring scaling · Scroll horizontally for all 23 themes.</p>
+          <p class="dock-sub" data-i18n="dockHint">Hover icons for cosine spring scaling · Scroll horizontally for all 27 themes.</p>
           <div class="mac-dock-wrap">
             <div class="mac-dock" id="macDock"></div>
           </div>
         </div>
+
+        <!-- Widget 5: Magnetic & Liquid Morph Buttons -->
+        <div class="motion-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-primary">Tactile CTA Kit</span>
+              <h3 data-i18n="mButtonsTitle">Magnetic &amp; Liquid Buttons</h3>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="magnetic-buttons" type="button">✦ 提示词</button>
+          </div>
+          <p class="widget-sub" data-i18n="mButtonsDesc">Hover and click to feel magnetic pull, specular shimmer, rotating beam border, and radial liquid fill.</p>
+          <div class="cta-lab-grid">
+            <button class="lab-btn lab-btn-magnetic burst-btn" type="button">
+              <span class="lab-btn-inner">✦ Magnetic Pull</span>
+            </button>
+            <button class="lab-btn lab-btn-shimmer burst-btn" type="button">
+              <span>◈ Shimmer Sweep</span>
+            </button>
+            <button class="lab-btn lab-btn-beam burst-btn" type="button">
+              <span class="lab-btn-beam-face">❖ Border Beam</span>
+            </button>
+            <button class="lab-btn lab-btn-liquid burst-btn" type="button">
+              <span class="lab-liquid-blob" aria-hidden="true"></span>
+              <span class="lab-btn-label">◎ Liquid Fill</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Widget 6: Kinetic Typography Lab (Scramble / Wave / Aurora) -->
+        <div class="motion-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-accent">Kinetic Typography</span>
+              <h3 data-i18n="kTextTitle">Scramble, Wave &amp; Aurora Text</h3>
+            </div>
+            <div class="card-head-actions">
+              <button class="prompt-trigger-btn" data-prompt-key="kinetic-text" type="button">✦ 提示词</button>
+              <button class="btn btn-outline btn-sm" id="kineticReplayBtn" type="button">↻ Replay</button>
+            </div>
+          </div>
+          <div class="widget-mode-pills" id="kineticModePills">
+            <button class="widget-pill active" data-kmode="scramble" type="button">Scramble</button>
+            <button class="widget-pill" data-kmode="wave" type="button">Spring Wave</button>
+            <button class="widget-pill" data-kmode="aurora" type="button">Aurora Glow</button>
+          </div>
+          <div class="kinetic-stage" id="kineticStage" title="Hover or click to replay">
+            <div class="kinetic-display" id="kineticDisplay">Floris UI</div>
+            <span class="kinetic-hint" data-i18n="kTextHint">Hover or click text to trigger · Syncs with active palette</span>
+          </div>
+        </div>
+
+        <!-- Widget 7: Interactive Constellation Particle Network -->
+        <div class="motion-widget canvas-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-soft">Canvas 2D · Physics Mesh</span>
+              <h3 data-i18n="constellationTitle">Constellation Gravity Net</h3>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="constellation-mesh" type="button">✦ 提示词</button>
+          </div>
+          <div class="canvas-stage">
+            <canvas id="constellationCanvas" class="mini-canvas"></canvas>
+            <span class="canvas-floating-hint" data-i18n="constellationHint">Move cursor to connect · Click for shockwave</span>
+          </div>
+        </div>
+
+        <!-- Widget 8: Elastic Switch, Velocity Slider & Hold-to-Confirm -->
+        <div class="motion-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-primary">Micro-Controls</span>
+              <h3 data-i18n="controlsTitle">Elastic Switch &amp; Hold Ring</h3>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="elastic-controls" type="button">✦ 提示词</button>
+          </div>
+          <div class="elastic-controls-stack">
+            <div class="elastic-row">
+              <div>
+                <strong>Elastic Squish Toggle</strong>
+                <span>Spring stretch &amp; bounce thumb</span>
+              </div>
+              <button class="elastic-switch is-on" id="elasticSwitch" type="button" role="switch" aria-checked="true" aria-label="Elastic toggle">
+                <span class="elastic-thumb"></span>
+              </button>
+            </div>
+            <div class="elastic-row elastic-slider-row">
+              <div class="slider-top-label">
+                <strong>Velocity-Tilt Slider</strong>
+                <span class="mono-val" id="velSliderVal">64%</span>
+              </div>
+              <div class="vel-slider-wrap">
+                <div class="vel-bubble" id="velBubble">64</div>
+                <input type="range" id="velSlider" class="vel-slider" min="0" max="100" value="64" aria-label="Velocity tilt slider" />
+              </div>
+            </div>
+            <div class="elastic-row">
+              <div>
+                <strong>Hold-to-Confirm Action</strong>
+                <span id="holdStatusText">Press &amp; hold 0.8s to trigger</span>
+              </div>
+              <button class="hold-btn" id="holdConfirmBtn" type="button">
+                <svg class="hold-ring" viewBox="0 0 44 44" aria-hidden="true">
+                  <circle class="hold-ring-bg" cx="22" cy="22" r="19" />
+                  <circle class="hold-ring-fg" id="holdRingFg" cx="22" cy="22" r="19" />
+                </svg>
+                <span class="hold-label" id="holdBtnLabel">Hold</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget 9: Proximity Border Glow Bento (Linear / Fluent Reveal) -->
+        <div class="motion-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-accent">Proximity Reveal</span>
+              <h3 data-i18n="glowGridTitle">Border-Glow Bento Grid</h3>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="spotlight-bento" type="button">✦ 提示词</button>
+          </div>
+          <p class="widget-sub" data-i18n="glowGridDesc">Glide across tiles — nearby borders illuminate simultaneously via shared cursor coordinates.</p>
+          <div class="glow-bento-grid" id="glowBentoGrid">
+            <div class="glow-tile">
+              <div class="glow-tile-inner">
+                <span class="glow-ico">✦</span>
+                <strong>Zero-Lag CSS</strong>
+                <span>GPU radial border mask</span>
+              </div>
+            </div>
+            <div class="glow-tile">
+              <div class="glow-tile-inner">
+                <span class="glow-ico">◈</span>
+                <strong>Shared Field</strong>
+                <span>Adjacent edge spillover</span>
+              </div>
+            </div>
+            <div class="glow-tile">
+              <div class="glow-tile-inner">
+                <span class="glow-ico">❖</span>
+                <strong>Token Driven</strong>
+                <span>Tinted by active palette</span>
+              </div>
+            </div>
+            <div class="glow-tile">
+              <div class="glow-tile-inner">
+                <span class="glow-ico">◎</span>
+                <strong>Dark Ready</strong>
+                <span>Crisp OLED contrast</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget 10: 3D Flip & Peek Passport Card -->
+        <div class="motion-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-soft">3D Perspective Flip</span>
+              <h3 data-i18n="flipCardTitle">Double-Sided Palette Card</h3>
+            </div>
+            <div class="card-head-actions">
+              <button class="prompt-trigger-btn" data-prompt-key="flip-card-3d" type="button">✦ 提示词</button>
+              <button class="btn btn-outline btn-sm" id="flipCardBtn" type="button">Flip ⇄</button>
+            </div>
+          </div>
+          <div class="flip-stage" id="flipStage" tabindex="0" role="button" aria-label="Flip 3D palette card">
+            <div class="flip-card-inner" id="flipCardInner">
+              <div class="flip-face flip-front">
+                <div class="flip-front-top">
+                  <span class="flip-chip">FLORIS PASSPORT</span>
+                  <span class="flip-tap-hint">Click to flip ↻</span>
+                </div>
+                <div class="flip-front-mid">
+                  <h4 id="flipThemeTitle">Peony Blush &amp; Ivory</h4>
+                  <p id="flipThemeMood">French Editorial · Romantic · Poised</p>
+                </div>
+                <div class="flip-swatch-bar" id="flipSwatchBar"></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div class="flip-front-top">
+                  <span class="flip-chip">TOKEN SPECS</span>
+                  <span class="flip-tap-hint">Click to return ↺</span>
+                </div>
+                <div class="flip-spec-grid" id="flipSpecGrid"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget 11: Physics Gravity Confetti Cannon -->
+        <div class="motion-widget canvas-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-primary">Physics Celebration</span>
+              <h3 data-i18n="confettiTitle">Theme Confetti Cannon</h3>
+            </div>
+            <div class="card-head-actions">
+              <button class="prompt-trigger-btn" data-prompt-key="physics-confetti" type="button">✦ 提示词</button>
+            </div>
+          </div>
+          <div class="canvas-stage confetti-stage">
+            <canvas id="confettiCanvas" class="mini-canvas"></canvas>
+            <div class="confetti-controls">
+              <button class="widget-pill active" data-cmode="burst" type="button">✦ Burst</button>
+              <button class="widget-pill" data-cmode="fountain" type="button">◈ Fountain</button>
+              <button class="widget-pill" data-cmode="rain" type="button">❖ Rain</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget 12: Light / Dark Split Curtain Reveal -->
+        <div class="motion-widget spotlight-card">
+          <div class="stack-head">
+            <div>
+              <span class="badge badge-accent">Split Reveal Slider</span>
+              <h3 data-i18n="curtainTitle">Light vs Dark Live Curtain</h3>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="curtain-compare" type="button">✦ 提示词</button>
+          </div>
+          <div class="curtain-stage" id="curtainStage">
+            <!-- Base Layer: Dark Mode Preview -->
+            <div class="curtain-layer curtain-dark" id="curtainDark">
+              <span class="curtain-tag">DARK MODE</span>
+              <div class="curtain-mock-card">
+                <strong class="curtain-mock-title" id="curtainDarkTitle">Peony Blush</strong>
+                <p>OLED low-glare canvas &amp; crisp AAA contrast</p>
+                <div class="curtain-mock-actions">
+                  <span class="curtain-mock-btn">Primary CTA</span>
+                  <span class="curtain-mock-pill">Accent</span>
+                </div>
+              </div>
+            </div>
+            <!-- Clipped Top Layer: Light Mode Preview -->
+            <div class="curtain-layer curtain-light" id="curtainLight">
+              <span class="curtain-tag">LIGHT MODE</span>
+              <div class="curtain-mock-card">
+                <strong class="curtain-mock-title" id="curtainLightTitle">Peony Blush</strong>
+                <p>Warm daylight editorial surface &amp; clear ink</p>
+                <div class="curtain-mock-actions">
+                  <span class="curtain-mock-btn">Primary CTA</span>
+                  <span class="curtain-mock-pill">Accent</span>
+                </div>
+              </div>
+            </div>
+            <!-- Draggable Divider Handle -->
+            <div class="curtain-divider" id="curtainDivider">
+              <div class="curtain-handle" aria-label="Drag to compare Light and Dark mode">⇄</div>
+            </div>
+          </div>
+        </div>
       </div>
+
+      <!-- 6 Awwwards & Creative Coding Web Animation Showcases -->
+      <div id="animLabMount"></div>
     </section>
 
     <!-- Section 2: Interactive Web & Mobile UI Playground -->
@@ -222,9 +718,15 @@
         <div class="segmented-tabs" id="templateTabs" role="tablist">
           <div class="segmented-indicator" id="templateIndicator"></div>
           <button class="seg-tab active" data-tab="mobile" role="tab" aria-selected="true" data-i18n="tabMobile">Mobile App</button>
+          <button class="seg-tab" data-tab="ai-chat" role="tab" aria-selected="false" data-i18n="tabAiChat">AI Chat</button>
           <button class="seg-tab" data-tab="saas" role="tab" aria-selected="false" data-i18n="tabSaas">Web SaaS</button>
-          <button class="seg-tab" data-tab="editorial" role="tab" aria-selected="false" data-i18n="tabEditorial">Web Editorial</button>
-          <button class="seg-tab" data-tab="components" role="tab" aria-selected="false" data-i18n="tabComponents">Component Lab</button>
+          <button class="seg-tab" data-tab="ecommerce" role="tab" aria-selected="false" data-i18n="tabEcommerce">E-Commerce</button>
+          <button class="seg-tab" data-tab="pricing" role="tab" aria-selected="false" data-i18n="tabPricing">Pricing</button>
+          <button class="seg-tab" data-tab="kanban" role="tab" aria-selected="false" data-i18n="tabKanban">Kanban</button>
+          <button class="seg-tab" data-tab="fintech" role="tab" aria-selected="false" data-i18n="tabFintech">Fintech</button>
+          <button class="seg-tab" data-tab="auth-profile" role="tab" aria-selected="false" data-i18n="tabAuth">Auth &amp; Profile</button>
+          <button class="seg-tab" data-tab="editorial" role="tab" aria-selected="false" data-i18n="tabEditorial">Editorial</button>
+          <button class="seg-tab" data-tab="components" role="tab" aria-selected="false" data-i18n="tabComponents">UI Kit</button>
         </div>
       </div>
 
@@ -527,6 +1029,241 @@
               </div>
             </div>
           </div>
+
+          <!-- 6 Additional Reusable Mobile App Effects — Each in its Own Interactive Phone Frame -->
+          <div class="mobile-gallery-section">
+            <div class="mobile-gallery-head">
+              <div>
+                <span class="section-kicker">REUSABLE MOBILE APP GALLERY · 6 LIVE PHONE MOCKUPS</span>
+                <h3 data-i18n="mobileGalleryTitle">6 High-Demand Mobile App Templates (Tap &amp; Interact Inside Each Phone)</h3>
+              </div>
+              <span class="badge badge-soft">SwiftUI · Flutter · React Native · UniApp</span>
+            </div>
+
+            <div class="mobile-phones-grid">
+              <!-- Phone 2: AI Voice & Copilot App -->
+              <div class="phone-showcase-card spotlight-card">
+                <div class="phone-card-head">
+                  <div>
+                    <span class="badge badge-primary">AI Voice App</span>
+                    <h4>语音与 AI 助手</h4>
+                  </div>
+                  <button class="prompt-trigger-btn" data-prompt-key="mobile-ai-app" type="button">✦ 提示词</button>
+                </div>
+                <div class="mini-phone-shell">
+                  <div class="mini-phone-screen">
+                    <div class="mp-status"><span>9:41</span><span class="mp-island"></span><span>5G 100%</span></div>
+                    <div class="mp-body mp-ai-body">
+                      <span class="mp-kicker">FLORIS VOICE AI</span>
+                      <button class="mp-voice-orb is-listening" id="mpVoiceOrb" type="button" title="Tap to toggle voice state">
+                        <span class="mp-orb-ring"></span>
+                        <span class="mp-orb-core">✦</span>
+                      </button>
+                      <strong class="mp-voice-status" id="mpVoiceStatus">Listening · Tap Orb</strong>
+                      <div class="mp-chat-bubbles">
+                        <div class="mp-b-user">“帮我换一套青花瓷风格配色”</div>
+                        <div class="mp-b-ai">已切换至当前主题语义变量，对比度 AAA 达标。</div>
+                      </div>
+                      <div class="mp-glass-bar">
+                        <span>🎙 按住说话或输入...</span>
+                        <span class="mp-send-dot">↑</span>
+                      </div>
+                    </div>
+                    <div class="mp-home-bar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone 3: Immersive Social & Reels Feed App -->
+              <div class="phone-showcase-card spotlight-card">
+                <div class="phone-card-head">
+                  <div>
+                    <span class="badge badge-accent">Social Reels</span>
+                    <h4>沉浸式社交卡片流</h4>
+                  </div>
+                  <button class="prompt-trigger-btn" data-prompt-key="mobile-social-app" type="button">✦ 提示词</button>
+                </div>
+                <div class="mini-phone-shell">
+                  <div class="mini-phone-screen">
+                    <div class="mp-status"><span>9:41</span><span class="mp-island"></span><span>5G 98%</span></div>
+                    <div class="mp-body mp-social-body">
+                      <div class="mp-stories">
+                        <span class="mp-story active"><i>FL</i></span>
+                        <span class="mp-story"><i>UI</i></span>
+                        <span class="mp-story"><i>AI</i></span>
+                        <span class="mp-story"><i>3D</i></span>
+                      </div>
+                      <div class="mp-reel-card">
+                        <div class="mp-reel-overlay">
+                          <span class="mp-reel-tag">#BotanicalUI</span>
+                          <strong>Liquid Glass 2026</strong>
+                          <small>@linnea.design · 2m ago</small>
+                        </div>
+                        <div class="mp-reel-actions">
+                          <button class="mp-reel-btn" id="mpSocialLike" type="button">♥ <small id="mpSocialLikeCnt">1.2k</small></button>
+                          <button class="mp-reel-btn" type="button">💬 <small>86</small></button>
+                          <button class="mp-reel-btn" id="mpSocialSave" type="button">★ <small>Save</small></button>
+                        </div>
+                      </div>
+                      <div class="mp-mini-nav">
+                        <span class="is-act">⌂</span><span>⌕</span><span class="mp-plus">＋</span><span>♡</span><span>☺</span>
+                      </div>
+                    </div>
+                    <div class="mp-home-bar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone 4: Luxury Mobile Storefront App -->
+              <div class="phone-showcase-card spotlight-card">
+                <div class="phone-card-head">
+                  <div>
+                    <span class="badge badge-secondary">Mobile Shop</span>
+                    <h4>高定电商选色加购</h4>
+                  </div>
+                  <button class="prompt-trigger-btn" data-prompt-key="mobile-shop-app" type="button">✦ 提示词</button>
+                </div>
+                <div class="mini-phone-shell">
+                  <div class="mini-phone-screen">
+                    <div class="mp-status"><span>9:41</span><span class="mp-island"></span><span>5G 96%</span></div>
+                    <div class="mp-body mp-shop-body">
+                      <div class="mp-shop-hero" id="mpShopHero">
+                        <span class="mp-shop-badge">★ 4.9</span>
+                        <div class="mp-shop-bottle">◈</div>
+                      </div>
+                      <div class="mp-shop-info">
+                        <div class="mp-shop-row">
+                          <strong>Atelier Vase</strong>
+                          <span class="mp-shop-price" id="mpShopPrice">$128</span>
+                        </div>
+                        <div class="mp-color-dots" id="mpShopDots">
+                          <button class="mp-cdot active" data-tint="primary" type="button" aria-label="Color 1"></button>
+                          <button class="mp-cdot" data-tint="accent" type="button" aria-label="Color 2"></button>
+                          <button class="mp-cdot" data-tint="secondary" type="button" aria-label="Color 3"></button>
+                        </div>
+                      </div>
+                      <div class="mp-shop-footer">
+                        <div class="mp-qty">
+                          <button type="button" id="mpQtyMinus">−</button>
+                          <span id="mpQtyVal">1</span>
+                          <button type="button" id="mpQtyPlus">＋</button>
+                        </div>
+                        <button class="mp-buy-btn burst-btn" id="mpShopBuy" type="button">加购 · $128</button>
+                      </div>
+                    </div>
+                    <div class="mp-home-bar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone 5: Mobile Fintech & Stacked Wallet App -->
+              <div class="phone-showcase-card spotlight-card">
+                <div class="phone-card-head">
+                  <div>
+                    <span class="badge badge-primary">NFC Wallet</span>
+                    <h4>数字银行叠卡钱包</h4>
+                  </div>
+                  <button class="prompt-trigger-btn" data-prompt-key="mobile-wallet-app" type="button">✦ 提示词</button>
+                </div>
+                <div class="mini-phone-shell">
+                  <div class="mini-phone-screen">
+                    <div class="mp-status"><span>9:41</span><span class="mp-island"></span><span>NFC 95%</span></div>
+                    <div class="mp-body mp-wallet-body">
+                      <div class="mp-wallet-stack" id="mpWalletStack" title="Tap to swap active card">
+                        <div class="mp-wcard is-back"><span>FLORIS RESERVE · ••8812</span></div>
+                        <div class="mp-wcard is-front">
+                          <div class="mp-wc-top"><span>FLORIS PAY</span><span>)))</span></div>
+                          <strong id="mpWalletBal">$18,420.00</strong>
+                          <small>•••• 4092 · Tap card to switch</small>
+                        </div>
+                      </div>
+                      <div class="mp-wallet-acts">
+                        <button type="button" class="mp-wact">↑ 转账</button>
+                        <button type="button" class="mp-wact">⊞ 扫码</button>
+                        <button type="button" class="mp-wact">↓ 收款</button>
+                      </div>
+                      <div class="mp-tx-mini">
+                        <div><span>☕ Blue Bottle</span><strong>-$6.50</strong></div>
+                        <div><span>✦ Design Retainer</span><strong class="is-plus">+$1,200</strong></div>
+                      </div>
+                    </div>
+                    <div class="mp-home-bar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone 6: Fitness Rings & Wellness App -->
+              <div class="phone-showcase-card spotlight-card">
+                <div class="phone-card-head">
+                  <div>
+                    <span class="badge badge-accent">Health Rings</span>
+                    <h4>运动三环与冥想呼吸</h4>
+                  </div>
+                  <button class="prompt-trigger-btn" data-prompt-key="mobile-health-app" type="button">✦ 提示词</button>
+                </div>
+                <div class="mini-phone-shell">
+                  <div class="mini-phone-screen">
+                    <div class="mp-status"><span>9:41</span><span class="mp-island"></span><span>♥ 72</span></div>
+                    <div class="mp-body mp-health-body">
+                      <div class="mp-rings-wrap">
+                        <svg viewBox="0 0 120 120" class="mp-rings-svg">
+                          <circle cx="60" cy="60" r="50" class="mp-r-bg" />
+                          <circle cx="60" cy="60" r="50" class="mp-r-1" id="mpRing1" />
+                          <circle cx="60" cy="60" r="38" class="mp-r-bg" />
+                          <circle cx="60" cy="60" r="38" class="mp-r-2" id="mpRing2" />
+                          <circle cx="60" cy="60" r="26" class="mp-r-bg" />
+                          <circle cx="60" cy="60" r="26" class="mp-r-3" id="mpRing3" />
+                        </svg>
+                        <div class="mp-rings-center"><strong id="mpMovePct">78%</strong><small>Move</small></div>
+                      </div>
+                      <div class="mp-health-stats">
+                        <div><span>Steps</span><strong id="mpStepsVal">8,420</strong></div>
+                        <div><span>BPM</span><strong>72</strong></div>
+                      </div>
+                      <button class="mp-buy-btn burst-btn" id="mpCheckinBtn" type="button">打卡充能 +10% ✦</button>
+                    </div>
+                    <div class="mp-home-bar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone 7: Focus Pomodoro & Schedule App -->
+              <div class="phone-showcase-card spotlight-card">
+                <div class="phone-card-head">
+                  <div>
+                    <span class="badge badge-soft">Focus Timer</span>
+                    <h4>极简日程与番茄钟</h4>
+                  </div>
+                  <button class="prompt-trigger-btn" data-prompt-key="mobile-focus-app" type="button">✦ 提示词</button>
+                </div>
+                <div class="mini-phone-shell">
+                  <div class="mini-phone-screen">
+                    <div class="mp-status"><span>9:41</span><span class="mp-island"></span><span>5G 92%</span></div>
+                    <div class="mp-body mp-focus-body">
+                      <div class="mp-days" id="mpDays">
+                        <button type="button">Mon</button>
+                        <button type="button" class="active">Tue</button>
+                        <button type="button">Wed</button>
+                        <button type="button">Thu</button>
+                      </div>
+                      <div class="mp-timer-box">
+                        <strong id="mpTimerDisplay">25:00</strong>
+                        <button type="button" class="mp-timer-btn" id="mpTimerToggle">▶ Start Focus</button>
+                      </div>
+                      <div class="mp-todo-list" id="mpTodoList">
+                        <label class="mp-todo"><input type="checkbox" checked /><span>Review 27 palettes</span></label>
+                        <label class="mp-todo"><input type="checkbox" /><span>Ship Liquid Glass UI</span></label>
+                      </div>
+                    </div>
+                    <div class="mp-home-bar"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 Mobile Interactive Component Categories (Each inside its own Phone Mockup) -->
+          <div id="mobileKitMount"></div>
         </div>
 
         <!-- Panel B: Web SaaS Dashboard -->
@@ -677,6 +1414,363 @@
             </div>
           </div>
         </div>
+
+        <!-- Panel E: AI Chat & Copilot Workspace -->
+        <div class="template-panel" data-panel="ai-chat">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-primary">AI Workspace · Interactive</span>
+              <strong data-i18n="uiAiTitle">Conversational AI Copilot &amp; Reasoning UI</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-ai-chat" type="button">✦ 复制此 UI 提示词</button>
+          </div>
+          <div class="ai-workspace">
+            <aside class="ai-sidebar">
+              <button class="btn btn-primary btn-sm ai-new-btn" id="aiNewChatBtn" type="button">＋ New Thread</button>
+              <div class="ai-thread-list">
+                <div class="ai-thread active">
+                  <strong>Design System Audit</strong>
+                  <span>2m ago · 27 palettes</span>
+                </div>
+                <div class="ai-thread">
+                  <strong>Liquid Glass Spec</strong>
+                  <span>1h ago · iOS 26</span>
+                </div>
+                <div class="ai-thread">
+                  <strong>Tailwind v4 Tokens</strong>
+                  <span>Yesterday</span>
+                </div>
+              </div>
+              <div class="ai-model-pill">
+                <span class="status-dot is-success"></span>
+                <span>Floris Copilot · Online</span>
+              </div>
+            </aside>
+            <div class="ai-main">
+              <div class="ai-messages" id="aiMessages">
+                <div class="ai-msg is-user">
+                  <div class="ai-bubble">Apply the active Floris palette to a high-contrast SaaS hero with warm neutral surfaces.</div>
+                </div>
+                <div class="ai-msg is-bot">
+                  <div class="ai-avatar">✦</div>
+                  <div class="ai-bubble">
+                    <details class="ai-thought" open>
+                      <summary>Thought process · 0.4s (WCAG AAA Verified)</summary>
+                      <p>Mapped canvas to <code>--floris-bg</code>, elevated cards to <code>--floris-surface</code>, and verified body ink contrast &gt; 12:1.</p>
+                    </details>
+                    <p>Done! I generated a responsive hero layout using semantic CSS variables with zero pure-black glare and automatic Dark Mode pairing.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="ai-quick-chips" id="aiQuickChips">
+                <button class="widget-pill" type="button" data-ai-prompt="Generate a pricing card grid">✦ Pricing Grid</button>
+                <button class="widget-pill" type="button" data-ai-prompt="Check WCAG contrast ratio">◈ Audit Contrast</button>
+                <button class="widget-pill" type="button" data-ai-prompt="Export Tailwind v4 @theme">❖ Tailwind v4</button>
+              </div>
+              <form class="ai-input-bar" id="aiChatForm">
+                <input type="text" id="aiChatInput" class="input" placeholder="Ask Floris Copilot anything (try sending a message)..." />
+                <button class="btn btn-primary btn-sm burst-btn" type="submit">Send ↑</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel F: Boutique E-Commerce & Product Studio -->
+        <div class="template-panel" data-panel="ecommerce">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-accent">E-Commerce · Interactive Cart</span>
+              <strong data-i18n="uiEcomTitle">Editorial Boutique Storefront &amp; Quick Bag</strong>
+            </div>
+            <div class="card-head-actions">
+              <span class="ecom-bag-pill" id="ecomBagBadge">🛍 Bag (1)</span>
+              <button class="prompt-trigger-btn" data-prompt-key="ui-ecommerce" type="button">✦ 复制此 UI 提示词</button>
+            </div>
+          </div>
+          <div class="ecom-grid">
+            <div class="spotlight-card ecom-card">
+              <div class="ecom-visual ecom-vis-1">
+                <span class="badge badge-primary">New Arrival</span>
+                <button class="ecom-fav-btn" type="button" aria-label="Favorite">♡</button>
+                <div class="ecom-art-orb"></div>
+              </div>
+              <div class="ecom-body">
+                <div class="ecom-meta"><span>CERAMICS</span><strong>$128</strong></div>
+                <h4>Porcelain Bloom Vase</h4>
+                <p>Hand-glazed matte stoneware inspired by botanical palettes.</p>
+                <div class="ecom-sizes">
+                  <button class="size-chip active" type="button">S</button>
+                  <button class="size-chip" type="button">M</button>
+                  <button class="size-chip" type="button">L</button>
+                </div>
+                <button class="btn btn-primary btn-sm ecom-add-btn burst-btn" type="button">Add to Bag ＋</button>
+              </div>
+            </div>
+            <div class="spotlight-card ecom-card">
+              <div class="ecom-visual ecom-vis-2">
+                <span class="badge badge-secondary">Limited</span>
+                <button class="ecom-fav-btn" type="button" aria-label="Favorite">♡</button>
+                <div class="ecom-art-orb"></div>
+              </div>
+              <div class="ecom-body">
+                <div class="ecom-meta"><span>FRAGRANCE</span><strong>$86</strong></div>
+                <h4>Atelier Morning Mist</h4>
+                <p>Cedarwood, white plum blossom &amp; bergamot Eau de Parfum.</p>
+                <div class="ecom-sizes">
+                  <button class="size-chip active" type="button">50ml</button>
+                  <button class="size-chip" type="button">100ml</button>
+                </div>
+                <button class="btn btn-outline btn-sm ecom-add-btn burst-btn" type="button">Add to Bag ＋</button>
+              </div>
+            </div>
+            <div class="spotlight-card ecom-card">
+              <div class="ecom-visual ecom-vis-3">
+                <span class="badge badge-accent">Bestseller</span>
+                <button class="ecom-fav-btn is-liked" type="button" aria-label="Favorite">♥</button>
+                <div class="ecom-art-orb"></div>
+              </div>
+              <div class="ecom-body">
+                <div class="ecom-meta"><span>AUDIO</span><strong>$249</strong></div>
+                <h4>Velvet Acoustic Speaker</h4>
+                <p>Woven textile shell with 360° spatial ambient acoustics.</p>
+                <div class="ecom-sizes">
+                  <button class="size-chip active" type="button">Ivory</button>
+                  <button class="size-chip" type="button">Slate</button>
+                </div>
+                <button class="btn btn-primary btn-sm ecom-add-btn burst-btn" type="button">Add to Bag ＋</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel G: SaaS Pricing & Subscription Matrix -->
+        <div class="template-panel" data-panel="pricing">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-primary">SaaS Pricing · Live Billing Toggle</span>
+              <strong data-i18n="uiPricingTitle">Tiered Subscription Plans &amp; Annual Savings</strong>
+            </div>
+            <div class="card-head-actions">
+              <div class="billing-toggle" id="billingToggle">
+                <button class="widget-pill active" data-bill="monthly" type="button">Monthly</button>
+                <button class="widget-pill" data-bill="yearly" type="button">Yearly · -20%</button>
+              </div>
+              <button class="prompt-trigger-btn" data-prompt-key="ui-pricing" type="button">✦ 复制此 UI 提示词</button>
+            </div>
+          </div>
+          <div class="pricing-grid">
+            <div class="spotlight-card price-card">
+              <span class="badge badge-soft">Starter</span>
+              <h4>Indie Creator</h4>
+              <div class="price-amount"><strong data-m="0" data-y="0">$0</strong><span>/ mo</span></div>
+              <p>Everything needed for personal portfolios and side projects.</p>
+              <ul class="price-list">
+                <li>✓ All 27 curated Light/Dark themes</li>
+                <li>✓ CSS Variables &amp; Tailwind v4 export</li>
+                <li>✓ 14 interactive motion prompts</li>
+              </ul>
+              <button class="btn btn-outline btn-sm phone-cta" type="button">Start Free</button>
+            </div>
+            <div class="spotlight-card price-card is-featured">
+              <span class="badge badge-primary">Most Popular</span>
+              <h4>Design Studio</h4>
+              <div class="price-amount"><strong data-m="29" data-y="23">$29</strong><span>/ mo</span></div>
+              <p>Full Figma Variables sync, shadcn/ui kits &amp; team token pipelines.</p>
+              <ul class="price-list">
+                <li>✓ Unlimited custom brand palettes</li>
+                <li>✓ Automated WCAG AAA contrast CI</li>
+                <li>✓ Figma Variables &amp; Cursor Rules sync</li>
+                <li>✓ Priority component templates</li>
+              </ul>
+              <button class="btn btn-primary btn-sm btn-shimmer phone-cta burst-btn" type="button">Upgrade to Pro ✦</button>
+            </div>
+            <div class="spotlight-card price-card">
+              <span class="badge badge-secondary">Enterprise</span>
+              <h4>Organization</h4>
+              <div class="price-amount"><strong data-m="99" data-y="79">$99</strong><span>/ mo</span></div>
+              <p>Multi-brand white-label design systems with dedicated SLA.</p>
+              <ul class="price-list">
+                <li>✓ Multi-brand token federation</li>
+                <li>✓ SSO, audit logs &amp; private registry</li>
+                <li>✓ Dedicated design systems engineer</li>
+              </ul>
+              <button class="btn btn-outline btn-sm phone-cta" type="button">Contact Sales</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel H: Linear-style Agile Kanban Board -->
+        <div class="template-panel" data-panel="kanban">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-accent">Workspace · Click Cards to Move</span>
+              <strong data-i18n="uiKanbanTitle">Agile Sprint Kanban Board</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-kanban" type="button">✦ 复制此 UI 提示词</button>
+          </div>
+          <div class="kanban-board" id="kanbanBoard">
+            <div class="kanban-col" data-col="todo">
+              <div class="kanban-col-head"><span>○ Backlog</span><strong class="kanban-count">2</strong></div>
+              <div class="kanban-list">
+                <button class="kanban-card" type="button" title="Click to advance stage">
+                  <div class="kanban-tags"><span class="badge badge-soft">FL-104</span><span class="badge badge-accent">High</span></div>
+                  <strong>Audit dark-mode focus rings</strong>
+                  <p>Verify 3:1 non-text contrast across all inputs.</p>
+                </button>
+                <button class="kanban-card" type="button" title="Click to advance stage">
+                  <div class="kanban-tags"><span class="badge badge-soft">FL-108</span><span class="badge badge-secondary">UI</span></div>
+                  <strong>Design empty-state illustrations</strong>
+                  <p>Use semantic SVG currentColor tokens.</p>
+                </button>
+              </div>
+            </div>
+            <div class="kanban-col" data-col="progress">
+              <div class="kanban-col-head"><span>◐ In Progress</span><strong class="kanban-count">2</strong></div>
+              <div class="kanban-list">
+                <button class="kanban-card" type="button" title="Click to advance stage">
+                  <div class="kanban-tags"><span class="badge badge-soft">FL-101</span><span class="badge badge-primary">Motion</span></div>
+                  <strong>Spring physics tab indicator</strong>
+                  <p>60fps GPU transform with zero layout shift.</p>
+                </button>
+                <button class="kanban-card" type="button" title="Click to advance stage">
+                  <div class="kanban-tags"><span class="badge badge-soft">FL-102</span><span class="badge badge-secondary">Docs</span></div>
+                  <strong>Export Figma Variables JSON</strong>
+                  <p>Sync Light &amp; Dark mode collections.</p>
+                </button>
+              </div>
+            </div>
+            <div class="kanban-col" data-col="done">
+              <div class="kanban-col-head"><span>● Completed</span><strong class="kanban-count">1</strong></div>
+              <div class="kanban-list">
+                <button class="kanban-card" type="button" title="Click to cycle stage">
+                  <div class="kanban-tags"><span class="badge badge-soft">FL-099</span><span class="badge badge-soft">Done</span></div>
+                  <strong>Expand library to 27 palettes</strong>
+                  <p>All 27 themes verified WCAG AAA.</p>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel I: Fintech Card & Digital Wallet -->
+        <div class="template-panel" data-panel="fintech">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-primary">Fintech &amp; Wallet · Glass Card</span>
+              <strong data-i18n="uiFintechTitle">Digital Banking, Virtual Card &amp; Ledger</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-fintech" type="button">✦ 复制此 UI 提示词</button>
+          </div>
+          <div class="fintech-grid">
+            <div class="fintech-left">
+              <div class="virtual-card">
+                <div class="vc-top">
+                  <span class="vc-brand">FLORIS BLACK</span>
+                  <span class="vc-chip">◈</span>
+                </div>
+                <div class="vc-balance">
+                  <span>Available Balance</span>
+                  <strong>$48,920.50</strong>
+                </div>
+                <div class="vc-bottom">
+                  <code>•••• •••• •••• 4092</code>
+                  <span>09 / 29</span>
+                </div>
+              </div>
+              <div class="fintech-actions">
+                <button class="btn btn-primary btn-sm burst-btn" type="button">↑ Transfer</button>
+                <button class="btn btn-secondary btn-sm" type="button">↓ Request</button>
+                <button class="btn btn-outline btn-sm" type="button">❄ Freeze</button>
+              </div>
+            </div>
+            <div class="spotlight-card fintech-ledger">
+              <div class="card-head">
+                <h4>Recent Transactions</h4>
+                <span class="badge badge-soft">October</span>
+              </div>
+              <div class="tx-list">
+                <div class="tx-item">
+                  <span class="tx-ico">✦</span>
+                  <div><strong>Figma Organization</strong><span>Design Tools · Today, 14:20</span></div>
+                  <strong class="tx-amt">-$45.00</strong>
+                </div>
+                <div class="tx-item">
+                  <span class="tx-ico is-in">↓</span>
+                  <div><strong>Stripe Payout</strong><span>Client Retainer · Yesterday</span></div>
+                  <strong class="tx-amt is-plus">+$6,400.00</strong>
+                </div>
+                <div class="tx-item">
+                  <span class="tx-ico">◈</span>
+                  <div><strong>Vercel Pro Hosting</strong><span>Cloud Infra · Oct 24</span></div>
+                  <strong class="tx-amt">-$20.00</strong>
+                </div>
+              </div>
+              <div class="budget-bar-box">
+                <div class="slider-top-label"><span>Monthly Cloud Budget</span><strong class="mono-val">68% used</strong></div>
+                <div class="budget-track"><div class="budget-fill" style="width:68%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel J: Auth Modal & Creator Profile Card -->
+        <div class="template-panel" data-panel="auth-profile">
+          <div class="ui-panel-bar">
+            <div>
+              <span class="badge badge-secondary">Auth &amp; Identity · Ready-to-Ship</span>
+              <strong data-i18n="uiAuthTitle">Sign-In Flow &amp; Creator Profile Card</strong>
+            </div>
+            <button class="prompt-trigger-btn" data-prompt-key="ui-auth-profile" type="button">✦ 复制此 UI 提示词</button>
+          </div>
+          <div class="auth-profile-grid">
+            <div class="spotlight-card auth-card">
+              <div class="auth-switch" id="authModeSwitch">
+                <button class="widget-pill active" data-amode="login" type="button">Sign In</button>
+                <button class="widget-pill" data-amode="signup" type="button">Create Account</button>
+              </div>
+              <h4 id="authHeading">Welcome back</h4>
+              <p class="widget-sub">Access your synced design tokens and saved workspaces.</p>
+              <div class="form-stack">
+                <label class="field">
+                  <span>Email Address</span>
+                  <input type="email" class="input" value="designer@floris.ui" />
+                </label>
+                <label class="field">
+                  <span>Password</span>
+                  <input type="password" class="input" value="••••••••••••" />
+                </label>
+              </div>
+              <button class="btn btn-primary btn-shimmer phone-cta burst-btn" id="authSubmitBtn" type="button">Sign In →</button>
+              <div class="auth-oauth-row">
+                <button class="btn btn-outline btn-sm" type="button">Continue with GitHub</button>
+                <button class="btn btn-outline btn-sm" type="button">Continue with Google</button>
+              </div>
+            </div>
+
+            <div class="spotlight-card profile-card">
+              <div class="profile-banner"></div>
+              <div class="profile-body">
+                <div class="profile-head-row">
+                  <div class="profile-avatar">FL</div>
+                  <button class="btn btn-primary btn-sm" id="profileFollowBtn" type="button">Follow ＋</button>
+                </div>
+                <h4>Linnea Chen</h4>
+                <span class="profile-handle">@linnea.design · Principal Systems Designer</span>
+                <p>Crafting botanical color palettes, optical glass interfaces, and 60fps interaction primitives for modern web &amp; mobile apps.</p>
+                <div class="profile-stats">
+                  <div><strong>27</strong><span>Palettes</span></div>
+                  <div><strong>14</strong><span>Motion Kits</span></div>
+                  <div><strong id="profileFollowers">4,820</strong><span>Followers</span></div>
+                </div>
+                <div class="comp-row">
+                  <span class="badge badge-soft">Design Systems</span>
+                  <span class="badge badge-soft">WebGL</span>
+                  <span class="badge badge-soft">SwiftUI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -779,6 +1873,6 @@
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=20261231g"></script>
 </body>
 </html>

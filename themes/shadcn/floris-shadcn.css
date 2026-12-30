@@ -1086,3 +1086,191 @@
   --radius: 0.75rem;
 }
 
+/* Blue Chrysanthemum & Porcelain */
+[data-theme="blue-chrysanthemum-porcelain"] {
+  --background: 38 38% 94%;
+  --foreground: 20 33% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 20 33% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 33% 11%;
+  --primary: 211 46% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 28 54% 89%;
+  --secondary-foreground: 24 41% 21%;
+  --muted: 40 33% 91%;
+  --muted-foreground: 24 16% 31%;
+  --accent: 122 31% 20%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 3 48% 47%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 38 25% 83%;
+  --input: 38 25% 83%;
+  --ring: 211 46% 45%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="blue-chrysanthemum-porcelain"] {
+  --background: 23 21% 7%;
+  --foreground: 40 33% 93%;
+  --card: 22 20% 11%;
+  --card-foreground: 40 33% 93%;
+  --popover: 22 20% 11%;
+  --popover-foreground: 40 33% 93%;
+  --primary: 210 46% 65%;
+  --primary-foreground: 214 28% 10%;
+  --secondary: 24 32% 17%;
+  --secondary-foreground: 28 56% 80%;
+  --muted: 26 19% 14%;
+  --muted-foreground: 30 13% 67%;
+  --accent: 28 56% 80%;
+  --accent-foreground: 23 21% 7%;
+  --destructive: 3 64% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 25 19% 19%;
+  --input: 25 19% 19%;
+  --ring: 210 46% 65%;
+  --radius: 0.75rem;
+}
+
+/* Crimson Dahlia & White Plum */
+[data-theme="crimson-dahlia-white-plum"] {
+  --background: 46 45% 94%;
+  --foreground: 30 6% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 30 6% 13%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 30 6% 13%;
+  --primary: 352 66% 34%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 354 24% 92%;
+  --secondary-foreground: 351 68% 17%;
+  --muted: 44 32% 91%;
+  --muted-foreground: 28 9% 33%;
+  --accent: 351 68% 17%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 353 51% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 40 21% 83%;
+  --input: 40 21% 83%;
+  --ring: 352 66% 34%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="crimson-dahlia-white-plum"] {
+  --background: 0 7% 8%;
+  --foreground: 47 44% 92%;
+  --card: 0 8% 12%;
+  --card-foreground: 47 44% 92%;
+  --popover: 0 8% 12%;
+  --popover-foreground: 47 44% 92%;
+  --primary: 353 65% 65%;
+  --primary-foreground: 350 30% 8%;
+  --secondary: 349 37% 17%;
+  --secondary-foreground: 352 63% 86%;
+  --muted: 8 10% 16%;
+  --muted-foreground: 30 11% 69%;
+  --accent: 47 44% 92%;
+  --accent-foreground: 0 7% 8%;
+  --destructive: 354 75% 69%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 6 9% 22%;
+  --input: 6 9% 22%;
+  --ring: 353 65% 65%;
+  --radius: 0.75rem;
+}
+
+/* Butterfly Ranunculus & Pond Vase */
+[data-theme="butterfly-ranunculus-pond"] {
+  --background: 60 43% 95%;
+  --foreground: 213 35% 16%;
+  --card: 0 0% 100%;
+  --card-foreground: 213 35% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 213 35% 16%;
+  --primary: 218 54% 49%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 53 84% 88%;
+  --secondary-foreground: 52 81% 16%;
+  --muted: 60 41% 89%;
+  --muted-foreground: 213 17% 38%;
+  --accent: 91 46% 31%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 48% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 120 10% 86%;
+  --input: 120 10% 86%;
+  --ring: 218 54% 49%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="butterfly-ranunculus-pond"] {
+  --background: 214 28% 10%;
+  --foreground: 67 31% 95%;
+  --card: 213 28% 14%;
+  --card-foreground: 67 31% 95%;
+  --popover: 213 28% 14%;
+  --popover-foreground: 67 31% 95%;
+  --primary: 196 60% 65%;
+  --primary-foreground: 205 39% 10%;
+  --secondary: 65 28% 16%;
+  --secondary-foreground: 56 81% 74%;
+  --muted: 212 27% 19%;
+  --muted-foreground: 211 21% 71%;
+  --accent: 56 81% 74%;
+  --accent-foreground: 214 28% 10%;
+  --destructive: 0 71% 69%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 213 26% 25%;
+  --input: 213 26% 25%;
+  --ring: 196 60% 65%;
+  --radius: 0.75rem;
+}
+
+/* Jinse · Fifty Strings */
+[data-theme="jinse-fifty-strings"] {
+  --background: 195 20% 96%;
+  --foreground: 208 18% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 208 18% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 208 18% 14%;
+  --primary: 207 27% 40%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 150 21% 91%;
+  --secondary-foreground: 154 22% 19%;
+  --muted: 195 21% 93%;
+  --muted-foreground: 210 12% 36%;
+  --accent: 355 39% 40%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 355 39% 40%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 197 18% 85%;
+  --input: 197 18% 85%;
+  --ring: 206 25% 55%;
+  --radius: 0.75rem;
+}
+
+.dark[data-theme="jinse-fifty-strings"] {
+  --background: 213 18% 10%;
+  --foreground: 200 20% 94%;
+  --card: 212 18% 14%;
+  --card-foreground: 200 20% 94%;
+  --popover: 212 18% 14%;
+  --popover-foreground: 200 20% 94%;
+  --primary: 206 35% 67%;
+  --primary-foreground: 210 22% 9%;
+  --secondary: 154 15% 18%;
+  --secondary-foreground: 149 18% 71%;
+  --muted: 212 18% 19%;
+  --muted-foreground: 209 13% 69%;
+  --accent: 40 50% 57%;
+  --accent-foreground: 213 18% 10%;
+  --destructive: 355 56% 66%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 213 17% 25%;
+  --input: 213 17% 25%;
+  --ring: 206 35% 67%;
+  --radius: 0.75rem;
+}
+

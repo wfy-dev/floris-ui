@@ -44,6 +44,12 @@ desktop.ini
 *.swp
 *.swo
 
+# Local video exports & screen recordings
+exports/
+*.mp4
+*.webm
+*.mov
+
 # Logs & local env
 *.log
 .env

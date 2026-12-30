@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Butterfly Ranunculus & Pond Vase (鹅黄花影 · 天青釉蓝) --- */
+[data-theme="butterfly-ranunculus-pond"],
+[data-theme="butterfly-ranunculus-pond"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F7EB;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EFEFD9;
+  --floris-surface-tint: #EBF5FA;
+  --floris-fg: #1B2838;
+  --floris-fg-muted: #516072;
+  --floris-primary: #3A6DC2;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FAF4C5;
+  --floris-secondary-fg: #4C4308;
+  --floris-accent: #4E732B;
+  --floris-accent-soft: #6EBEDB;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D8DFD8;
+  --floris-ring: #3A6DC2;
+  --floris-success: #447A38;
+  --floris-warning: #9E7A08;
+  --floris-danger: #BE4646;
+  --floris-swatch-petal-white: #F7F7EB;
+  --floris-swatch-butter-yellow: #F2EA86;
+  --floris-swatch-sky-glaze: #6EBEDB;
+  --floris-swatch-cobalt-ripple: #3A6DC2;
+  --floris-swatch-delphinium-blue: #87B0E0;
+  --floris-swatch-stem-green: #89B35C;
+  --floris-swatch-stamen-gold: #E8C138;
+}
+
+[data-theme="butterfly-ranunculus-pond"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #121820;
+  --floris-surface: #1A232E;
+  --floris-surface-alt: #232F3D;
+  --floris-surface-tint: #1E3242;
+  --floris-fg: #F5F6EE;
+  --floris-fg-muted: #A5B4C4;
+  --floris-primary: #6EBEDB;
+  --floris-primary-fg: #0F1A22;
+  --floris-secondary: #31331D;
+  --floris-secondary-fg: #F2EA86;
+  --floris-accent: #F2EA86;
+  --floris-accent-soft: #3A6DC2;
+  --floris-accent-fg: #121820;
+  --floris-border: #2E3D4F;
+  --floris-ring: #6EBEDB;
+  --floris-success: #89B35C;
+  --floris-warning: #E8C138;
+  --floris-danger: #E87676;
+  --floris-swatch-petal-white: #F7F7EB;
+  --floris-swatch-butter-yellow: #F2EA86;
+  --floris-swatch-sky-glaze: #6EBEDB;
+  --floris-swatch-cobalt-ripple: #3A6DC2;
+  --floris-swatch-delphinium-blue: #87B0E0;
+  --floris-swatch-stem-green: #89B35C;
+  --floris-swatch-stamen-gold: #E8C138;
+}
+

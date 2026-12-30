@@ -1,0 +1,63 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Jinse · Fifty Strings (锦瑟 · 雾蓝月白) --- */
+[data-theme="jinse-fifty-strings"],
+[data-theme="jinse-fifty-strings"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F3F6F7;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #E8EEF0;
+  --floris-surface-tint: #ECF2F0;
+  --floris-fg: #1E252B;
+  --floris-fg-muted: #525D68;
+  --floris-primary: #4B6982;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #E2ECE7;
+  --floris-secondary-fg: #263B32;
+  --floris-accent: #8E3F45;
+  --floris-accent-soft: #C9A45C;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D2DCE0;
+  --floris-ring: #6F8FA8;
+  --floris-success: #42755D;
+  --floris-warning: #9D782B;
+  --floris-danger: #8E3F45;
+  --floris-swatch-mist-blue: #6F8FA8;
+  --floris-swatch-moon-white: #E8EEF0;
+  --floris-swatch-jade-celadon: #A8C3B5;
+  --floris-swatch-warm-gold: #C9A45C;
+  --floris-swatch-dusk-violet: #7A6B86;
+  --floris-swatch-cuckoo-crimson: #8E3F45;
+}
+
+[data-theme="jinse-fifty-strings"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #15191E;
+  --floris-surface: #1E242B;
+  --floris-surface-alt: #272F38;
+  --floris-surface-tint: #252A36;
+  --floris-fg: #EDF1F3;
+  --floris-fg-muted: #A5B0BA;
+  --floris-primary: #8FB0C9;
+  --floris-primary-fg: #12171C;
+  --floris-secondary: #283630;
+  --floris-secondary-fg: #A8C3B5;
+  --floris-accent: #C9A45C;
+  --floris-accent-soft: #7A6B86;
+  --floris-accent-fg: #15191E;
+  --floris-border: #343E4A;
+  --floris-ring: #8FB0C9;
+  --floris-success: #7FC2A1;
+  --floris-warning: #C9A45C;
+  --floris-danger: #D97880;
+  --floris-swatch-mist-blue: #6F8FA8;
+  --floris-swatch-moon-white: #E8EEF0;
+  --floris-swatch-jade-celadon: #A8C3B5;
+  --floris-swatch-warm-gold: #C9A45C;
+  --floris-swatch-dusk-violet: #7A6B86;
+  --floris-swatch-cuckoo-crimson: #8E3F45;
+}
+

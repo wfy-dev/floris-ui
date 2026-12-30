@@ -1385,3 +1385,241 @@
   --floris-swatch-glazed-black: #151414;
 }
 
+/* --- Blue Chrysanthemum & Porcelain (青花靛蓝 · 冰蓝菊影) --- */
+[data-theme="blue-chrysanthemum-porcelain"],
+[data-theme="blue-chrysanthemum-porcelain"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F6F2EB;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #F0EBE1;
+  --floris-surface-tint: #EAF1F8;
+  --floris-fg: #241812;
+  --floris-fg-muted: #5C4D43;
+  --floris-primary: #3D6FA6;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #F2E2D4;
+  --floris-secondary-fg: #4A301F;
+  --floris-accent: #234224;
+  --floris-accent-soft: #7BA5CE;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DED6C8;
+  --floris-ring: #3D6FA6;
+  --floris-success: #2E6B47;
+  --floris-warning: #A87226;
+  --floris-danger: #B2433E;
+  --floris-swatch-porcelain-blue: #3D6FA6;
+  --floris-swatch-frost-sky-blue: #7BA5CE;
+  --floris-swatch-pine-needle-green: #234224;
+  --floris-swatch-warm-wall-peach: #E8C9AE;
+  --floris-swatch-porcelain-ivory: #F0EBE1;
+  --floris-swatch-walnut-wood: #6B472E;
+  --floris-swatch-dark-curtain-brown: #332118;
+}
+
+[data-theme="blue-chrysanthemum-porcelain"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #17120F;
+  --floris-surface: #211A16;
+  --floris-surface-alt: #2B231D;
+  --floris-surface-tint: #1D2733;
+  --floris-fg: #F3EFE7;
+  --floris-fg-muted: #B6ABA0;
+  --floris-primary: #7BA5CE;
+  --floris-primary-fg: #121820;
+  --floris-secondary: #38281D;
+  --floris-secondary-fg: #E8C9AE;
+  --floris-accent: #E8C9AE;
+  --floris-accent-soft: #3D6FA6;
+  --floris-accent-fg: #17120F;
+  --floris-border: #3B3028;
+  --floris-ring: #7BA5CE;
+  --floris-success: #6FBF8E;
+  --floris-warning: #E2AE61;
+  --floris-danger: #E07872;
+  --floris-swatch-porcelain-blue: #3D6FA6;
+  --floris-swatch-frost-sky-blue: #7BA5CE;
+  --floris-swatch-pine-needle-green: #234224;
+  --floris-swatch-warm-wall-peach: #E8C9AE;
+  --floris-swatch-porcelain-ivory: #F0EBE1;
+  --floris-swatch-walnut-wood: #6B472E;
+  --floris-swatch-dark-curtain-brown: #332118;
+}
+
+/* --- Crimson Dahlia & White Plum (墨红丝绒 · 玉梅霜白) --- */
+[data-theme="crimson-dahlia-white-plum"],
+[data-theme="crimson-dahlia-white-plum"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F4EA;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EFEBE0;
+  --floris-surface-tint: #F8ECEE;
+  --floris-fg: #242220;
+  --floris-fg-muted: #5C544D;
+  --floris-primary: #8F1D2C;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #EFE5E6;
+  --floris-secondary-fg: #4A0E17;
+  --floris-accent: #4A0E17;
+  --floris-accent-soft: #B23A48;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DDD7CB;
+  --floris-ring: #8F1D2C;
+  --floris-success: #3F6F52;
+  --floris-warning: #A67228;
+  --floris-danger: #B23A48;
+  --floris-swatch-velvet-burgundy: #4A0E17;
+  --floris-swatch-crimson-chrysanthemum: #8F1D2C;
+  --floris-swatch-ruby-orchid: #B23A48;
+  --floris-swatch-silk-ivory: #F3EFE0;
+  --floris-swatch-plum-blossom-white: #E6E3DC;
+  --floris-swatch-gnarled-bark: #4E3C2D;
+  --floris-swatch-aged-bronze: #242220;
+}
+
+[data-theme="crimson-dahlia-white-plum"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #171414;
+  --floris-surface: #211C1C;
+  --floris-surface-alt: #2C2524;
+  --floris-surface-tint: #331B1F;
+  --floris-fg: #F3EFE0;
+  --floris-fg-muted: #B8AFA6;
+  --floris-primary: #E06B79;
+  --floris-primary-fg: #1A0E10;
+  --floris-secondary: #3D1C22;
+  --floris-secondary-fg: #F2C6CC;
+  --floris-accent: #F3EFE0;
+  --floris-accent-soft: #8F1D2C;
+  --floris-accent-fg: #171414;
+  --floris-border: #3D3433;
+  --floris-ring: #E06B79;
+  --floris-success: #76B890;
+  --floris-warning: #DFAD61;
+  --floris-danger: #EB7380;
+  --floris-swatch-velvet-burgundy: #4A0E17;
+  --floris-swatch-crimson-chrysanthemum: #8F1D2C;
+  --floris-swatch-ruby-orchid: #B23A48;
+  --floris-swatch-silk-ivory: #F3EFE0;
+  --floris-swatch-plum-blossom-white: #E6E3DC;
+  --floris-swatch-gnarled-bark: #4E3C2D;
+  --floris-swatch-aged-bronze: #242220;
+}
+
+/* --- Butterfly Ranunculus & Pond Vase (鹅黄花影 · 天青釉蓝) --- */
+[data-theme="butterfly-ranunculus-pond"],
+[data-theme="butterfly-ranunculus-pond"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F7F7EB;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #EFEFD9;
+  --floris-surface-tint: #EBF5FA;
+  --floris-fg: #1B2838;
+  --floris-fg-muted: #516072;
+  --floris-primary: #3A6DC2;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #FAF4C5;
+  --floris-secondary-fg: #4C4308;
+  --floris-accent: #4E732B;
+  --floris-accent-soft: #6EBEDB;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D8DFD8;
+  --floris-ring: #3A6DC2;
+  --floris-success: #447A38;
+  --floris-warning: #9E7A08;
+  --floris-danger: #BE4646;
+  --floris-swatch-petal-white: #F7F7EB;
+  --floris-swatch-butter-yellow: #F2EA86;
+  --floris-swatch-sky-glaze: #6EBEDB;
+  --floris-swatch-cobalt-ripple: #3A6DC2;
+  --floris-swatch-delphinium-blue: #87B0E0;
+  --floris-swatch-stem-green: #89B35C;
+  --floris-swatch-stamen-gold: #E8C138;
+}
+
+[data-theme="butterfly-ranunculus-pond"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #121820;
+  --floris-surface: #1A232E;
+  --floris-surface-alt: #232F3D;
+  --floris-surface-tint: #1E3242;
+  --floris-fg: #F5F6EE;
+  --floris-fg-muted: #A5B4C4;
+  --floris-primary: #6EBEDB;
+  --floris-primary-fg: #0F1A22;
+  --floris-secondary: #31331D;
+  --floris-secondary-fg: #F2EA86;
+  --floris-accent: #F2EA86;
+  --floris-accent-soft: #3A6DC2;
+  --floris-accent-fg: #121820;
+  --floris-border: #2E3D4F;
+  --floris-ring: #6EBEDB;
+  --floris-success: #89B35C;
+  --floris-warning: #E8C138;
+  --floris-danger: #E87676;
+  --floris-swatch-petal-white: #F7F7EB;
+  --floris-swatch-butter-yellow: #F2EA86;
+  --floris-swatch-sky-glaze: #6EBEDB;
+  --floris-swatch-cobalt-ripple: #3A6DC2;
+  --floris-swatch-delphinium-blue: #87B0E0;
+  --floris-swatch-stem-green: #89B35C;
+  --floris-swatch-stamen-gold: #E8C138;
+}
+
+/* --- Jinse · Fifty Strings (锦瑟 · 雾蓝月白) --- */
+[data-theme="jinse-fifty-strings"],
+[data-theme="jinse-fifty-strings"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F3F6F7;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #E8EEF0;
+  --floris-surface-tint: #ECF2F0;
+  --floris-fg: #1E252B;
+  --floris-fg-muted: #525D68;
+  --floris-primary: #4B6982;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #E2ECE7;
+  --floris-secondary-fg: #263B32;
+  --floris-accent: #8E3F45;
+  --floris-accent-soft: #C9A45C;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #D2DCE0;
+  --floris-ring: #6F8FA8;
+  --floris-success: #42755D;
+  --floris-warning: #9D782B;
+  --floris-danger: #8E3F45;
+  --floris-swatch-mist-blue: #6F8FA8;
+  --floris-swatch-moon-white: #E8EEF0;
+  --floris-swatch-jade-celadon: #A8C3B5;
+  --floris-swatch-warm-gold: #C9A45C;
+  --floris-swatch-dusk-violet: #7A6B86;
+  --floris-swatch-cuckoo-crimson: #8E3F45;
+}
+
+[data-theme="jinse-fifty-strings"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #15191E;
+  --floris-surface: #1E242B;
+  --floris-surface-alt: #272F38;
+  --floris-surface-tint: #252A36;
+  --floris-fg: #EDF1F3;
+  --floris-fg-muted: #A5B0BA;
+  --floris-primary: #8FB0C9;
+  --floris-primary-fg: #12171C;
+  --floris-secondary: #283630;
+  --floris-secondary-fg: #A8C3B5;
+  --floris-accent: #C9A45C;
+  --floris-accent-soft: #7A6B86;
+  --floris-accent-fg: #15191E;
+  --floris-border: #343E4A;
+  --floris-ring: #8FB0C9;
+  --floris-success: #7FC2A1;
+  --floris-warning: #C9A45C;
+  --floris-danger: #D97880;
+  --floris-swatch-mist-blue: #6F8FA8;
+  --floris-swatch-moon-white: #E8EEF0;
+  --floris-swatch-jade-celadon: #A8C3B5;
+  --floris-swatch-warm-gold: #C9A45C;
+  --floris-swatch-dusk-violet: #7A6B86;
+  --floris-swatch-cuckoo-crimson: #8E3F45;
+}
+

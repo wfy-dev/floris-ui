@@ -9,7 +9,7 @@
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-4A392E.svg?style=flat-square)](./LICENSE)
-[![Themes](https://img.shields.io/badge/Themes-23%20套主题%20×%20明暗双模式-C96B85.svg?style=flat-square)](#配色画廊)
+[![Themes](https://img.shields.io/badge/Themes-27%20套主题%20×%20明暗双模式-C96B85.svg?style=flat-square)](#配色画廊)
 [![WCAG](https://img.shields.io/badge/Accessibility-WCAG%20AA%2FAAA-2B5421.svg?style=flat-square)](#设计架构)
 [![Zero Dependencies](https://img.shields.io/badge/Build-零依赖一键构建-0F38B8.svg?style=flat-square)](#持续扩展新配色)
 
@@ -241,6 +241,42 @@
 
 - **适用场景**：消费级 App / 新品发布页 / 交互看板　|　**正文对比度**：亮色 `16.98:1` · 暗色 `16.84:1` (WCAG AAA)
 - **Tokens**: `#F8C60C` · `#8391DC` · `#466275` · `#A59E94` · `#5D3F31` · `#C5C8C7` · `#151414`
+
+### 青花靛蓝 · 冰蓝菊影 · Blue Chrysanthemum & Porcelain
+
+> 东方雅韵 · 青花素瓷 · 温润木案 — 清冷雅致的蓝菊与苍翠蓬莱松在暖调灯光与深褐木案衬托下，青花瓷瓶温润古朴，尽显东方雅韵。
+
+![Blue Chrysanthemum & Porcelain](./assets/palettes/blue-chrysanthemum-porcelain.svg)
+
+- **适用场景**：国风品牌 / 茶器瓷艺 / 美学作品集　|　**正文对比度**：亮色 `15.5:1` · 暗色 `16.21:1` (WCAG AAA)
+- **Tokens**: `#3D6FA6` · `#7BA5CE` · `#234224` · `#E8C9AE` · `#F0EBE1` · `#6B472E` · `#332118`
+
+### 墨红丝绒 · 玉梅霜白 · Crimson Dahlia & White Plum
+
+> 东方美学 · 浓烈深沉 · 古雅张力 — 浓烈深沉的墨红与绛红花朵在素雅米白底色上舒展，白梅轻盈点缀，古枝与玄铁花器稳重托底，尽显东方美学张力。
+
+![Crimson Dahlia & White Plum](./assets/palettes/crimson-dahlia-white-plum.svg)
+
+- **适用场景**：高定美学 / 艺术策展 / 酒饮私宴　|　**正文对比度**：亮色 `14.41:1` · 暗色 `15.9:1` (WCAG AAA)
+- **Tokens**: `#4A0E17` · `#8F1D2C` · `#B23A48` · `#F3EFE0` · `#E6E3DC` · `#4E3C2D` · `#242220`
+
+### 鹅黄花影 · 天青釉蓝 · Butterfly Ranunculus & Pond Vase
+
+> 莫奈春日 · 清透轻盈 · 池塘釉彩 — 清透的霜白与嫩黄花瓣轻盈舒展，与釉面斑驳的蓝绿睡莲瓶相映，宛如莫奈笔下的春日池塘。
+
+![Butterfly Ranunculus & Pond Vase](./assets/palettes/butterfly-ranunculus-pond.svg)
+
+- **适用场景**：生活方式 App / 花艺工作室 / 轻盈博客　|　**正文对比度**：亮色 `13.83:1` · 暗色 `16.39:1` (WCAG AAA)
+- **Tokens**: `#F7F7EB` · `#F2EA86` · `#6EBEDB` · `#3A6DC2` · `#87B0E0` · `#89B35C` · `#E8C138`
+
+### 锦瑟 · 雾蓝月白 · Jinse · Fifty Strings
+
+> 唐诗雅韵 · 沧海月明 · 古雅清冷 — 取意“锦瑟无端五十弦”，雾蓝与月白如沧海月明，玉青暖金衬以黛紫鹃红，清冷诗意、古雅隽永。
+
+![Jinse · Fifty Strings](./assets/palettes/jinse-fifty-strings.svg)
+
+- **适用场景**：国风音乐 / 诗词阅读 / 数字文博　|　**正文对比度**：亮色 `14.27:1` · 暗色 `15.53:1` (WCAG AAA)
+- **Tokens**: `#6F8FA8` · `#E8EEF0` · `#A8C3B5` · `#C9A45C` · `#7A6B86` · `#8E3F45`
 
 <!-- FLORIS:PALETTES:END -->
 

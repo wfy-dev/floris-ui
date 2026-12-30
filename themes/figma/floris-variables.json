@@ -4536,6 +4536,788 @@
           "value": "#151414"
         }
       ]
+    },
+    {
+      "name": "Floris / Blue Chrysanthemum & Porcelain",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "semantic/bg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F6F2EB",
+            "Dark": "#17120F"
+          }
+        },
+        {
+          "name": "semantic/surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#211A16"
+          }
+        },
+        {
+          "name": "semantic/surfaceAlt",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F0EBE1",
+            "Dark": "#2B231D"
+          }
+        },
+        {
+          "name": "semantic/surfaceTint",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#EAF1F8",
+            "Dark": "#1D2733"
+          }
+        },
+        {
+          "name": "semantic/fg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#241812",
+            "Dark": "#F3EFE7"
+          }
+        },
+        {
+          "name": "semantic/fgMuted",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#5C4D43",
+            "Dark": "#B6ABA0"
+          }
+        },
+        {
+          "name": "semantic/primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#3D6FA6",
+            "Dark": "#7BA5CE"
+          }
+        },
+        {
+          "name": "semantic/primaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#121820"
+          }
+        },
+        {
+          "name": "semantic/secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F2E2D4",
+            "Dark": "#38281D"
+          }
+        },
+        {
+          "name": "semantic/secondaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#4A301F",
+            "Dark": "#E8C9AE"
+          }
+        },
+        {
+          "name": "semantic/accent",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#234224",
+            "Dark": "#E8C9AE"
+          }
+        },
+        {
+          "name": "semantic/accentSoft",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#7BA5CE",
+            "Dark": "#3D6FA6"
+          }
+        },
+        {
+          "name": "semantic/accentFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#17120F"
+          }
+        },
+        {
+          "name": "semantic/border",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#DED6C8",
+            "Dark": "#3B3028"
+          }
+        },
+        {
+          "name": "semantic/ring",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#3D6FA6",
+            "Dark": "#7BA5CE"
+          }
+        },
+        {
+          "name": "semantic/success",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#2E6B47",
+            "Dark": "#6FBF8E"
+          }
+        },
+        {
+          "name": "semantic/warning",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#A87226",
+            "Dark": "#E2AE61"
+          }
+        },
+        {
+          "name": "semantic/danger",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#B2433E",
+            "Dark": "#E07872"
+          }
+        }
+      ],
+      "rawSwatches": [
+        {
+          "name": "swatch/porcelain-blue",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#3D6FA6"
+        },
+        {
+          "name": "swatch/frost-sky-blue",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#7BA5CE"
+        },
+        {
+          "name": "swatch/pine-needle-green",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#234224"
+        },
+        {
+          "name": "swatch/warm-wall-peach",
+          "type": "COLOR",
+          "role": "Background",
+          "value": "#E8C9AE"
+        },
+        {
+          "name": "swatch/porcelain-ivory",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#F0EBE1"
+        },
+        {
+          "name": "swatch/walnut-wood",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#6B472E"
+        },
+        {
+          "name": "swatch/dark-curtain-brown",
+          "type": "COLOR",
+          "role": "Grounding",
+          "value": "#332118"
+        }
+      ]
+    },
+    {
+      "name": "Floris / Crimson Dahlia & White Plum",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "semantic/bg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F7F4EA",
+            "Dark": "#171414"
+          }
+        },
+        {
+          "name": "semantic/surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#211C1C"
+          }
+        },
+        {
+          "name": "semantic/surfaceAlt",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#EFEBE0",
+            "Dark": "#2C2524"
+          }
+        },
+        {
+          "name": "semantic/surfaceTint",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F8ECEE",
+            "Dark": "#331B1F"
+          }
+        },
+        {
+          "name": "semantic/fg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#242220",
+            "Dark": "#F3EFE0"
+          }
+        },
+        {
+          "name": "semantic/fgMuted",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#5C544D",
+            "Dark": "#B8AFA6"
+          }
+        },
+        {
+          "name": "semantic/primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#8F1D2C",
+            "Dark": "#E06B79"
+          }
+        },
+        {
+          "name": "semantic/primaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#1A0E10"
+          }
+        },
+        {
+          "name": "semantic/secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#EFE5E6",
+            "Dark": "#3D1C22"
+          }
+        },
+        {
+          "name": "semantic/secondaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#4A0E17",
+            "Dark": "#F2C6CC"
+          }
+        },
+        {
+          "name": "semantic/accent",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#4A0E17",
+            "Dark": "#F3EFE0"
+          }
+        },
+        {
+          "name": "semantic/accentSoft",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#B23A48",
+            "Dark": "#8F1D2C"
+          }
+        },
+        {
+          "name": "semantic/accentFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#171414"
+          }
+        },
+        {
+          "name": "semantic/border",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#DDD7CB",
+            "Dark": "#3D3433"
+          }
+        },
+        {
+          "name": "semantic/ring",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#8F1D2C",
+            "Dark": "#E06B79"
+          }
+        },
+        {
+          "name": "semantic/success",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#3F6F52",
+            "Dark": "#76B890"
+          }
+        },
+        {
+          "name": "semantic/warning",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#A67228",
+            "Dark": "#DFAD61"
+          }
+        },
+        {
+          "name": "semantic/danger",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#B23A48",
+            "Dark": "#EB7380"
+          }
+        }
+      ],
+      "rawSwatches": [
+        {
+          "name": "swatch/velvet-burgundy",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#4A0E17"
+        },
+        {
+          "name": "swatch/crimson-chrysanthemum",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#8F1D2C"
+        },
+        {
+          "name": "swatch/ruby-orchid",
+          "type": "COLOR",
+          "role": "Accent",
+          "value": "#B23A48"
+        },
+        {
+          "name": "swatch/silk-ivory",
+          "type": "COLOR",
+          "role": "Background",
+          "value": "#F3EFE0"
+        },
+        {
+          "name": "swatch/plum-blossom-white",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#E6E3DC"
+        },
+        {
+          "name": "swatch/gnarled-bark",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#4E3C2D"
+        },
+        {
+          "name": "swatch/aged-bronze",
+          "type": "COLOR",
+          "role": "Grounding",
+          "value": "#242220"
+        }
+      ]
+    },
+    {
+      "name": "Floris / Butterfly Ranunculus & Pond Vase",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "semantic/bg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F7F7EB",
+            "Dark": "#121820"
+          }
+        },
+        {
+          "name": "semantic/surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#1A232E"
+          }
+        },
+        {
+          "name": "semantic/surfaceAlt",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#EFEFD9",
+            "Dark": "#232F3D"
+          }
+        },
+        {
+          "name": "semantic/surfaceTint",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#EBF5FA",
+            "Dark": "#1E3242"
+          }
+        },
+        {
+          "name": "semantic/fg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#1B2838",
+            "Dark": "#F5F6EE"
+          }
+        },
+        {
+          "name": "semantic/fgMuted",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#516072",
+            "Dark": "#A5B4C4"
+          }
+        },
+        {
+          "name": "semantic/primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#3A6DC2",
+            "Dark": "#6EBEDB"
+          }
+        },
+        {
+          "name": "semantic/primaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#0F1A22"
+          }
+        },
+        {
+          "name": "semantic/secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FAF4C5",
+            "Dark": "#31331D"
+          }
+        },
+        {
+          "name": "semantic/secondaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#4C4308",
+            "Dark": "#F2EA86"
+          }
+        },
+        {
+          "name": "semantic/accent",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#4E732B",
+            "Dark": "#F2EA86"
+          }
+        },
+        {
+          "name": "semantic/accentSoft",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#6EBEDB",
+            "Dark": "#3A6DC2"
+          }
+        },
+        {
+          "name": "semantic/accentFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#121820"
+          }
+        },
+        {
+          "name": "semantic/border",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#D8DFD8",
+            "Dark": "#2E3D4F"
+          }
+        },
+        {
+          "name": "semantic/ring",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#3A6DC2",
+            "Dark": "#6EBEDB"
+          }
+        },
+        {
+          "name": "semantic/success",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#447A38",
+            "Dark": "#89B35C"
+          }
+        },
+        {
+          "name": "semantic/warning",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#9E7A08",
+            "Dark": "#E8C138"
+          }
+        },
+        {
+          "name": "semantic/danger",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#BE4646",
+            "Dark": "#E87676"
+          }
+        }
+      ],
+      "rawSwatches": [
+        {
+          "name": "swatch/petal-white",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#F7F7EB"
+        },
+        {
+          "name": "swatch/butter-yellow",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#F2EA86"
+        },
+        {
+          "name": "swatch/sky-glaze",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#6EBEDB"
+        },
+        {
+          "name": "swatch/cobalt-ripple",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#3A6DC2"
+        },
+        {
+          "name": "swatch/delphinium-blue",
+          "type": "COLOR",
+          "role": "Accent",
+          "value": "#87B0E0"
+        },
+        {
+          "name": "swatch/stem-green",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#89B35C"
+        },
+        {
+          "name": "swatch/stamen-gold",
+          "type": "COLOR",
+          "role": "Accent",
+          "value": "#E8C138"
+        }
+      ]
+    },
+    {
+      "name": "Floris / Jinse · Fifty Strings",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "semantic/bg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#F3F6F7",
+            "Dark": "#15191E"
+          }
+        },
+        {
+          "name": "semantic/surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#1E242B"
+          }
+        },
+        {
+          "name": "semantic/surfaceAlt",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#E8EEF0",
+            "Dark": "#272F38"
+          }
+        },
+        {
+          "name": "semantic/surfaceTint",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#ECF2F0",
+            "Dark": "#252A36"
+          }
+        },
+        {
+          "name": "semantic/fg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#1E252B",
+            "Dark": "#EDF1F3"
+          }
+        },
+        {
+          "name": "semantic/fgMuted",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#525D68",
+            "Dark": "#A5B0BA"
+          }
+        },
+        {
+          "name": "semantic/primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#4B6982",
+            "Dark": "#8FB0C9"
+          }
+        },
+        {
+          "name": "semantic/primaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#12171C"
+          }
+        },
+        {
+          "name": "semantic/secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#E2ECE7",
+            "Dark": "#283630"
+          }
+        },
+        {
+          "name": "semantic/secondaryFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#263B32",
+            "Dark": "#A8C3B5"
+          }
+        },
+        {
+          "name": "semantic/accent",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#8E3F45",
+            "Dark": "#C9A45C"
+          }
+        },
+        {
+          "name": "semantic/accentSoft",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#C9A45C",
+            "Dark": "#7A6B86"
+          }
+        },
+        {
+          "name": "semantic/accentFg",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#15191E"
+          }
+        },
+        {
+          "name": "semantic/border",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#D2DCE0",
+            "Dark": "#343E4A"
+          }
+        },
+        {
+          "name": "semantic/ring",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#6F8FA8",
+            "Dark": "#8FB0C9"
+          }
+        },
+        {
+          "name": "semantic/success",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#42755D",
+            "Dark": "#7FC2A1"
+          }
+        },
+        {
+          "name": "semantic/warning",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#9D782B",
+            "Dark": "#C9A45C"
+          }
+        },
+        {
+          "name": "semantic/danger",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": "#8E3F45",
+            "Dark": "#D97880"
+          }
+        }
+      ],
+      "rawSwatches": [
+        {
+          "name": "swatch/mist-blue",
+          "type": "COLOR",
+          "role": "Dominant",
+          "value": "#6F8FA8"
+        },
+        {
+          "name": "swatch/moon-white",
+          "type": "COLOR",
+          "role": "Background",
+          "value": "#E8EEF0"
+        },
+        {
+          "name": "swatch/jade-celadon",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#A8C3B5"
+        },
+        {
+          "name": "swatch/warm-gold",
+          "type": "COLOR",
+          "role": "Accent",
+          "value": "#C9A45C"
+        },
+        {
+          "name": "swatch/dusk-violet",
+          "type": "COLOR",
+          "role": "Supporting",
+          "value": "#7A6B86"
+        },
+        {
+          "name": "swatch/cuckoo-crimson",
+          "type": "COLOR",
+          "role": "Accent",
+          "value": "#8E3F45"
+        }
+      ]
     }
   ]
 }

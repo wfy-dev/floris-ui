@@ -41,3 +41,7 @@ Design and implement a native-feeling mobile app interface strictly following **
 | **Antique Gold & Rust Rose** (`antique-gold-rust-rose`) | `#F7F1E8` / `#9C3D22` / `#1E7A75` | `#1A1310` / `#E0A948` / `#3EC2BA` |
 | **Clematis & Cobalt Blue** (`clematis-cobalt-blue`) | `#F4F3F6` / `#4A195A` / `#1341A4` | `#141018` / `#ECCD61` / `#8FAFF5` |
 | **Golden Trumpet & Plumbago** (`golden-trumpet-plumbago`) | `#F6F6F3` / `#3A5263` / `#5D3F31` | `#141416` / `#F8C60C` / `#99A6EB` |
+| **Blue Chrysanthemum & Porcelain** (`blue-chrysanthemum-porcelain`) | `#F6F2EB` / `#3D6FA6` / `#234224` | `#17120F` / `#7BA5CE` / `#E8C9AE` |
+| **Crimson Dahlia & White Plum** (`crimson-dahlia-white-plum`) | `#F7F4EA` / `#8F1D2C` / `#4A0E17` | `#171414` / `#E06B79` / `#F3EFE0` |
+| **Butterfly Ranunculus & Pond Vase** (`butterfly-ranunculus-pond`) | `#F7F7EB` / `#3A6DC2` / `#4E732B` | `#121820` / `#6EBEDB` / `#F2EA86` |
+| **Jinse · Fifty Strings** (`jinse-fifty-strings`) | `#F3F6F7` / `#4B6982` / `#8E3F45` | `#15191E` / `#8FB0C9` / `#C9A45C` |

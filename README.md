@@ -9,7 +9,7 @@
 [English](./README.md) · [简体中文](./README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-4A392E.svg?style=flat-square)](./LICENSE)
-[![Themes](https://img.shields.io/badge/Themes-23%20Palettes%20×%20Light%2FDark-C96B85.svg?style=flat-square)](#palette-gallery)
+[![Themes](https://img.shields.io/badge/Themes-27%20Palettes%20×%20Light%2FDark-C96B85.svg?style=flat-square)](#palette-gallery)
 [![WCAG](https://img.shields.io/badge/Accessibility-WCAG%20AA%2FAAA-2B5421.svg?style=flat-square)](#design-architecture)
 [![Zero Dependencies](https://img.shields.io/badge/Build-Zero%20Dependencies-0F38B8.svg?style=flat-square)](#adding-new-palettes)
 
@@ -241,6 +241,42 @@ Most open-source color systems lean toward neon gradients or sterile corporate b
 
 - **Best for**: Consumer App / Product Launch / Interactive Dashboard | **Body Contrast**: Light `16.98:1` · Dark `16.84:1` (WCAG AAA)
 - **Tokens**: `#F8C60C` · `#8391DC` · `#466275` · `#A59E94` · `#5D3F31` · `#C5C8C7` · `#151414`
+
+### Blue Chrysanthemum & Porcelain
+
+> Eastern Elegance · Porcelain · Warm Wood — Crisp porcelain blue and frost sky blooms paired with pine needle green, warm wall peach, and rich walnut wood.
+
+![Blue Chrysanthemum & Porcelain](./assets/palettes/blue-chrysanthemum-porcelain.svg)
+
+- **Best for**: Cultural Brand / Tea & Ceramics / Editorial Portfolio | **Body Contrast**: Light `15.5:1` · Dark `16.21:1` (WCAG AAA)
+- **Tokens**: `#3D6FA6` · `#7BA5CE` · `#234224` · `#E8C9AE` · `#F0EBE1` · `#6B472E` · `#332118`
+
+### Crimson Dahlia & White Plum
+
+> Dramatic Oriental · Velvet · Poised — Deep velvet burgundy and crimson chrysanthemum blossoms poised over silk ivory, white plum, gnarled bark, and aged bronze.
+
+![Crimson Dahlia & White Plum](./assets/palettes/crimson-dahlia-white-plum.svg)
+
+- **Best for**: Luxury Fashion / Art Exhibition / Wine & Culinary | **Body Contrast**: Light `14.41:1` · Dark `15.9:1` (WCAG AAA)
+- **Tokens**: `#4A0E17` · `#8F1D2C` · `#B23A48` · `#F3EFE0` · `#E6E3DC` · `#4E3C2D` · `#242220`
+
+### Butterfly Ranunculus & Pond Vase
+
+> Monet Spring · Luminous · Airy — Luminous petal white and butter yellow ranunculus paired with sky glaze, cobalt ripple, stem green, and stamen gold.
+
+![Butterfly Ranunculus & Pond Vase](./assets/palettes/butterfly-ranunculus-pond.svg)
+
+- **Best for**: Lifestyle App / Botanical Studio / Creative Blog | **Body Contrast**: Light `13.83:1` · Dark `16.39:1` (WCAG AAA)
+- **Tokens**: `#F7F7EB` · `#F2EA86` · `#6EBEDB` · `#3A6DC2` · `#87B0E0` · `#89B35C` · `#E8C138`
+
+### Jinse · Fifty Strings
+
+> Tang Poetry · Ethereal · Refined — Inspired by Li Shangyin's classic poem 'Jinse', blending mist blue and moon white with jade celadon, warm gold, dusk violet, and cuckoo crimson.
+
+![Jinse · Fifty Strings](./assets/palettes/jinse-fifty-strings.svg)
+
+- **Best for**: Music & Audio / Reading App / Cultural Museum | **Body Contrast**: Light `14.27:1` · Dark `15.53:1` (WCAG AAA)
+- **Tokens**: `#6F8FA8` · `#E8EEF0` · `#A8C3B5` · `#C9A45C` · `#7A6B86` · `#8E3F45`
 
 <!-- FLORIS:PALETTES:END -->
 

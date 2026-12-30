@@ -1,4 +1,7 @@
 import { PALETTES } from './data/palettes.js';
+import { getKitPromptSpec, initKitLibrary } from './kit-library.js?v=20261231g';
+import { getAnimPromptSpec, initAnimationsLab } from './animations-lab.js?v=20261231g';
+import { getMicroWidgetPromptSpec, initMicroWidgets } from './micro-widgets.js?v=20261231g';
 
 const I18N = {
   en: {
@@ -6,9 +9,9 @@ const I18N = {
     navPlayground: 'Web & Mobile',
     navPrompts: 'AI Prompts',
     navExport: 'Tokens',
-    heroBadge: 'Open-Source Web & Mobile Color System · 23 Themes × Liquid Glass & Motion',
+    heroBadge: 'Open-Source Web & Mobile Color System · 27 Themes × Liquid Glass & Motion',
     heroLine1: 'Color & motion crafted for',
-    heroSub: '23 curated palettes engineered into WCAG-verified Light & Dark tokens, iOS Liquid Glass refraction, 60fps motion primitives, and copy-ready AI Prompts.',
+    heroSub: '27 curated palettes engineered into WCAG-verified Light & Dark tokens, iOS Liquid Glass refraction, 60fps motion primitives, and copy-ready AI Prompts.',
     ctaExplore: 'Preview Mobile & Web',
     ctaPrompts: 'Copy AI Prompt ✦',
     activeThemeLabel: 'Active Theme · Click for Ripple Transition',
@@ -20,9 +23,34 @@ const I18N = {
     playgroundTitle: 'Redesigned Mobile App & Web Interfaces',
     playgroundDesc: 'Tap the mobile bottom bar to switch between 4 live screens, or trigger a Dynamic Island notification.',
     tabMobile: 'Mobile App',
+    tabAiChat: 'AI Chat',
     tabSaas: 'Web SaaS',
-    tabEditorial: 'Web Editorial',
-    tabComponents: 'Component Lab',
+    tabEcommerce: 'E-Commerce',
+    tabPricing: 'Pricing',
+    tabKanban: 'Kanban',
+    tabFintech: 'Fintech',
+    tabAuth: 'Auth & Profile',
+    tabEditorial: 'Editorial',
+    tabComponents: 'UI Kit',
+    uiAiTitle: 'Conversational AI Copilot & Reasoning UI',
+    uiEcomTitle: 'Editorial Boutique Storefront & Quick Bag',
+    uiPricingTitle: 'Tiered Subscription Plans & Annual Savings',
+    uiKanbanTitle: 'Agile Sprint Kanban Board',
+    uiFintechTitle: 'Digital Banking, Virtual Card & Ledger',
+    uiAuthTitle: 'Sign-In Flow & Creator Profile Card',
+    masterHubLabel: 'UI CATEGORY HUB · SELECT TAB MOTION STYLE',
+    catTrending: 'Top Flagship UIs',
+    catMotion: 'Motion Lab',
+    catMobile: 'Mobile App',
+    catWebKit: 'Web Components',
+    catWidgets: 'Micro-Widgets',
+    catWorkspace: 'AI & Workspace',
+    catCommerce: 'Commerce & Pay',
+    catSystem: 'UI Kit & Tokens',
+    catAll: 'View All',
+    trendingTitle: 'World-class UI patterns synced to your active palette',
+    trendingDesc: 'Hand-picked flagship interfaces inspired by Linear, Raycast, Apple VisionOS, Vercel Bento & Stripe — interactive out of the box with 1-click AI Prompts.',
+    mobileGalleryTitle: '6 High-Demand Mobile App Templates (Tap & Interact Inside Each Phone)',
     mobilePanelTitle: 'Built for iOS, Android & Mini-Programs',
     mobilePanelDesc: 'Test real mobile ergonomics right inside the phone frame: switch between 4 live app screens, toggle OLED Dark Mode, or fire a Dynamic Island notification pill.',
     promptTitle: 'Drop Floris UI into any AI coding tool',
@@ -37,15 +65,27 @@ const I18N = {
     exportTitle: 'Copy production tokens in one click',
     exportDesc: 'Export the currently active theme as CSS Variables, Tailwind CSS v4, shadcn/ui HSL variables, or W3C JSON.',
     morphWords: ['Web Interfaces.', 'Mobile Apps.', 'SaaS Dashboards.', 'AI-Built UIs.'],
+    mButtonsTitle: 'Magnetic & Liquid Buttons',
+    mButtonsDesc: 'Hover and click to feel magnetic pull, specular shimmer, rotating beam border, and radial liquid fill.',
+    kTextTitle: 'Scramble, Wave & Aurora Text',
+    kTextHint: 'Hover or click text to trigger · Syncs with active palette',
+    constellationTitle: 'Constellation Gravity Net',
+    constellationHint: 'Move cursor to connect · Click for shockwave',
+    controlsTitle: 'Elastic Switch & Hold Ring',
+    glowGridTitle: 'Border-Glow Bento Grid',
+    glowGridDesc: 'Glide across tiles — nearby borders illuminate simultaneously via shared cursor coordinates.',
+    flipCardTitle: 'Double-Sided Palette Card',
+    confettiTitle: 'Theme Confetti Cannon',
+    curtainTitle: 'Light vs Dark Live Curtain',
   },
   zh: {
     navMotion: '炫酷动效',
     navPlayground: '移动与网页端',
     navPrompts: 'AI 提示词',
     navExport: '代码导出',
-    heroBadge: '开源网页与移动端色彩系统 · 23 套主题 × 液态玻璃与 60fps 动效',
+    heroBadge: '开源网页与移动端色彩系统 · 27 套主题 × 液态玻璃与 60fps 动效',
     heroLine1: '将高级配色与液态玻璃注入',
-    heroSub: '23 套通过 WCAG 对比度校验的明暗双模式色彩体系，融合开源 SVG 液态玻璃折射、磨砂毛玻璃、可拖拽 3D 卡片与可直接喂给 Cursor / Antigravity / v0 的工程级 AI 提示词。',
+    heroSub: '27 套通过 WCAG 对比度校验的明暗双模式色彩体系，融合开源 SVG 液态玻璃折射、磨砂毛玻璃、可拖拽 3D 卡片与可直接喂给 Cursor / Antigravity / v0 的工程级 AI 提示词。',
     ctaExplore: '体验移动端与网页',
     ctaPrompts: '复制 AI 提示词 ✦',
     activeThemeLabel: '当前主题 · 点击触发全屏圆形水波纹换肤',
@@ -57,9 +97,34 @@ const I18N = {
     playgroundTitle: '重构升级：移动端 App 样机与网页界面',
     playgroundDesc: '直接点击手机底部玻璃导航栏切换 4 个真实 App 页面，或触发顶部灵动岛实时弹窗动画。',
     tabMobile: '移动端 App',
+    tabAiChat: 'AI 对话',
     tabSaas: 'Web 看板',
-    tabEditorial: '网页排版',
-    tabComponents: '组件实验室',
+    tabEcommerce: '精品电商',
+    tabPricing: '定价方案',
+    tabKanban: '敏捷看板',
+    tabFintech: '金融钱包',
+    tabAuth: '登录与档案',
+    tabEditorial: '杂志排版',
+    tabComponents: '组件库',
+    uiAiTitle: 'AI 助手对话与思考链工作台',
+    uiEcomTitle: '高定生活方式电商与快捷购物袋',
+    uiPricingTitle: 'SaaS 分层定价与年付切换卡片',
+    uiKanbanTitle: 'Linear 风格敏捷协作任务看板',
+    uiFintechTitle: '数字银行虚拟卡与收支账单',
+    uiAuthTitle: '双态登录注册与创作者名片',
+    masterHubLabel: '全站 UI 分类总控台 · 5 种高级 Tab 切换动效随心选',
+    catTrending: '大厂顶流 UI',
+    catMotion: '炫酷动效',
+    catMobile: '移动端 App',
+    catWebKit: '网页组件库',
+    catWidgets: '百变小组件',
+    catWorkspace: 'AI & 办公',
+    catCommerce: '商业 & 金融',
+    catSystem: '组件 & 令牌',
+    catAll: '全部平铺',
+    trendingTitle: '全网顶流大厂 UI 设计精选 · 实时同步当前配色',
+    trendingDesc: '精选 Linear / Raycast ⌘K 命令面板、Apple VisionOS 空间玻璃、Vercel 非对称 Bento 与 Stripe 极速结账，全部可交互并附带一键复用提示词。',
+    mobileGalleryTitle: '6 套高频可复用移动端 App 实机矩阵（每台手机内均可直接点击交互）',
     mobilePanelTitle: '专为 iOS、Android 与小程序打磨',
     mobilePanelDesc: '直接在样机中体验真实移动端交互：切换首页 / 数据环图 / 沉浸音频 / 外观设置 4 个界面，一键开关 OLED 暗黑模式或触发灵动岛动态通知。',
     promptTitle: '一键复制 AI 提示词，直接生成同款高颜值界面',
@@ -74,6 +139,18 @@ const I18N = {
     exportTitle: '一键复制生产级设计令牌',
     exportDesc: '按当前选中主题即时导出 CSS Variables、Tailwind CSS v4、shadcn/ui 变量或标准 JSON。',
     morphWords: ['现代网页界面', '移动端 App', 'SaaS 数据看板', 'AI 生成的 UI'],
+    mButtonsTitle: '磁吸与液态流光按钮组',
+    mButtonsDesc: '悬停与点击体验磁吸位移、镜面扫光、旋转流光边框与光标原点液态填充。',
+    kTextTitle: '乱码解码 · 波浪 · 极光文字',
+    kTextHint: '悬停或点击文字重播动效 · 实时同步当前主题',
+    constellationTitle: '交互式星群引力连线',
+    constellationHint: '移动鼠标建立星群连线 · 点击触发主题冲击波',
+    controlsTitle: '弹簧形变开关 · 惯性滑块 · 长按蓄力',
+    glowGridTitle: '近场边框发光 Bento 网格',
+    glowGridDesc: '滑过卡片时，通过共享光标坐标让相邻卡片边框同步亮起主题光晕。',
+    flipCardTitle: '3D 透视双面配色护照卡',
+    confettiTitle: '物理重力主题礼花炮',
+    curtainTitle: '明暗双模式实时对比卷帘',
   },
 };
 
@@ -91,6 +168,10 @@ const state = {
   trackIndex: 0,
   isPlaying: true,
   isLiked: false,
+  kineticMode: 'scramble',
+  kineticRaf: null,
+  masterCat: 'trending',
+  masterTabStyle: 'spring-pill',
 };
 
 const root = document.documentElement;
@@ -1063,6 +1144,7 @@ function renderPaletteInspector() {
     )
     .join('');
   $('#marqueeTrack').innerHTML = chips + chips + chips;
+  if (typeof syncExtendedMotionWidgets === 'function') syncExtendedMotionWidgets();
 }
 
 function generateSnippet(format) {
@@ -1155,6 +1237,9 @@ function applyLanguage() {
   renderPaletteInspector();
   renderPromptOutput();
   updateTabIndicator();
+  if (typeof updateMasterTabIndicator === 'function') {
+    requestAnimationFrame(() => updateMasterTabIndicator(true));
+  }
 }
 
 function setTheme(id, event) {
@@ -1223,7 +1308,7 @@ function initScrollReveal() {
         }
       });
     },
-    { threshold: 0.08 }
+    { threshold: 0, rootMargin: '120px 0px' }
   );
   $$('.scroll-reveal').forEach((el) => observer.observe(el));
 }
@@ -1578,6 +1663,12 @@ function initWebGLShaderStudio() {
 
 function buildInteractionPrompt(key) {
   const p = getCurrentPalette();
+  const kitSpec = getKitPromptSpec(key, p, state.lang);
+  if (kitSpec) return kitSpec;
+  const animSpec = getAnimPromptSpec(key, p, state.lang);
+  if (animSpec) return animSpec;
+  const mwSpec = getMicroWidgetPromptSpec(key, p, state.lang);
+  if (mwSpec) return mwSpec;
   const l = p.modes.light;
   const d = p.modes.dark;
   const s = p.swatches;
@@ -1697,6 +1788,400 @@ Build a realistic mobile UI using Light (\`bg:${l.bg}, primary:${l.primary}, acc
 2. **Gooey Metaball Bottom Tab Bar**: Apply SVG \`feGaussianBlur(7) + feColorMatrix(alpha 22 -9)\` to a background blob layer containing a fast spring main pill (\`0.52s\`) and a trailing viscous droplet (\`0.72s\`) that stretches mid-flight while icons stay razor-sharp above.
 3. **Native Mobile Patterns**: Spring-expanding Dynamic Island alerts, frosted Bottom Sheet drawers, and >= 44×44pt touch targets.`,
     },
+    'magnetic-buttons': {
+      tag: 'TACTILE CTA KIT · MAGNETIC / SHIMMER / BEAM / LIQUID',
+      title: isZh ? '磁吸与液态流光按钮组提示词' : 'Magnetic & Liquid Morph Buttons Prompt',
+      body: isZh
+        ? `# 磁吸、流光边框与液态填充按钮组提示词（主题：${p.nameZh}）
+
+请实现 4 种高质感 CTA 交互按钮组件（支持 React / Vue / 原生 HTML+CSS），严格使用以下配色令牌：
+- Light: \`primary:${l.primary}\` (字色 \`${l.primaryFg}\`), \`accent:${l.accent}\`, \`surface:${l.surface}\`, \`border:${l.border}\`
+- Dark: \`primary:${d.primary}\` (字色 \`${d.primaryFg}\`), \`accent:${d.accent}\`, \`surface:${d.surface}\`, \`border:${d.border}\`
+
+1. **Magnetic Pull（磁吸按钮）**：监听 \`pointermove\` 计算光标相对按钮中心偏移 \`(dx, dy)\`，外层位移 \`translate(dx * 0.28, dy * 0.28)\`，内部文字 span 位移 \`translate(dx * 0.14, dy * 0.14)\` 形成双层视差；\`pointerleave\` 时用 \`0.28s cubic-bezier(0.22, 1, 0.36, 1)\` 弹性归位。
+2. **Shimmer Sweep（镜面扫光）**：背景用 \`linear-gradient(135deg, accent, primary)\`，\`::after\` 叠加 \`110deg\` 半透明白光渐变带，循环平移动画 \`translateX(-110% -> 110%)\`。
+3. **Border Beam（旋转流光描边）**：外层 \`padding: 2px; overflow: hidden\`，\`::before\` 使用 \`conic-gradient(transparent, accent, primary, transparent)\` 执行 \`3.2s linear infinite\` 360° 旋转，内层覆盖圆角 \`surface\` 面板。
+4. **Liquid Fill（光标原点液态填充）**：\`pointerenter / pointermove\` 更新 \`--lx / --ly\` 为光标相对按钮像素坐标，悬停时绝对定位圆形色块从 \`0px\` 弹簧扩散至 \`280px\` 并反色文字。`
+        : `# Magnetic, Shimmer, Border-Beam & Liquid-Fill Buttons Prompt (Theme: ${p.name})
+
+Build 4 reusable tactile CTA button variants using Light (\`primary:${l.primary}, primaryFg:${l.primaryFg}, accent:${l.accent}, surface:${l.surface}\`) and Dark (\`primary:${d.primary}, accent:${d.accent}, surface:${d.surface}\`):
+1. **Magnetic Pull**: On \`pointermove\`, offset button by \`(dx*0.28, dy*0.28)\` and inner label by \`(dx*0.14, dy*0.14)\` for parallax depth; spring back on leave (\`cubic-bezier(0.22, 1, 0.36, 1)\`).
+2. **Shimmer Sweep**: Gradient button with an angled \`110deg\` specular highlight sweep animation across \`::after\`.
+3. **Border Beam**: \`2px\` masked container with a rotating \`conic-gradient(transparent, accent, primary, transparent)\` pseudo-element behind a rounded \`surface\` face.
+4. **Liquid Fill**: Track pointer entry \`(--lx, --ly)\` and expand a centered circular primary blob from \`0\` to \`280px\` on hover while inverting label color.`,
+    },
+    'kinetic-text': {
+      tag: 'KINETIC TYPOGRAPHY · SCRAMBLE / WAVE / AURORA',
+      title: isZh ? '黑客乱码解码 + 波浪 + 极光文字动效提示词' : 'Kinetic Scramble, Wave & Aurora Typography Prompt',
+      body: isZh
+        ? `# 动态排版三合一文字动效提示词（主题：${p.nameZh}）
+
+请构建一个支持 3 种模式切换的复用型动态标题组件（配色：\`fg:${l.fg}\`, \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`accentSoft:${l.accentSoft}\`）：
+1. **Cipher Scramble（乱码解码）**：用 \`requestAnimationFrame\` 推进进度 \`frame += 0.45\`，索引小于 \`Math.floor(frame)\` 的字符固定为目标字符，其余随机替换为 \`ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789✦◈❖\`，支持悬停/点击随时重播。
+2. **Spring Wave（弹簧波浪字）**：将字符串拆分为独立 \`<span class="char" style="--ci: idx">\`，设置错峰正弦波浪动画 \`animation-delay: calc(var(--ci) * 55ms)\`，且单字 \`hover\` 时独立上浮 \`translateY(-10px) scale(1.18)\` 并变色为 \`accent\`。
+3. **Aurora Glow（极光流光字）**：使用 \`linear-gradient(90deg, primary, accent, accentSoft, primary)\` + \`background-size: 240%\` + \`background-clip: text; color: transparent\` 循环流动。`
+        : `# Kinetic Typography Trio Prompt (Theme: ${p.name})
+
+Create a reusable animated headline component with 3 modes using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`accentSoft:${l.accentSoft}\`:
+1. **Cipher Scramble**: Increment reveal index via \`requestAnimationFrame\`, locking resolved characters left-to-right while scrambling remaining glyphs from \`A-Z0-9✦◈❖\`.
+2. **Spring Wave**: Split text into per-character inline-block spans with staggered \`animation-delay: calc(var(--ci) * 55ms)\` and interactive per-letter hover lift + accent tint.
+3. **Aurora Glow**: Flowing \`240%\` multi-stop theme gradient clipped to text (\`background-clip: text\`).`,
+    },
+    'constellation-mesh': {
+      tag: 'CANVAS 2D · CONSTELLATION GRAVITY NETWORK',
+      title: isZh ? '交互式星群引力连线画布提示词' : 'Constellation Gravity Particle Network Prompt',
+      body: isZh
+        ? `# 交互式星群引力连线 Canvas 动效提示词（主题：${p.nameZh}）
+
+请用零依赖原生 Canvas 2D 实现一个 60fps 主题色星群连线交互背景组件：
+1. **粒子系统**：生成 34 颗微粒，颜色从当前主题色板 \`[${s.slice(0, 5).map((x) => x.hex).join(', ')}]\` 中循环取值，具备随机速度、微发光阴影与边界弹性反弹，并适配 \`devicePixelRatio\`。
+2. **邻近连线 & 光标引力**：双重循环检测间距 \`d < 105px\` 的粒子并绘制半透明连线（透明度按 \`1 - d/105\` 衰减）；当光标在画布内时，绘制光标到 \`130px\` 内粒子的主题高亮连线，并施加柔和向心牵引力。
+3. **点击冲击波（Shockwave）**：点击画布时在点击处生成扩散光环，同时对半径 \`160px\` 内的粒子施加径向脉冲斥力，随后通过速度阻尼 \`0.97\` 平滑恢复漫游。`
+        : `# Interactive Constellation Particle Network Prompt (Theme: ${p.name})
+
+Build a 60fps DPR-aware Canvas 2D particle network using palette swatches \`[${s.slice(0, 5).map((x) => x.hex).join(', ')}]\`:
+1. Spawn ~34 gently drifting glowing particles with boundary bounce.
+2. Draw alpha-faded lines between pairs within \`105px\` and brighter accent lines from pointer to particles within \`130px\` with gentle gravitational pull.
+3. On pointer click, emit an expanding theme-tinted shockwave ring that radially impulses nearby particles, damping smoothly back to ambient speed.`,
+    },
+    'elastic-controls': {
+      tag: 'MICRO-CONTROLS · ELASTIC SWITCH / VELOCITY SLIDER / HOLD RING',
+      title: isZh ? '弹簧形变开关、惯性滑块与长按蓄力环提示词' : 'Elastic Switch, Velocity Slider & Hold Ring Prompt',
+      body: isZh
+        ? `# 高级微交互控件三件套提示词（主题：${p.nameZh}）
+
+请实现 3 个高复用性的物理手感微交互表单控件（\`primary:${l.primary}\`, \`accent:${l.accent}\`, \`surface:${l.surface}\`, \`border:${l.border}\`）：
+1. **Elastic Squish Switch（弹簧形变开关）**：开启态滑块位移使用超调弹簧曲线 \`cubic-bezier(0.34, 1.56, 0.64, 1)\`，并在 \`:active\` 按住时让圆形 thumb 水平拉伸（\`width: 24px -> 32px\`）模拟果冻挤压感。
+2. **Velocity-Tilt Slider（惯性倾斜滑块）**：拖动 \`<input type="range">\` 时实时追踪 \`velocity = newVal - prevVal\`，将上方悬浮数值气泡同步定位到百分比位置，并动态注入 \`rotate(clamp(velocity * 2.2, -22, 22)deg)\`，停止拖动 120ms 后平滑回正 \`0deg\`。
+3. **Hold-to-Confirm Ring（长按蓄力确认环）**：按钮内置 SVG 圆环（\`stroke-dasharray: 2πr\`），按住时用 \`requestAnimationFrame\` 在 \`800ms\` 内将 \`stroke-dashoffset\` 从满值归零；中途松手则回弹重置，蓄满后触发成功态与微粒子爆裂。`
+        : `# Tactile Micro-Controls Trio Prompt (Theme: ${p.name})
+
+Build 3 physics-driven UI controls using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`border:${l.border}\`:
+1. **Elastic Squish Toggle**: Overshoot spring thumb (\`cubic-bezier(0.34, 1.56, 0.64, 1)\`) that horizontally squishes on \`:active\`.
+2. **Velocity-Tilt Slider**: Floating value pill tracking thumb percentage and tilting dynamically by drag delta (\`±22deg\`), easing back to \`0deg\` when idle.
+3. **Hold-to-Confirm Ring**: Circular SVG progress ring filling over \`800ms\` while pressed via \`requestAnimationFrame\`, resetting on early release and firing a success burst upon completion.`,
+    },
+    'spotlight-bento': {
+      tag: 'PROXIMITY REVEAL · LINEAR / FLUENT BORDER GLOW',
+      title: isZh ? 'Linear 级近场边框发光 Bento 网格提示词' : 'Proximity Border-Glow Bento Grid Prompt',
+      body: isZh
+        ? `# Linear / Fluent 级近场边框发光 Bento 网格提示词（主题：${p.nameZh}）
+
+请实现一套支持「跨卡片边缘光晕溢出」的近场发光网格：
+1. **双层卡片结构**：每张卡片外层设置 \`padding: 1.5px; border-radius: 14px\`，背景为 \`radial-gradient(220px circle at var(--gx) var(--gy), ${l.accent}, ${l.border} 62%)\`；内层容器圆角 \`12.5px\` 覆盖 \`${l.surface}\`（暗色 \`${d.surface}\`）并叠加一层柔和内部聚光灯 \`${l.accentSoft}\`。
+2. **共享坐标场（核心技巧）**：在父网格容器监听单次 \`pointermove\`，遍历所有子卡片，分别计算 \`gx = e.clientX - tileRect.left\` 与 \`gy = e.clientY - tileRect.top\` 并写入各自 CSS 变量。这样即使光标停留在相邻卡片上，周围所有卡片的边框都会根据真实距离自然亮起！`
+        : `# Proximity Border-Glow Bento Grid Prompt (Theme: ${p.name})
+
+Implement a Linear / Fluent-style reveal grid where nearby borders illuminate simultaneously:
+1. Give each tile a \`1.5px\` padding shell with \`background: radial-gradient(220px circle at var(--gx) var(--gy), ${l.accent}, ${l.border} 62%)\`, masking an inner \`${l.surface}\` panel (dark \`${d.surface}\`) with a subtle \`${l.accentSoft}\` inner glow.
+2. Listen to \`pointermove\` on the grid parent and update \`--gx / --gy\` on every child relative to each child's own \`getBoundingClientRect()\`, creating seamless cross-tile edge illumination.`,
+    },
+    'flip-card-3d': {
+      tag: '3D PERSPECTIVE FLIP · DOUBLE-SIDED GLASS PASSPORT',
+      title: isZh ? '3D 透视双面翻转卡片提示词' : '3D Perspective Double-Sided Flip Card Prompt',
+      body: isZh
+        ? `# 3D 透视双面翻转卡片实现提示词（主题：${p.nameZh}）
+
+请实现一张支持点击/键盘翻转、正反面均有 Z 轴立体景深的 3D 卡片组件：
+1. 外层舞台设置 \`perspective: 1100px\`；旋转容器开启 \`transform-style: preserve-3d\` 与 \`transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1)\`，切换 \`.is-flipped\` 类执行 \`rotateY(180deg)\`。
+2. 正反两面绝对定位重叠并设置 \`backface-visibility: hidden\`，背面预设 \`transform: rotateY(180deg)\`。
+3. 正反面内部标题、徽章、色条分别设置 \`translateZ(18px ~ 28px)\` 增强翻转时的真实立体纵深感；使用当前主题 \`surface:${l.surface}\`、\`surfaceTint:${l.surfaceTint}\`、\`primary:${l.primary}\`。`
+        : `# 3D Double-Sided Perspective Flip Card Prompt (Theme: ${p.name})
+
+Build a keyboard- & click-accessible 3D flip card using \`surface:${l.surface}\`, \`surfaceTint:${l.surfaceTint}\`, \`primary:${l.primary}\`:
+1. Set \`perspective: 1100px\` on stage, \`transform-style: preserve-3d\` on inner card, transitioning \`rotateY(180deg)\` over \`0.72s cubic-bezier(0.22, 1, 0.36, 1)\`.
+2. Apply \`backface-visibility: hidden\` to both faces (back pre-rotated \`180deg\`) and float internal typography/badges at \`translateZ(18px–28px)\` for genuine 3D parallax during rotation.`,
+    },
+    'physics-confetti': {
+      tag: 'PHYSICS CONFETTI · GRAVITY / DRAG / 3D TUMBLE',
+      title: isZh ? '物理重力主题礼花炮动效提示词' : 'Physics Gravity Confetti Cannon Prompt',
+      body: isZh
+        ? `# 物理重力 3D 翻转礼花动效提示词（主题：${p.nameZh}）
+
+请用原生 Canvas 2D 实现一个高性能物理礼花庆祝组件（适用于表单提交、支付成功、里程碑解锁）：
+1. **主题色纸屑**：从当前配色色板 \`[${s.map((x) => x.hex).join(', ')}]\` 中随机取色，支持矩形纸片与圆形微粒混合。
+2. **真实物理参数**：每片纸屑维护 \`vx, vy, gravity(0.24), drag(0.985), rotation, rotSpeed, tiltPhase\`，绘制时通过 \`scale(1, Math.cos(tiltPhase))\` 模拟真实 3D 空中翻转扁平感。
+3. **3 种预设模式**：\`Burst\`（点击坐标 360° 爆发）、\`Fountain\`（底部中心向上喷泉抛物线）、\`Rain\`（顶部全宽轻盈飘落），支持零内存泄漏自动清理出界粒子。`
+        : `# Physics Gravity Confetti Cannon Prompt (Theme: ${p.name})
+
+Implement a lightweight Canvas 2D confetti engine using palette swatches \`[${s.map((x) => x.hex).join(', ')}]\`:
+1. Simulate gravity (\`0.24\`), air drag (\`0.985\`), angular velocity, and 3D tumble (\`ctx.scale(1, Math.cos(tiltPhase))\`) per particle.
+2. Support 3 trigger modes: radial \`Burst\` at click origin, bottom-center \`Fountain\` arc, and full-width top \`Rain\`, pruning off-screen particles cleanly.`,
+    },
+    'curtain-compare': {
+      tag: 'SPLIT REVEAL · LIGHT VS DARK INTERACTIVE CURTAIN',
+      title: isZh ? '左右拖拽对比卷帘（Light/Dark 对比）提示词' : 'Split-Screen Curtain Reveal Slider Prompt',
+      body: isZh
+        ? `# 左右拖拽对比卷帘组件提示词（主题：${p.nameZh}）
+
+请实现一个流畅的 Before/After 左右拖拽卷帘对比组件（可用于明暗主题对比、滤镜前后对比、设计稿对比）：
+1. **零重排裁剪结构**：底层绝对定位渲染 Dark 视图（\`bg:${d.bg}, surface:${d.surface}, primary:${d.primary}, fg:${d.fg}\`），顶层完全重叠渲染 Light 视图（\`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, fg:${l.fg}\`），通过动态更新顶层 \`clip-path: inset(0 calc(100% - var(--pos)) 0 0)\` 实现 60fps 零布局重排裁剪。
+2. **指针捕获拖拽**：监听舞台 \`pointerdown / pointermove\` 并调用 \`setPointerCapture\`，将横坐标归一化为 \`pct ∈ [5%, 95%]\`，同步更新分割线 \`left: pct%\` 与顶层 \`clip-path\`，同时兼容移动端触控（\`touch-action: none\`）。`
+        : `# Split-Screen Curtain Reveal Slider Prompt (Theme: ${p.name})
+
+Build a 60fps zero-reflow Before/After split comparison slider comparing Light (\`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}\`) vs Dark (\`bg:${d.bg}, surface:${d.surface}, primary:${d.primary}\`):
+1. Stack both layers absolutely; clip the top layer via \`clip-path: inset(0 calc(100% - pct) 0 0)\` so neither layer reflows during drag.
+2. Capture pointer events with \`touch-action: none\`, clamping handle position to \`5%–95%\` and syncing divider \`left\` and top \`clip-path\`.`,
+    },
+    'ui-ai-chat': {
+      tag: 'UI TEMPLATE · AI COPILOT & REASONING WORKSPACE',
+      title: isZh ? 'AI 对话工作台 UI 提示词' : 'AI Chat & Reasoning Workspace UI Prompt',
+      body: isZh
+        ? `# AI 对话工作台 UI 设计提示词（主题：${p.nameZh}）
+
+请构建一套现代 AI 助手工作台界面（类似 ChatGPT / Claude / Cursor）：
+- Light 令牌：\`bg:${l.bg}\`, \`surface:${l.surface}\`, \`surfaceAlt:${l.surfaceAlt}\`, \`surfaceTint:${l.surfaceTint}\`, \`primary:${l.primary}\` (字色 \`${l.primaryFg}\`), \`border:${l.border}\`
+- Dark 令牌：\`bg:${d.bg}\`, \`surface:${d.surface}\`, \`surfaceAlt:${d.surfaceAlt}\`, \`primary:${d.primary}\` (字色 \`${d.primaryFg}\`), \`border:${d.border}\`
+
+布局与交互要求：
+1. 左侧 230px 会话历史侧栏（新建对话按钮 + 激活态边框高亮 + 底部在线状态指示灯）；
+2. 右侧对话流：用户气泡使用 \`primary\` 填充，AI 回复气泡内置可折叠 \`<details>\` 思考过程卡片（\`surfaceTint\` 底色 + 等宽字体标题）；
+3. 底部提供快捷提示词胶囊（点击自动填入并发送）与圆角输入框，支持回车发送并平滑滚至最新消息。`
+        : `# AI Chat & Reasoning Workspace UI Prompt (Theme: ${p.name})
+
+Build a modern AI Copilot workspace using Light (\`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, border:${l.border}\`) and Dark (\`bg:${d.bg}, surface:${d.surface}, primary:${d.primary}\`):
+1. Left 230px thread sidebar with New Thread CTA, active highlight border, and online status indicator.
+2. Conversation feed with primary user bubbles and assistant cards containing collapsible reasoning \`<details>\` blocks tinted with \`surfaceTint\`.
+3. Bottom quick-prompt chips and keyboard-friendly composer bar.`,
+    },
+    'ui-ecommerce': {
+      tag: 'UI TEMPLATE · EDITORIAL BOUTIQUE E-COMMERCE',
+      title: isZh ? '精品生活方式电商 UI 提示词' : 'Editorial Boutique E-Commerce UI Prompt',
+      body: isZh
+        ? `# 精品生活方式电商界面 UI 提示词（主题：${p.nameZh}）
+
+请设计一套克制高级的 3 列精品电商商品卡片与购物袋交互：
+- 色彩令牌：画布 \`${l.bg}\`、卡片 \`${l.surface}\`、主按钮 \`${l.primary}\`、点睛 \`${l.accent}\`、柔和渐变底 \`${l.surfaceTint} / ${l.secondary}\`（暗色 \`${d.bg} / ${d.surface}\`）。
+- 卡片结构：顶部 145px 艺术渐变展台 + 左上角状态徽章 + 右上角圆形毛玻璃收藏心形按钮；中部品类等宽小标 + 价格 + 衬线商品名；底部规格/尺码切换胶囊 + 全宽加入购物袋按钮（点击更新右上角购物袋角标并弹粒子反馈）。`
+        : `# Editorial Boutique E-Commerce UI Prompt (Theme: ${p.name})
+
+Design a 3-column luxury storefront using \`bg:${l.bg}\`, \`surface:${l.surface}\`, \`primary:${l.primary}\`, \`accent:${l.accent}\` (Dark: \`${d.bg}/${d.surface}\`):
+- Elevated product cards with artful gradient header, status badge, frosted wishlist toggle, serif title, interactive size/variant chips, and live bag counter feedback.`,
+    },
+    'ui-pricing': {
+      tag: 'UI TEMPLATE · SAAS TIERED PRICING MATRIX',
+      title: isZh ? 'SaaS 分层定价表 UI 提示词' : 'SaaS Tiered Pricing Matrix UI Prompt',
+      body: isZh
+        ? `# SaaS 分层定价与年付切换 UI 提示词（主题：${p.nameZh}）
+
+请构建一套高转化率的三栏 SaaS 定价方案矩阵：
+- 顶部提供「月付 / 年付 -20%」切换胶囊，切换时 3 张卡片的价格数字（等宽数字 \`tabular-nums\`）即时平滑更新；
+- 中间推荐方案（Most Popular）采用 \`primary:${l.primary}\` 1px 外描边 + \`surface -> surfaceTint\` 柔光渐变底 + 镜面扫光 CTA 按钮；左右基础版与企业版使用克制的 \`outline\` 按钮形成清晰视觉主次。`
+        : `# SaaS Tiered Pricing Matrix UI Prompt (Theme: ${p.name})
+
+Create a 3-column SaaS pricing grid with Monthly / Yearly (-20%) toggle using \`primary:${l.primary}\`, \`surface:${l.surface}\`, \`surfaceTint:${l.surfaceTint}\`:
+- Highlight the recommended middle tier with a \`1px\` primary outline, subtle tinted gradient surface, tabular-nums pricing, and shimmer CTA.`,
+    },
+    'ui-kanban': {
+      tag: 'UI TEMPLATE · LINEAR-STYLE AGILE KANBAN',
+      title: isZh ? 'Linear 风格敏捷任务看板 UI 提示词' : 'Linear-Style Agile Kanban Board UI Prompt',
+      body: isZh
+        ? `# Linear 风格敏捷协作看板 UI 提示词（主题：${p.nameZh}）
+
+请实现一套极简高密度的三列敏捷看板（Backlog / In Progress / Completed）：
+- 列容器使用 \`surfaceAlt:${l.surfaceAlt}\`（暗色 \`${d.surfaceAlt}\`）圆角底板 + 顶部状态图标与实时计数胶囊；
+- 任务卡片使用 \`surface:${l.surface}\` + 细描边 \`${l.border}\`，包含任务编号与优先级标签、标题、单行摘要；支持点击或拖拽流转至下一列并自动刷新各列计数。`
+        : `# Linear-Style Agile Kanban Board UI Prompt (Theme: ${p.name})
+
+Build a crisp 3-column Kanban workspace (Backlog / In Progress / Completed) with \`surfaceAlt:${l.surfaceAlt}\` columns, \`surface:${l.surface}\` task cards, priority badges, live column counters, and smooth stage transitions.`,
+    },
+    'ui-fintech': {
+      tag: 'UI TEMPLATE · FINTECH CARD & DIGITAL WALLET',
+      title: isZh ? '金融虚拟卡与数字钱包 UI 提示词' : 'Fintech Virtual Card & Wallet UI Prompt',
+      body: isZh
+        ? `# 金融虚拟卡与数字钱包 UI 提示词（主题：${p.nameZh}）
+
+请构建一套现代数字银行与资产管理面板：
+- 左侧采用 \`linear-gradient(135deg, ${l.primary}, ${l.accent})\` 打造的实体感虚拟黑卡（余额大号等宽字体、脱敏卡号与有效期），下方配「转账 / 收款 / 冻卡」三联快捷操作；
+- 右侧账单面板展示带语义色收支流水（收入使用 \`success:${l.success}\`）与底部月度预算渐变进度条。`
+        : `# Fintech Virtual Card & Wallet UI Prompt (Theme: ${p.name})
+
+Build a digital banking panel pairing a gradient virtual card (\`${l.primary} -> ${l.accent}\`) with tabular-nums balance, quick transfer actions, semantic transaction ledger (\`success:${l.success}\`), and a monthly budget progress bar.`,
+    },
+    'ui-auth-profile': {
+      tag: 'UI TEMPLATE · AUTH FLOW & CREATOR PROFILE',
+      title: isZh ? '双态登录与创作者名片 UI 提示词' : 'Auth Flow & Creator Profile Card UI Prompt',
+      body: isZh
+        ? `# 双态登录与创作者个人名片 UI 提示词（主题：${p.nameZh}）
+
+请实现一组左右分栏的身份认证与个人主页组件：
+- 左侧登录/注册卡支持 Sign In 与 Create Account 原地切换、高对比聚焦环（\`ring:${l.ring}\`）、主按钮扫光提交及 GitHub/Google OAuth 快捷入口；
+- 右侧创作者名片顶部使用三色主题渐变横幅、悬浮圆角头像、交互式 Follow 关注状态切换按钮、三栏数据统计条与技能标签组。`
+        : `# Auth Flow & Creator Profile UI Prompt (Theme: ${p.name})
+
+Build a paired authentication card (Sign In / Create Account toggle, \`--floris-ring\` focus states, OAuth buttons) alongside a creator profile card featuring a theme gradient banner, overlapping avatar, interactive Follow counter, and metric strip.`,
+    },
+    'master-tab-switcher': {
+      tag: `MULTI-STYLE TAB BAR · ACTIVE: ${state.masterTabStyle.toUpperCase()}`,
+      title: isZh ? `高级多风格 Tab 切换器提示词（当前：${state.masterTabStyle}）` : `Multi-Style Master Tab Switcher Prompt (${state.masterTabStyle})`,
+      body: isZh
+        ? `# 高级多风格 Tab 切换器实现提示词（当前风格：${state.masterTabStyle} · 主题：${p.nameZh}）
+
+请构建一个支持 5 种大厂级切换动效的高级 Tab 导航栏（Light: \`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, primaryFg:${l.primaryFg}, accent:${l.accent}, border:${l.border}\` | Dark: \`bg:${d.bg}, surface:${d.surface}, primary:${d.primary}, accent:${d.accent}\`）：
+
+1. **Spring Pill（Apple 弹簧胶囊）**：底层绝对定位滑块 \`.indicator\`，点击时动态同步 \`offsetLeft\` 与 \`offsetWidth\`，采用超调弹簧缓动 \`cubic-bezier(0.34, 1.38, 0.64, 1)\`（460ms）+ 主色柔和投影。
+2. **Gooey Liquid（液态粘黏拉丝）**：在独立底层应用 SVG \`<filter id="gooey">\`（\`feGaussianBlur stdDeviation="7"\` + \`feColorMatrix alpha 22 -9\`），放置「快速主胶囊（0.48s）」与「慢速拖尾液滴（0.72s）」，切换瞬间产生真实液态拉丝粘连；文字层置顶保持锐利。
+3. **Neon Beam Underline（Vercel / Linear 激光底线）**：底边 3px 渐变光条 \`linear-gradient(90deg, accent, primary)\` + 向上辉光 \`box-shadow: 0 -2px 14px 1px accent\`。
+4. **Magnetic Dock（磁吸悬浮块）**：监听 \`pointermove\` 使悬停 Tab 产生 \`(dx * 0.14, dy * 0.14)\` 轻微磁吸位移，滑块采用主色到点睛色的渐变立体阴影。
+5. **Beam Glow（极光流光描边）**：滑块采用 \`surface\` 面板 + \`1.5px accent\` 边框 + \`3px accentSoft\` 外发光光环。`
+        : `# Multi-Style Master Tab Switcher Prompt (Active Style: ${state.masterTabStyle} · Theme: ${p.name})
+
+Build a reusable animated Tab Bar supporting 5 switchable motion styles using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`surface:${l.surface}\`, \`border:${l.border}\`:
+1. **Spring Pill**: Overshoot spring sliding indicator (\`cubic-bezier(0.34, 1.38, 0.64, 1)\`, synced to \`offsetLeft/offsetWidth\`).
+2. **Gooey Liquid**: Dual-blob background layer with SVG \`feGaussianBlur(7) + feColorMatrix(22 -9)\` (fast 0.48s lead pill + 0.72s trailing droplet).
+3. **Neon Underline**: 3px gradient laser bar (\`accent -> primary\`) with upward ambient glow.
+4. **Magnetic Dock**: Pointer-tracked magnetic micro-translation on hover with elevated gradient pill.
+5. **Beam Glow**: Elevated surface pill framed by \`1.5px accent\` border and soft outer halo.`,
+    },
+    'ui-command-k': {
+      tag: 'FLAGSHIP UI · LINEAR / RAYCAST ⌘K COMMAND PALETTE',
+      title: isZh ? 'Linear / Raycast ⌘K 全局命令面板提示词' : 'Linear / Raycast ⌘K Command Palette Prompt',
+      body: isZh
+        ? `# Linear / Raycast 风格 ⌘K 全局命令面板 UI 提示词（主题：${p.nameZh}）
+
+请实现一套键盘优先的 ⌘K 全局命令面板组件（\`bg:${l.bg}, surface:${l.surface}, surfaceTint:${l.surfaceTint}, primary:${l.primary}, border:${l.border}\` | Dark: \`bg:${d.bg}, surface:${d.surface}, primary:${d.primary}\`）：
+1. 顶部无边框实时模糊搜索框 + 左侧搜索图标 + 右侧等宽快捷键徽章 \`<kbd>⌘K</kbd>\`；
+2. 中部可滚动命令列表，支持实时过滤、键盘 \`↑ / ↓\` 切换高亮项（\`surfaceTint\` 底色 + \`primary\` 文字）及 \`Enter\` 直接执行动作；
+3. 底部状态栏显示键盘提示与当前匹配命令总数。`
+        : `# Linear / Raycast ⌘K Command Palette UI Prompt (Theme: ${p.name})
+
+Build a keyboard-first ⌘K command runner using \`bg:${l.bg}\`, \`surface:${l.surface}\`, \`surfaceTint:${l.surfaceTint}\`, \`primary:${l.primary}\`:
+- Borderless fuzzy search input with \`<kbd>⌘K</kbd>\` badge, scrollable action list with live filtering and \`ArrowUp/Down/Enter\` keyboard support, and a compact mono footer status bar.`,
+    },
+    'ui-visionos': {
+      tag: 'FLAGSHIP UI · APPLE VISIONOS SPATIAL GLASS',
+      title: isZh ? 'Apple VisionOS 空间计算磨砂玻璃面板提示词' : 'Apple VisionOS Spatial Glass UI Prompt',
+      body: isZh
+        ? `# Apple VisionOS 空间计算玻璃控制台 UI 提示词（主题：${p.nameZh}）
+
+请构建一套具备真实景深与光学边缘高光的空间计算玻璃面板：
+1. 背景舞台使用当前主题渐变 \`linear-gradient(135deg, ${l.primary}, ${l.accent}, ${l.surfaceTint})\` 叠加柔焦漂浮光球；
+2. 左侧悬浮胶囊 Ornament 垂直图标导航栏（\`rgba(255,255,255,0.22)\` + \`backdrop-filter: blur(18px) saturate(180%)\` + 1px 半透明白边）；
+3. 主窗口开启顶部内高光 \`inset 0 1.5px 1px rgba(255,255,255,0.65)\`，并提供实时模糊度调节滑块动态更新 \`backdrop-filter: blur(var(--v-blur))\`，平衡美观与可读性。`
+        : `# Apple VisionOS Spatial Glass UI Prompt (Theme: ${p.name})
+
+Build a VisionOS-inspired floating glass window over a dynamic theme gradient (\`${l.primary} -> ${l.accent}\`):
+- Left floating pill Ornament sidebar + translucent main window (\`backdrop-filter: blur(var(--v-blur)) saturate(180%)\`, crisp \`1px\` specular rim) + user-adjustable frosted intensity slider.`,
+    },
+    'ui-vercel-bento': {
+      tag: 'FLAGSHIP UI · VERCEL / ACETERNITY ASYMMETRIC BENTO',
+      title: isZh ? 'Vercel / Aceternity 非对称流光 Bento 网格提示词' : 'Vercel / Aceternity Asymmetric Bento Grid Prompt',
+      body: isZh
+        ? `# Vercel / Aceternity 非对称功能总览 Bento 网格提示词（主题：${p.nameZh}）
+
+请构建一套 2 列非对称 SaaS Bento 卡片网格（\`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, accent:${l.accent}, border:${l.border}\`）：
+1. 顶部跨 2 列主卡片内置「实时节点流光管道」：3 个圆角节点（核心节点用 \`primary\` 高亮）之间用 \`2px\` 轨道连接，内部运行循环平移的 \`linear-gradient(90deg, transparent, accent, transparent)\` 脉冲光束；
+2. 下方 2 张紧凑数据卡用大号等宽数字 \`tabular-nums\` 展示核心性能指标（如延迟 \`12ms\`、WCAG \`AAA\`）。`
+        : `# Vercel / Aceternity Asymmetric Bento Grid Prompt (Theme: ${p.name})
+
+Build an asymmetric 2-column SaaS Bento showcase using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`surface:${l.surface}\`:
+- Full-width top cell featuring an animated data-beam pipeline between glowing nodes, paired with two compact tabular-nums KPI metric cells below.`,
+    },
+    'ui-stripe-checkout': {
+      tag: 'FLAGSHIP UI · STRIPE FRICTIONLESS EXPRESS CHECKOUT',
+      title: isZh ? 'Stripe 极速结账与状态机按钮 UI 提示词' : 'Stripe Frictionless Express Checkout Prompt',
+      body: isZh
+        ? `# Stripe 风格单页极速结账 UI 提示词（主题：${p.nameZh}）
+
+请实现一套低摩擦、即时反馈的单页结账组件（\`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, accent:${l.accent}, success:${l.success}\`）：
+1. 顶部清晰展示商品标题、权益说明与等宽总额；
+2. 中部双列 Express Pay 快捷支付按钮（高对比 Apple Pay + \`accent\` 色 Link 一键付）以及自动识别卡种的紧凑单行卡号/有效期/CVC 输入区；
+3. 底部主支付按钮实现完整前端状态机：点击后进入「Processing...」微动画，700ms 后切换为「✓ Paid!」成功态并触发主题色微粒子庆祝。`
+        : `# Stripe Frictionless Express Checkout UI Prompt (Theme: ${p.name})
+
+Create a single-page express checkout card using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`success:${l.success}\`:
+- Compact order summary with tabular-nums total, dual Express Pay buttons (Apple Pay & Link), inline card input, and a stateful pay CTA transitioning cleanly through Processing -> Paid with particle feedback.`,
+    },
+    'mobile-ai-app': {
+      tag: 'MOBILE APP · AI VOICE ORB & CHAT ASSISTANT',
+      title: isZh ? '移动端 AI 语音球与对话助手 App 提示词' : 'Mobile AI Voice Orb & Chat App Prompt',
+      body: isZh
+        ? `# 移动端 AI 语音球与对话助手 App 提示词（主题：${p.nameZh}）
+
+请基于 SwiftUI / Flutter / React Native 实现一套原生手感的 AI 语音对话 App（Light: \`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, accent:${l.accent}\` | Dark: \`bg:${d.bg}, surface:${d.surface}, primary:${d.primary}\`）：
+1. 顶部适配灵动岛安全区；中央放置带呼吸脉冲外环的 3D 渐变语音能量球，点击切换「聆听 / 思考 / 待机」状态；
+2. 中部展示紧凑气泡对话流（用户气泡 \`primary\`，AI 气泡 \`surface\` + 细描边）；
+3. 底部悬浮圆角语音/文字输入胶囊栏，热区 >= 44pt。`
+        : `# Mobile AI Voice Orb & Chat App Prompt (Theme: ${p.name})
+
+Build a native AI voice assistant screen (SwiftUI / Flutter / RN) using \`bg:${l.bg}\`, \`primary:${l.primary}\`, \`accent:${l.accent}\` (Dark: \`${d.bg}/${d.primary}\`):
+- Animated pulsing voice orb toggling Listening/Thinking/Idle states, clean chat bubbles, and a floating safe-area composer bar.`,
+    },
+    'mobile-social-app': {
+      tag: 'MOBILE APP · IMMERSIVE SOCIAL FEED & REELS',
+      title: isZh ? '移动端沉浸式短视频与社交卡片流 App 提示词' : 'Mobile Immersive Social Feed & Reels App Prompt',
+      body: isZh
+        ? `# 移动端沉浸式社交卡片流 App 提示词（主题：${p.nameZh}）
+
+请设计一套现代社交与短视频卡片流移动端界面（\`primary:${l.primary}, accent:${l.accent}, accentSoft:${l.accentSoft}, surface:${l.surface}\`）：
+1. 顶部横向 Stories 头像列表，未读头像包裹主题色渐变圆环；
+2. 主视觉采用大圆角沉浸卡片，左下角展示标签/标题/作者，右侧纵向悬浮毛玻璃操作列（点赞红心微缩放动画、评论、收藏）；
+3. 底部悬浮胶囊导航栏，中央发布按钮使用 \`primary\` 突出。`
+        : `# Mobile Immersive Social Feed & Reels App Prompt (Theme: ${p.name})
+
+Build a mobile social reels screen using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`surface:${l.surface}\`:
+- Top gradient-ringed story avatars, rounded full-bleed reel card with frosted right-edge action stack (animated heart/save), and floating bottom tab bar.`,
+    },
+    'mobile-shop-app': {
+      tag: 'MOBILE APP · LUXURY STOREFRONT & COLOR PICKER',
+      title: isZh ? '移动端高定电商选色加购 App 提示词' : 'Mobile Luxury Storefront & Quick Cart App Prompt',
+      body: isZh
+        ? `# 移动端高定电商详情与快捷加购 App 提示词（主题：${p.nameZh}）
+
+请构建一套移动端商品详情与底部加购界面（\`bg:${l.bg}, surface:${l.surface}, primary:${l.primary}, accent:${l.accent}, secondary:${l.secondary}\`）：
+1. 顶部大圆角商品展示舞台 + 评分徽章；
+2. 中部提供实时外观配色圆点（点击平滑切换商品背景色）与衬线商品标题/等宽价格；
+3. 底部固定安全区操作栏：左侧圆角数量步进器（− / +），右侧全宽 \`primary\` 实时总价加购按钮（带按压缩放阻尼与粒子反馈）。`
+        : `# Mobile Luxury Storefront & Quick Cart App Prompt (Theme: ${p.name})
+
+Build a mobile product detail screen using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`secondary:${l.secondary}\`:
+- Rounded product showcase stage synced to live color swatches, serif title + tabular-nums price, and safe-area bottom bar with quantity stepper and live-total Add-to-Bag CTA.`,
+    },
+    'mobile-wallet-app': {
+      tag: 'MOBILE APP · NFC STACKED CARD WALLET',
+      title: isZh ? '移动端数字银行叠卡与 NFC 钱包 App 提示词' : 'Mobile Fintech Stacked Card Wallet App Prompt',
+      body: isZh
+        ? `# 移动端数字银行叠卡与 NFC 钱包 App 提示词（主题：${p.nameZh}）
+
+请实现一套类 Apple Wallet 的移动端叠卡支付界面（\`primary:${l.primary}, accent:${l.accent}, bg:${l.bg}, surface:${l.surface}, success:${l.success}\`）：
+1. 顶部立体双卡堆叠，点击卡片以弹簧曲线 \`cubic-bezier(0.22, 1, 0.36, 1)\` 前后切换主副卡；
+2. 中部三联快捷操作按钮（转账 / 扫码 / 收款）；
+3. 底部紧凑收支流水卡片，收入金额使用 \`success\` 语义色高亮。`
+        : `# Mobile Fintech Stacked Card Wallet App Prompt (Theme: ${p.name})
+
+Build an Apple-Wallet-style mobile screen using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`success:${l.success}\`:
+- Spring-swappable stacked cards, 3-button quick transfer/scan/request bar, and semantic recent transactions list.`,
+    },
+    'mobile-health-app': {
+      tag: 'MOBILE APP · FITNESS RINGS & WELLNESS',
+      title: isZh ? '移动端三环运动打卡与健康 App 提示词' : 'Mobile Fitness Rings & Wellness App Prompt',
+      body: isZh
+        ? `# 移动端三环运动打卡与健康 App 提示词（主题：${p.nameZh}）
+
+请构建一套类似 Apple Fitness 的移动端健康仪表盘（\`primary:${l.primary}, accent:${l.accent}, success:${l.success}, surface:${l.surface}\`）：
+1. 中央三层同心圆角端点 SVG 进度环（Move / Exercise / Stand），进度更新使用 \`0.55s cubic-bezier(0.22, 1, 0.36, 1)\` 弹簧过渡；
+2. 下方双格指标卡展示实时步数与心率（等宽数字）；
+3. 底部主按钮支持一键打卡充能并同步推进圆环百分比。`
+        : `# Mobile Fitness Rings & Wellness App Prompt (Theme: ${p.name})
+
+Build a fitness tracking mobile view using \`primary:${l.primary}\`, \`accent:${l.accent}\`, \`success:${l.success}\`:
+- Concentric rounded-cap SVG activity rings with spring \`stroke-dashoffset\` animation, 2-column step/BPM metrics, and interactive check-in boost button.`,
+    },
+    'mobile-focus-app': {
+      tag: 'MOBILE APP · POMODORO TIMER & DAILY SCHEDULE',
+      title: isZh ? '移动端极简日程与番茄钟 App 提示词' : 'Mobile Focus Pomodoro & Schedule App Prompt',
+      body: isZh
+        ? `# 移动端极简日程与番茄钟 App 提示词（主题：${p.nameZh}）
+
+请打造一套低干扰、高专注的移动端日程与番茄钟界面（\`bg:${l.bg}, surface:${l.surface}, surfaceTint:${l.surfaceTint}, primary:${l.primary}, accent:${l.accent}\`）：
+1. 顶部横向日期胶囊条（选中日采用 \`primary\` 高亮）；
+2. 中央大号等宽倒计时卡片（支持开始/暂停切换）；
+3. 底部极简待办清单，勾选任务时文字平滑变淡并加删除线。`
+        : `# Mobile Focus Pomodoro & Schedule App Prompt (Theme: ${p.name})
+
+Build a calm mobile focus timer screen using \`bg:${l.bg}\`, \`surfaceTint:${l.surfaceTint}\`, \`primary:${l.primary}\`, \`accent:${l.accent}\`:
+- Horizontal day selector pills, centered tabular-nums Pomodoro timer with start/pause control, and tactile checkable task rows.`,
+    },
   };
 
   return specs[key] || specs['ripple-theme'];
@@ -1743,8 +2228,1037 @@ function initInteractionPromptButtons() {
 
 initWebGLShaderStudio();
 initInteractionPromptButtons();
+initExtendedMotionLab();
 requestAnimationFrame(() => {
   updateTabIndicator();
   updateGooeyMobileTab(true);
 });
 window.addEventListener('resize', () => updateGooeyMobileTab(true));
+
+// ============================================================================
+// Extended Interactive Motion Lab Engine (Widgets 5–12)
+// ============================================================================
+
+function renderKineticText() {
+  const display = $('#kineticDisplay');
+  if (!display) return;
+  const p = getCurrentPalette();
+  const text = state.lang === 'zh' ? p.nameZh : p.name;
+
+  if (state.kineticRaf) cancelAnimationFrame(state.kineticRaf);
+  display.classList.toggle('is-aurora', state.kineticMode === 'aurora');
+
+  if (state.kineticMode === 'scramble') {
+    const glyphs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789✦◈❖';
+    let progress = 0;
+    const step = () => {
+      progress += 0.45;
+      const revealed = Math.floor(progress);
+      let out = '';
+      for (let i = 0; i < text.length; i++) {
+        if (i < revealed || text[i] === ' ') {
+          out += text[i];
+        } else {
+          out += glyphs[Math.floor(Math.random() * glyphs.length)];
+        }
+      }
+      display.textContent = out;
+      if (revealed < text.length) {
+        state.kineticRaf = requestAnimationFrame(step);
+      } else {
+        display.textContent = text;
+      }
+    };
+    state.kineticRaf = requestAnimationFrame(step);
+  } else if (state.kineticMode === 'wave') {
+    display.innerHTML = [...text]
+      .map((ch, i) => `<span class="kinetic-char" style="--ci:${i}">${ch === ' ' ? '&nbsp;' : ch}</span>`)
+      .join('');
+  } else {
+    display.textContent = text;
+  }
+}
+
+function syncExtendedMotionWidgets() {
+  const p = getCurrentPalette();
+  const l = p.modes.light;
+  const d = p.modes.dark;
+  const isZh = state.lang === 'zh';
+
+  // Sync Kinetic Text
+  renderKineticText();
+
+  // Sync 3D Flip Passport Card
+  const flipTitle = $('#flipThemeTitle');
+  if (flipTitle) {
+    flipTitle.textContent = isZh ? p.nameZh : p.name;
+    $('#flipThemeMood').textContent = isZh ? p.moodZh : p.mood;
+    $('#flipSwatchBar').innerHTML = p.swatches
+      .map((s) => `<span style="background:${s.hex}" title="${s.name} ${s.hex}"></span>`)
+      .join('');
+    $('#flipSpecGrid').innerHTML = `
+      <div class="flip-spec-item"><span>LIGHT BODY</span><strong>${p.wcag.lightBody}:1 AAA</strong></div>
+      <div class="flip-spec-item"><span>DARK BODY</span><strong>${p.wcag.darkBody}:1 AAA</strong></div>
+      <div class="flip-spec-item"><span>PRIMARY</span><strong>${l.primary}</strong></div>
+      <div class="flip-spec-item"><span>ACCENT</span><strong>${l.accent}</strong></div>
+    `;
+  }
+
+  // Sync Light vs Dark Split Curtain
+  const cDark = $('#curtainDark');
+  const cLight = $('#curtainLight');
+  if (cDark && cLight) {
+    const title = isZh ? p.nameZh : p.name;
+    $('#curtainDarkTitle').textContent = title;
+    $('#curtainLightTitle').textContent = title;
+
+    const applyMockStyle = (el, t) => {
+      el.style.background = `radial-gradient(circle at 80% 15%, ${t.surfaceTint}, ${t.bg})`;
+      el.style.color = t.fg;
+      const tag = el.querySelector('.curtain-tag');
+      if (tag) {
+        tag.style.background = t.surfaceAlt;
+        tag.style.color = t.fgMuted;
+      }
+      const card = el.querySelector('.curtain-mock-card');
+      if (card) {
+        card.style.background = t.surface;
+        card.style.borderColor = t.border;
+      }
+      const btn = el.querySelector('.curtain-mock-btn');
+      if (btn) {
+        btn.style.background = t.primary;
+        btn.style.color = t.primaryFg;
+      }
+      const pill = el.querySelector('.curtain-mock-pill');
+      if (pill) {
+        pill.style.background = t.secondary;
+        pill.style.color = t.secondaryFg;
+      }
+    };
+    applyMockStyle(cDark, d);
+    applyMockStyle(cLight, l);
+  }
+}
+
+function initExtendedMotionLab() {
+  // 1. Magnetic & Liquid Fill Buttons (Widget 5)
+  $$('.lab-btn-magnetic').forEach((btn) => {
+    const inner = btn.querySelector('.lab-btn-inner');
+    btn.addEventListener('pointermove', (e) => {
+      const r = btn.getBoundingClientRect();
+      const dx = e.clientX - r.left - r.width / 2;
+      const dy = e.clientY - r.top - r.height / 2;
+      btn.style.transform = `translate(${(dx * 0.26).toFixed(1)}px, ${(dy * 0.26).toFixed(1)}px)`;
+      if (inner) inner.style.transform = `translate(${(dx * 0.14).toFixed(1)}px, ${(dy * 0.14).toFixed(1)}px)`;
+    });
+    btn.addEventListener('pointerleave', () => {
+      btn.style.transform = '';
+      if (inner) inner.style.transform = '';
+    });
+  });
+
+  $$('.lab-btn-liquid').forEach((btn) => {
+    const updateOrigin = (e) => {
+      const r = btn.getBoundingClientRect();
+      btn.style.setProperty('--lx', `${(e.clientX - r.left).toFixed(1)}px`);
+      btn.style.setProperty('--ly', `${(e.clientY - r.top).toFixed(1)}px`);
+    };
+    btn.addEventListener('pointerenter', updateOrigin);
+    btn.addEventListener('pointermove', updateOrigin);
+  });
+
+  // 2. Kinetic Typography Lab (Widget 6)
+  $$('#kineticModePills .widget-pill').forEach((pill) => {
+    pill.addEventListener('click', () => {
+      $$('#kineticModePills .widget-pill').forEach((b) => b.classList.remove('active'));
+      pill.classList.add('active');
+      state.kineticMode = pill.dataset.kmode;
+      renderKineticText();
+    });
+  });
+  $('#kineticReplayBtn')?.addEventListener('click', renderKineticText);
+  $('#kineticStage')?.addEventListener('click', renderKineticText);
+  $('#kineticStage')?.addEventListener('pointerenter', () => {
+    if (state.kineticMode === 'scramble') renderKineticText();
+  });
+
+  // 3. Constellation Gravity Particle Network (Widget 7)
+  const cCanvas = $('#constellationCanvas');
+  if (cCanvas) {
+    const ctx = cCanvas.getContext('2d');
+    const nodes = [];
+    const waves = [];
+    let pointer = { x: -999, y: -999, active: false };
+    let cw = 300;
+    let ch = 215;
+
+    const cParent = cCanvas.parentElement || cCanvas;
+    const resizeC = () => {
+      const r = cParent.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      cw = Math.max(1, Math.round(r.width));
+      ch = Math.max(1, Math.round(r.height));
+      const nw = Math.floor(cw * dpr);
+      const nh = Math.floor(ch * dpr);
+      if (cCanvas.width !== nw || cCanvas.height !== nh) {
+        cCanvas.width = nw;
+        cCanvas.height = nh;
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resizeC();
+    new ResizeObserver(resizeC).observe(cParent);
+
+    for (let i = 0; i < 34; i++) {
+      nodes.push({
+        x: Math.random() * cw,
+        y: Math.random() * ch,
+        vx: (Math.random() - 0.5) * 0.75,
+        vy: (Math.random() - 0.5) * 0.75,
+        r: 2.2 + Math.random() * 2.2,
+        idx: i,
+      });
+    }
+
+    cCanvas.addEventListener('pointermove', (e) => {
+      const r = cCanvas.getBoundingClientRect();
+      pointer = { x: e.clientX - r.left, y: e.clientY - r.top, active: true };
+    });
+    cCanvas.addEventListener('pointerleave', () => {
+      pointer.active = false;
+    });
+    cCanvas.addEventListener('click', (e) => {
+      const r = cCanvas.getBoundingClientRect();
+      const cx = e.clientX - r.left;
+      const cy = e.clientY - r.top;
+      waves.push({ x: cx, y: cy, r: 4, alpha: 0.85 });
+      nodes.forEach((n) => {
+        const dx = n.x - cx;
+        const dy = n.y - cy;
+        const dist = Math.hypot(dx, dy) || 1;
+        if (dist < 160) {
+          const force = (1 - dist / 160) * 5.2;
+          n.vx += (dx / dist) * force;
+          n.vy += (dy / dist) * force;
+        }
+      });
+    });
+
+    const tickConstellation = () => {
+      const p = getCurrentPalette();
+      const colors = p.swatches.map((s) => s.hex);
+      const accentHex = p.modes[state.mode].accent;
+      ctx.clearRect(0, 0, cw, ch);
+
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        if (pointer.active) {
+          const dx = pointer.x - n.x;
+          const dy = pointer.y - n.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist > 14 && dist < 130) {
+            n.vx += (dx / dist) * 0.04;
+            n.vy += (dy / dist) * 0.04;
+          }
+        }
+        n.vx *= 0.985;
+        n.vy *= 0.985;
+        if (Math.hypot(n.vx, n.vy) < 0.25) {
+          n.vx += (Math.random() - 0.5) * 0.08;
+          n.vy += (Math.random() - 0.5) * 0.08;
+        }
+        n.x += n.vx;
+        n.y += n.vy;
+        if (n.x < 4 || n.x > cw - 4) { n.vx *= -1; n.x = Math.max(4, Math.min(cw - 4, n.x)); }
+        if (n.y < 4 || n.y > ch - 4) { n.vy *= -1; n.y = Math.max(4, Math.min(ch - 4, n.y)); }
+      }
+
+      // Pair connections
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const d = Math.hypot(nodes[i].x - nodes[j].x, nodes[i].y - nodes[j].y);
+          if (d < 98) {
+            ctx.strokeStyle = accentHex;
+            ctx.globalAlpha = (1 - d / 98) * 0.32;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[i].x, nodes[i].y);
+            ctx.lineTo(nodes[j].x, nodes[j].y);
+            ctx.stroke();
+          }
+        }
+        if (pointer.active) {
+          const dm = Math.hypot(nodes[i].x - pointer.x, nodes[i].y - pointer.y);
+          if (dm < 130) {
+            ctx.strokeStyle = accentHex;
+            ctx.globalAlpha = (1 - dm / 130) * 0.65;
+            ctx.lineWidth = 1.25;
+            ctx.beginPath();
+            ctx.moveTo(nodes[i].x, nodes[i].y);
+            ctx.lineTo(pointer.x, pointer.y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      // Nodes
+      nodes.forEach((n) => {
+        ctx.globalAlpha = 0.92;
+        ctx.fillStyle = colors[n.idx % colors.length];
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // Shockwaves
+      for (let i = waves.length - 1; i >= 0; i--) {
+        const w = waves[i];
+        w.r += 4.5;
+        w.alpha *= 0.92;
+        ctx.globalAlpha = w.alpha;
+        ctx.strokeStyle = accentHex;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+        ctx.stroke();
+        if (w.alpha < 0.03) waves.splice(i, 1);
+      }
+
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(tickConstellation);
+    };
+    requestAnimationFrame(tickConstellation);
+  }
+
+  // 4. Elastic Switch, Velocity Slider & Hold-to-Confirm (Widget 8)
+  const eSwitch = $('#elasticSwitch');
+  eSwitch?.addEventListener('click', () => {
+    const isOn = eSwitch.classList.toggle('is-on');
+    eSwitch.setAttribute('aria-checked', String(isOn));
+  });
+
+  const vSlider = $('#velSlider');
+  const vBubble = $('#velBubble');
+  const vVal = $('#velSliderVal');
+  if (vSlider && vBubble && vVal) {
+    let lastVal = Number(vSlider.value);
+    let tiltTimer = null;
+    vSlider.addEventListener('input', () => {
+      const val = Number(vSlider.value);
+      const delta = val - lastVal;
+      lastVal = val;
+      const tilt = Math.max(-22, Math.min(22, delta * 2.4));
+      vBubble.style.left = `${val}%`;
+      vBubble.style.setProperty('--vel-tilt', `${tilt.toFixed(1)}deg`);
+      vBubble.textContent = String(val);
+      vVal.textContent = `${val}%`;
+      clearTimeout(tiltTimer);
+      tiltTimer = setTimeout(() => {
+        vBubble.style.setProperty('--vel-tilt', '0deg');
+      }, 120);
+    });
+  }
+
+  const holdBtn = $('#holdConfirmBtn');
+  const holdRing = $('#holdRingFg');
+  const holdLabel = $('#holdBtnLabel');
+  const holdStatus = $('#holdStatusText');
+  if (holdBtn && holdRing) {
+    const circumference = 2 * Math.PI * 19;
+    let holdStart = 0;
+    let holdRaf = null;
+    let completed = false;
+
+    const resetHold = () => {
+      if (holdRaf) cancelAnimationFrame(holdRaf);
+      holdRaf = null;
+      if (!completed) {
+        holdRing.style.strokeDashoffset = String(circumference);
+        if (holdLabel) holdLabel.textContent = 'Hold';
+      }
+    };
+
+    const startHold = (e) => {
+      completed = false;
+      holdStart = performance.now();
+      const step = (now) => {
+        const pct = Math.min(1, (now - holdStart) / 800);
+        holdRing.style.strokeDashoffset = String(circumference * (1 - pct));
+        if (pct < 1) {
+          holdRaf = requestAnimationFrame(step);
+        } else {
+          completed = true;
+          if (holdLabel) holdLabel.textContent = '✓';
+          if (holdStatus) holdStatus.textContent = state.lang === 'zh' ? '✓ 已触发蓄力确认！' : '✓ Confirmed with hold physics!';
+          spawnParticleBurst(e);
+          setTimeout(() => {
+            completed = false;
+            holdRing.style.strokeDashoffset = String(circumference);
+            if (holdLabel) holdLabel.textContent = 'Hold';
+            if (holdStatus) holdStatus.textContent = state.lang === 'zh' ? '长按 0.8 秒触发蓄力确认' : 'Press & hold 0.8s to trigger';
+          }, 1600);
+        }
+      };
+      holdRaf = requestAnimationFrame(step);
+    };
+
+    holdBtn.addEventListener('pointerdown', startHold);
+    holdBtn.addEventListener('pointerup', resetHold);
+    holdBtn.addEventListener('pointerleave', resetHold);
+    holdBtn.addEventListener('pointercancel', resetHold);
+  }
+
+  // 5. Proximity Border-Glow Bento Grid (Widget 9)
+  const glowGrid = $('#glowBentoGrid');
+  if (glowGrid) {
+    const tiles = $$('.glow-tile', glowGrid);
+    glowGrid.addEventListener('pointermove', (e) => {
+      tiles.forEach((tile) => {
+        const r = tile.getBoundingClientRect();
+        tile.style.setProperty('--gx', `${(e.clientX - r.left).toFixed(1)}px`);
+        tile.style.setProperty('--gy', `${(e.clientY - r.top).toFixed(1)}px`);
+      });
+    });
+    glowGrid.addEventListener('pointerleave', () => {
+      tiles.forEach((tile) => {
+        tile.style.setProperty('--gx', '-240px');
+        tile.style.setProperty('--gy', '-240px');
+      });
+    });
+  }
+
+  // 6. 3D Flip & Peek Passport Card (Widget 10)
+  const flipStage = $('#flipStage');
+  const toggleFlip = () => flipStage?.classList.toggle('is-flipped');
+  flipStage?.addEventListener('click', toggleFlip);
+  flipStage?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggleFlip();
+    }
+  });
+  $('#flipCardBtn')?.addEventListener('click', toggleFlip);
+
+  // 7. Physics Gravity Confetti Cannon (Widget 11)
+  const fCanvas = $('#confettiCanvas');
+  if (fCanvas) {
+    const ctx = fCanvas.getContext('2d');
+    const pieces = [];
+    let fw = 300;
+    let fh = 215;
+    let cMode = 'burst';
+
+    const fParent = fCanvas.parentElement || fCanvas;
+    const resizeF = () => {
+      const r = fParent.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      fw = Math.max(1, Math.round(r.width));
+      fh = Math.max(1, Math.round(r.height));
+      const nw = Math.floor(fw * dpr);
+      const nh = Math.floor(fh * dpr);
+      if (fCanvas.width !== nw || fCanvas.height !== nh) {
+        fCanvas.width = nw;
+        fCanvas.height = nh;
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resizeF();
+    new ResizeObserver(resizeF).observe(fParent);
+
+    const emitConfetti = (ox, oy, mode = cMode) => {
+      const colors = getCurrentPalette().swatches.map((s) => s.hex);
+      const count = mode === 'rain' ? 32 : 42;
+      for (let i = 0; i < count; i++) {
+        let x = ox;
+        let y = oy;
+        let vx = 0;
+        let vy = 0;
+        if (mode === 'burst') {
+          const ang = Math.random() * Math.PI * 2;
+          const spd = 2.5 + Math.random() * 5.8;
+          vx = Math.cos(ang) * spd;
+          vy = Math.sin(ang) * spd - 2.2;
+        } else if (mode === 'fountain') {
+          x = fw * 0.5 + (Math.random() - 0.5) * 20;
+          y = fh - 16;
+          vx = (Math.random() - 0.5) * 5.5;
+          vy = -(6.2 + Math.random() * 4.5);
+        } else {
+          x = Math.random() * fw;
+          y = -8 - Math.random() * 30;
+          vx = (Math.random() - 0.5) * 1.4;
+          vy = 1.2 + Math.random() * 2.4;
+        }
+        pieces.push({
+          x,
+          y,
+          vx,
+          vy,
+          w: 6 + Math.random() * 5,
+          h: 4 + Math.random() * 4,
+          color: colors[i % colors.length],
+          rot: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.24,
+          tilt: Math.random() * Math.PI,
+          vTilt: 0.08 + Math.random() * 0.14,
+          circle: Math.random() < 0.28,
+        });
+      }
+    };
+
+    fCanvas.addEventListener('click', (e) => {
+      const r = fCanvas.getBoundingClientRect();
+      emitConfetti(e.clientX - r.left, e.clientY - r.top, cMode);
+    });
+
+    $$('.confetti-controls .widget-pill').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        $$('.confetti-controls .widget-pill').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        cMode = btn.dataset.cmode;
+        emitConfetti(fw * 0.5, fh * 0.45, cMode);
+      });
+    });
+
+    // Initial welcoming burst
+    setTimeout(() => emitConfetti(fw * 0.5, fh * 0.45, 'fountain'), 400);
+
+    const tickConfetti = () => {
+      ctx.clearRect(0, 0, fw, fh);
+      for (let i = pieces.length - 1; i >= 0; i--) {
+        const pt = pieces[i];
+        pt.vy += 0.18;
+        pt.vx *= 0.985;
+        pt.x += pt.vx;
+        pt.y += pt.vy;
+        pt.rot += pt.vRot;
+        pt.tilt += pt.vTilt;
+
+        ctx.save();
+        ctx.translate(pt.x, pt.y);
+        ctx.rotate(pt.rot);
+        ctx.scale(1, Math.cos(pt.tilt));
+        ctx.fillStyle = pt.color;
+        if (pt.circle) {
+          ctx.beginPath();
+          ctx.arc(0, 0, pt.w * 0.45, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.fillRect(-pt.w / 2, -pt.h / 2, pt.w, pt.h);
+        }
+        ctx.restore();
+
+        if (pt.y > fh + 24 || pt.x < -30 || pt.x > fw + 30) {
+          pieces.splice(i, 1);
+        }
+      }
+      requestAnimationFrame(tickConfetti);
+    };
+    requestAnimationFrame(tickConfetti);
+  }
+
+  // 8. Light / Dark Split Curtain Reveal (Widget 12)
+  const curtainStage = $('#curtainStage');
+  const curtainLight = $('#curtainLight');
+  const curtainDivider = $('#curtainDivider');
+  if (curtainStage && curtainLight && curtainDivider) {
+    let dragging = false;
+    const setPos = (clientX) => {
+      const r = curtainStage.getBoundingClientRect();
+      const pct = Math.max(6, Math.min(94, ((clientX - r.left) / Math.max(r.width, 1)) * 100));
+      curtainLight.style.clipPath = `inset(0 ${(100 - pct).toFixed(2)}% 0 0)`;
+      curtainDivider.style.left = `${pct.toFixed(2)}%`;
+    };
+    curtainStage.addEventListener('pointerdown', (e) => {
+      dragging = true;
+      curtainStage.setPointerCapture(e.pointerId);
+      setPos(e.clientX);
+    });
+    curtainStage.addEventListener('pointermove', (e) => {
+      if (dragging) setPos(e.clientX);
+    });
+    curtainStage.addEventListener('pointerup', () => { dragging = false; });
+    curtainStage.addEventListener('pointercancel', () => { dragging = false; });
+  }
+
+  syncExtendedMotionWidgets();
+  initUiTemplatesInteractions();
+  initMasterTabHub();
+}
+
+// ============================================================================
+// Master Category Tab Hub (5 Selectable Motion Styles) & Flagship UI Engines
+// ============================================================================
+
+function updateMasterTabIndicator(instant = false) {
+  const wrap = $('#masterTabs');
+  const active = $('#masterTabs .master-tab.active');
+  const ind = $('#masterIndicator');
+  const blobMain = $('#masterBlobMain');
+  const blobTrail = $('#masterBlobTrail');
+  if (!wrap || !active) return;
+
+  const x = active.offsetLeft;
+  const w = active.offsetWidth;
+
+  if (ind) {
+    if (instant) ind.style.transition = 'none';
+    ind.style.width = `${w}px`;
+    ind.style.transform = `translateX(${x}px)`;
+    if (instant) {
+      ind.getBoundingClientRect();
+      ind.style.transition = '';
+    }
+  }
+  if (blobMain && blobTrail) {
+    if (instant) {
+      blobMain.style.transition = 'none';
+      blobTrail.style.transition = 'none';
+    }
+    blobMain.style.width = `${w}px`;
+    blobMain.style.transform = `translateX(${x}px)`;
+    blobTrail.style.width = `${Math.max(36, w * 0.78)}px`;
+    blobTrail.style.transform = `translateX(${x + w * 0.11}px)`;
+    if (instant) {
+      blobMain.getBoundingClientRect();
+      blobMain.style.transition = '';
+      blobTrail.style.transition = '';
+    }
+  }
+}
+
+function applyMasterCategory(cat) {
+  state.masterCat = cat;
+  $$('#masterTabs .master-tab').forEach((btn) => {
+    const isAct = btn.dataset.cat === cat;
+    btn.classList.toggle('active', isAct);
+    btn.setAttribute('aria-selected', String(isAct));
+  });
+  updateMasterTabIndicator();
+
+  const secTrending = $('#trending');
+  const secWebKit = $('#webKitSection');
+  const secWidgets = $('#widgetsSection');
+  const secMotion = $('#motion');
+  const secPlayground = $('#playground');
+  const secPrompts = $('#prompts');
+  const secPalette = $('#palette');
+  const secExport = $('#export');
+
+  const show = (el, visible) => {
+    if (!el) return;
+    el.classList.toggle('is-cat-hidden', !visible);
+    if (visible) el.classList.add('is-inview');
+  };
+
+  const playgroundGroups = {
+    mobile: ['mobile'],
+    workspace: ['ai-chat', 'saas', 'kanban'],
+    commerce: ['ecommerce', 'pricing', 'fintech'],
+    system: ['auth-profile', 'editorial', 'components'],
+    all: ['mobile', 'ai-chat', 'saas', 'ecommerce', 'pricing', 'kanban', 'fintech', 'auth-profile', 'editorial', 'components'],
+  };
+
+  show(secTrending, cat === 'trending' || cat === 'all');
+  show(secWebKit, cat === 'web-kit' || cat === 'all');
+  show(secWidgets, cat === 'widgets' || cat === 'all');
+  show(secMotion, cat === 'motion' || cat === 'all');
+  show(secPlayground, Boolean(playgroundGroups[cat]));
+  show(secPrompts, cat === 'system' || cat === 'all');
+  show(secPalette, cat === 'system' || cat === 'all');
+  show(secExport, cat === 'system' || cat === 'all');
+
+  if (playgroundGroups[cat]) {
+    const allowed = playgroundGroups[cat];
+    $$('#templateTabs .seg-tab').forEach((tab) => {
+      tab.classList.toggle('is-cat-hidden', !allowed.includes(tab.dataset.tab));
+    });
+    const currentActive = $('#templateTabs .seg-tab.active');
+    if (!currentActive || !allowed.includes(currentActive.dataset.tab)) {
+      const firstAllowed = $(`#templateTabs .seg-tab[data-tab="${allowed[0]}"]`);
+      firstAllowed?.click();
+    } else {
+      requestAnimationFrame(() => {
+        updateTabIndicator();
+        updateGooeyMobileTab(true);
+      });
+    }
+  }
+}
+
+function initMasterTabHub() {
+  const masterWrap = $('#masterTabs');
+
+  // Switch between 5 Tab Motion Styles
+  $$('#tabStylePills .tab-style-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      $$('#tabStylePills .tab-style-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.masterTabStyle = btn.dataset.tstyle;
+      if (masterWrap) {
+        masterWrap.className = `master-tabs style-${state.masterTabStyle}`;
+      }
+      requestAnimationFrame(() => updateMasterTabIndicator(false));
+    });
+  });
+
+  // Switch Master Categories
+  $$('#masterTabs .master-tab').forEach((tab) => {
+    tab.addEventListener('click', () => applyMasterCategory(tab.dataset.cat));
+
+    // Magnetic micro-pull when style === 'magnetic'
+    tab.addEventListener('pointermove', (e) => {
+      if (state.masterTabStyle !== 'magnetic') return;
+      const r = tab.getBoundingClientRect();
+      const dx = (e.clientX - r.left - r.width / 2) * 0.14;
+      const dy = (e.clientY - r.top - r.height / 2) * 0.14;
+      tab.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)`;
+    });
+    tab.addEventListener('pointerleave', () => {
+      tab.style.transform = '';
+    });
+  });
+
+  window.addEventListener('resize', () => updateMasterTabIndicator(true));
+
+  // --- Flagship UI 1: Linear / Raycast ⌘K Command Palette ---
+  const cmdInput = $('#cmdkInput');
+  const cmdItems = $$('#cmdkList .cmdk-item');
+  const cmdStatus = $('#cmdkStatus');
+
+  const runCmd = (item, e) => {
+    const cmd = item.dataset.cmd || '';
+    if (cmd === 'toggle-mode') {
+      toggleMode(e);
+    } else if (cmd.startsWith('theme:')) {
+      setTheme(cmd.replace('theme:', ''), e);
+    } else if (cmd.startsWith('goto:')) {
+      applyMasterCategory(cmd.replace('goto:', ''));
+    } else if (cmd === 'copy-css') {
+      copyText(generateSnippet('css'), 'CSS Variables');
+    }
+    showToast(`⌘K Executed: ${item.textContent.trim().slice(0, 32)}`);
+  };
+
+  cmdItems.forEach((item) => {
+    item.addEventListener('click', (e) => {
+      cmdItems.forEach((i) => i.classList.remove('active'));
+      item.classList.add('active');
+      runCmd(item, e);
+    });
+  });
+
+  cmdInput?.addEventListener('input', () => {
+    const q = cmdInput.value.trim().toLowerCase();
+    let visible = 0;
+    cmdItems.forEach((item) => {
+      const match = !q || item.textContent.toLowerCase().includes(q) || (item.dataset.cmd || '').toLowerCase().includes(q);
+      item.style.display = match ? '' : 'none';
+      if (match) visible += 1;
+    });
+    if (cmdStatus) cmdStatus.textContent = `${visible} command${visible === 1 ? '' : 's'} matched`;
+  });
+
+  // --- Flagship UI 2: Apple VisionOS Spatial Glass ---
+  const vBlur = $('#visionBlurSlider');
+  const vWin = $('#visionWindow');
+  const vVal = $('#visionOpacityVal');
+  vBlur?.addEventListener('input', () => {
+    const px = `${vBlur.value}px`;
+    vWin?.style.setProperty('--v-blur', px);
+    if (vVal) vVal.textContent = `Blur ${px}`;
+  });
+
+  const visionCopies = {
+    spatial: ['Immersive Spatial Workspace', 'Multi-layer optical glass floating over a dynamic ambient light field with specular edge illumination.'],
+    audio: ['Spatial Audio Environment', 'Adaptive head-tracked acoustic layers synchronized with your active Floris ambient palette.'],
+    env: ['Dynamic Lighting & Depth', 'Slide the frosted glass control below to tune legibility against vivid gradient surfaces.'],
+  };
+  $$('#visionOrnament .vo-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      $$('#visionOrnament .vo-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const pair = visionCopies[btn.dataset.vtab] || visionCopies.spatial;
+      if ($('#visionHeadline')) $('#visionHeadline').textContent = pair[0];
+      if ($('#visionSubcopy')) $('#visionSubcopy').textContent = pair[1];
+    });
+  });
+
+  // --- Flagship UI 4: Stripe Express Checkout State Machine ---
+  const payBtn = $('#stripePayBtn');
+  const triggerStripePay = (e) => {
+    if (!payBtn || payBtn.dataset.busy === '1') return;
+    payBtn.dataset.busy = '1';
+    const orig = payBtn.textContent;
+    payBtn.textContent = 'Processing Payment...';
+    setTimeout(() => {
+      payBtn.textContent = '✓ Paid $230.00 · Receipt Sent!';
+      spawnParticleBurst(e);
+      showToast('✓ Express Checkout Completed');
+      setTimeout(() => {
+        payBtn.textContent = orig;
+        payBtn.dataset.busy = '0';
+      }, 1800);
+    }, 650);
+  };
+  payBtn?.addEventListener('click', triggerStripePay);
+  $('#stripeApplePay')?.addEventListener('click', triggerStripePay);
+  $('#stripeLinkPay')?.addEventListener('click', triggerStripePay);
+
+  // Sync top navbar anchor clicks with Master Category Hub
+  $$('.nav-links a').forEach((link) => {
+    link.addEventListener('click', () => {
+      const href = link.getAttribute('href') || '';
+      if (href === '#motion') applyMasterCategory('motion');
+      else if (href === '#playground') applyMasterCategory('mobile');
+      else if (href === '#prompts' || href === '#export') applyMasterCategory('system');
+    });
+  });
+
+  // Initialize default category cleanly
+  initMobileGalleryPhones();
+  initKitLibrary({
+    showToast,
+    spawnParticleBurst,
+    openPromptModal: openInteractionPromptModal,
+  });
+  initAnimationsLab({
+    getCurrentPalette,
+    getMode: () => state.mode,
+    openPromptModal: openInteractionPromptModal,
+  });
+  initMicroWidgets({
+    showToast,
+    spawnParticleBurst,
+    openPromptModal: openInteractionPromptModal,
+  });
+  applyMasterCategory('trending');
+  requestAnimationFrame(() => updateMasterTabIndicator(true));
+}
+
+function initMobileGalleryPhones() {
+  // Phone 2: AI Voice Orb
+  const vOrb = $('#mpVoiceOrb');
+  const vStatus = $('#mpVoiceStatus');
+  const states = ['Listening · Tap Orb', 'Thinking · Synthesizing...', 'Ready · Tap to Speak'];
+  let vIdx = 0;
+  vOrb?.addEventListener('click', () => {
+    vIdx = (vIdx + 1) % states.length;
+    vOrb.classList.toggle('is-listening', vIdx === 0);
+    if (vStatus) vStatus.textContent = states[vIdx];
+  });
+
+  // Phone 3: Social Like & Save
+  let socialLiked = false;
+  $('#mpSocialLike')?.addEventListener('click', (e) => {
+    socialLiked = !socialLiked;
+    e.currentTarget.classList.toggle('is-active', socialLiked);
+    const cnt = $('#mpSocialLikeCnt');
+    if (cnt) cnt.textContent = socialLiked ? '1.3k' : '1.2k';
+  });
+  $('#mpSocialSave')?.addEventListener('click', (e) => {
+    e.currentTarget.classList.toggle('is-active');
+  });
+
+  // Phone 4: Mobile Shop Color & Qty
+  let qty = 1;
+  const updateShopTotal = () => {
+    const total = qty * 128;
+    if ($('#mpQtyVal')) $('#mpQtyVal').textContent = String(qty);
+    if ($('#mpShopBuy')) $('#mpShopBuy').textContent = `加购 · $${total}`;
+  };
+  $('#mpQtyMinus')?.addEventListener('click', () => { qty = Math.max(1, qty - 1); updateShopTotal(); });
+  $('#mpQtyPlus')?.addEventListener('click', () => { qty = Math.min(9, qty + 1); updateShopTotal(); });
+  $('#mpShopBuy')?.addEventListener('click', () => showToast(`✓ 手机端已加购 ${qty} 件 ($${qty * 128})`));
+
+  $$('#mpShopDots .mp-cdot').forEach((dot) => {
+    dot.addEventListener('click', () => {
+      $$('#mpShopDots .mp-cdot').forEach((d) => d.classList.remove('active'));
+      dot.classList.add('active');
+      const hero = $('#mpShopHero');
+      if (!hero) return;
+      const tint = dot.dataset.tint;
+      hero.style.background = `linear-gradient(145deg, var(--floris-surface-tint), var(--floris-${tint}))`;
+    });
+  });
+
+  // Phone 5: NFC Stacked Wallet
+  $('#mpWalletStack')?.addEventListener('click', (e) => {
+    const swapped = e.currentTarget.classList.toggle('is-swapped');
+    if ($('#mpWalletBal')) $('#mpWalletBal').textContent = swapped ? '$48,920.50' : '$18,420.00';
+  });
+
+  // Phone 6: Fitness Rings Boost
+  let movePct = 78;
+  let steps = 8420;
+  $('#mpCheckinBtn')?.addEventListener('click', () => {
+    movePct = movePct >= 100 ? 60 : Math.min(100, movePct + 10);
+    steps += 650;
+    if ($('#mpMovePct')) $('#mpMovePct').textContent = `${movePct}%`;
+    if ($('#mpStepsVal')) $('#mpStepsVal').textContent = steps.toLocaleString();
+    const r1 = $('#mpRing1');
+    if (r1) r1.style.strokeDashoffset = String(314 * (1 - movePct / 100));
+  });
+
+  // Phone 7: Focus Pomodoro Timer & Days
+  $$('#mpDays button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      $$('#mpDays button').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  let secs = 25 * 60;
+  let timerId = null;
+  const tDisp = $('#mpTimerDisplay');
+  const tBtn = $('#mpTimerToggle');
+  tBtn?.addEventListener('click', () => {
+    if (timerId) {
+      clearInterval(timerId);
+      timerId = null;
+      tBtn.textContent = '▶ Start Focus';
+    } else {
+      tBtn.textContent = '❚❚ Pause';
+      timerId = setInterval(() => {
+        secs = secs > 0 ? secs - 1 : 25 * 60;
+        const m = String(Math.floor(secs / 60)).padStart(2, '0');
+        const s = String(secs % 60).padStart(2, '0');
+        if (tDisp) tDisp.textContent = `${m}:${s}`;
+      }, 1000);
+    }
+  });
+}
+
+function initUiTemplatesInteractions() {
+  // 1. AI Chat Workspace (Panel E)
+  const aiForm = $('#aiChatForm');
+  const aiInput = $('#aiChatInput');
+  const aiMessages = $('#aiMessages');
+  const sendAiMsg = (text) => {
+    const clean = text.trim();
+    if (!clean || !aiMessages) return;
+    const p = getCurrentPalette();
+    const userEl = document.createElement('div');
+    userEl.className = 'ai-msg is-user';
+    userEl.innerHTML = `<div class="ai-bubble"></div>`;
+    userEl.querySelector('.ai-bubble').textContent = clean;
+    aiMessages.appendChild(userEl);
+    aiMessages.scrollTop = aiMessages.scrollHeight;
+
+    setTimeout(() => {
+      const botEl = document.createElement('div');
+      botEl.className = 'ai-msg is-bot';
+      botEl.innerHTML = `
+        <div class="ai-avatar">✦</div>
+        <div class="ai-bubble">
+          <details class="ai-thought">
+            <summary>Theme synced · ${p.name} (${state.mode})</summary>
+            <p>Applied <code>${p.modes[state.mode].primary}</code> primary &amp; <code>${p.modes[state.mode].bg}</code> canvas with AAA contrast.</p>
+          </details>
+          <p>${state.lang === 'zh' ? `已按「${p.nameZh}」为你生成可直接复用的组件规范，点击右上角「✦ 复制此 UI 提示词」即可带走完整代码提示词！` : `Generated with active "${p.name}" tokens — click "✦ Copy Prompt" above to reuse this layout in your own project.`}</p>
+        </div>
+      `;
+      aiMessages.appendChild(botEl);
+      aiMessages.scrollTop = aiMessages.scrollHeight;
+    }, 260);
+  };
+
+  aiForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!aiInput) return;
+    sendAiMsg(aiInput.value);
+    aiInput.value = '';
+  });
+  $$('#aiQuickChips [data-ai-prompt]').forEach((chip) => {
+    chip.addEventListener('click', () => sendAiMsg(chip.dataset.aiPrompt));
+  });
+  $('#aiNewChatBtn')?.addEventListener('click', () => {
+    if (aiMessages) aiMessages.innerHTML = '';
+    sendAiMsg(state.lang === 'zh' ? '使用当前主题创建一个新的设计系统组件' : 'Start a fresh design system thread with active theme');
+  });
+
+  // 2. E-Commerce Interactions (Panel F)
+  let bagCount = 1;
+  const bagBadge = $('#ecomBagBadge');
+  $$('.ecom-fav-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const liked = btn.classList.toggle('is-liked');
+      btn.textContent = liked ? '♥' : '♡';
+    });
+  });
+  $$('.ecom-sizes').forEach((group) => {
+    $$('.size-chip', group).forEach((chip) => {
+      chip.addEventListener('click', () => {
+        $$('.size-chip', group).forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+      });
+    });
+  });
+  $$('.ecom-add-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      bagCount += 1;
+      if (bagBadge) bagBadge.textContent = `🛍 Bag (${bagCount})`;
+      showToast(state.lang === 'zh' ? `✓ 已加入购物袋（共 ${bagCount} 件）` : `✓ Added to Bag (${bagCount} items)`);
+    });
+  });
+
+  // 3. Pricing Monthly / Yearly Toggle (Panel G)
+  $$('#billingToggle .widget-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      $$('#billingToggle .widget-pill').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const isYearly = btn.dataset.bill === 'yearly';
+      $$('.price-amount strong[data-m]').forEach((el) => {
+        el.textContent = `$${isYearly ? el.dataset.y : el.dataset.m}`;
+      });
+    });
+  });
+
+  // 4. Kanban Click-to-Advance (Panel H)
+  const kanbanBoard = $('#kanbanBoard');
+  if (kanbanBoard) {
+    const updateCounts = () => {
+      $$('.kanban-col', kanbanBoard).forEach((col) => {
+        const cnt = col.querySelector('.kanban-count');
+        const items = col.querySelectorAll('.kanban-card').length;
+        if (cnt) cnt.textContent = String(items);
+      });
+    };
+    kanbanBoard.addEventListener('click', (e) => {
+      const card = e.target.closest('.kanban-card');
+      if (!card) return;
+      const cols = $$('.kanban-col', kanbanBoard);
+      const curCol = card.closest('.kanban-col');
+      const nextIdx = (cols.indexOf(curCol) + 1) % cols.length;
+      cols[nextIdx].querySelector('.kanban-list')?.appendChild(card);
+      updateCounts();
+    });
+  }
+
+  // 5. Auth & Profile Interactions (Panel J)
+  $$('#authModeSwitch .widget-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      $$('#authModeSwitch .widget-pill').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const isSignup = btn.dataset.amode === 'signup';
+      const heading = $('#authHeading');
+      const submit = $('#authSubmitBtn');
+      if (heading) heading.textContent = isSignup ? 'Create your workspace' : 'Welcome back';
+      if (submit) submit.textContent = isSignup ? 'Create Account →' : 'Sign In →';
+    });
+  });
+
+  let following = false;
+  let followers = 4820;
+  $('#profileFollowBtn')?.addEventListener('click', (e) => {
+    following = !following;
+    followers += following ? 1 : -1;
+    e.currentTarget.textContent = following ? 'Following ✓' : 'Follow ＋';
+    e.currentTarget.classList.toggle('btn-primary', !following);
+    e.currentTarget.classList.toggle('btn-secondary', following);
+    const fEl = $('#profileFollowers');
+    if (fEl) fEl.textContent = followers.toLocaleString();
+  });
+}

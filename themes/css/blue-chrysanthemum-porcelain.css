@@ -1,0 +1,65 @@
+/* ============================================================================
+ * Floris UI v1.0.0 — Botanical Editorial CSS Variables
+ * Generated automatically from tokens/palettes.json. Do not edit by hand.
+ * ============================================================================ */
+
+/* --- Blue Chrysanthemum & Porcelain (青花靛蓝 · 冰蓝菊影) --- */
+[data-theme="blue-chrysanthemum-porcelain"],
+[data-theme="blue-chrysanthemum-porcelain"][data-mode="light"] {
+  color-scheme: light;
+  --floris-bg: #F6F2EB;
+  --floris-surface: #FFFFFF;
+  --floris-surface-alt: #F0EBE1;
+  --floris-surface-tint: #EAF1F8;
+  --floris-fg: #241812;
+  --floris-fg-muted: #5C4D43;
+  --floris-primary: #3D6FA6;
+  --floris-primary-fg: #FFFFFF;
+  --floris-secondary: #F2E2D4;
+  --floris-secondary-fg: #4A301F;
+  --floris-accent: #234224;
+  --floris-accent-soft: #7BA5CE;
+  --floris-accent-fg: #FFFFFF;
+  --floris-border: #DED6C8;
+  --floris-ring: #3D6FA6;
+  --floris-success: #2E6B47;
+  --floris-warning: #A87226;
+  --floris-danger: #B2433E;
+  --floris-swatch-porcelain-blue: #3D6FA6;
+  --floris-swatch-frost-sky-blue: #7BA5CE;
+  --floris-swatch-pine-needle-green: #234224;
+  --floris-swatch-warm-wall-peach: #E8C9AE;
+  --floris-swatch-porcelain-ivory: #F0EBE1;
+  --floris-swatch-walnut-wood: #6B472E;
+  --floris-swatch-dark-curtain-brown: #332118;
+}
+
+[data-theme="blue-chrysanthemum-porcelain"][data-mode="dark"] {
+  color-scheme: dark;
+  --floris-bg: #17120F;
+  --floris-surface: #211A16;
+  --floris-surface-alt: #2B231D;
+  --floris-surface-tint: #1D2733;
+  --floris-fg: #F3EFE7;
+  --floris-fg-muted: #B6ABA0;
+  --floris-primary: #7BA5CE;
+  --floris-primary-fg: #121820;
+  --floris-secondary: #38281D;
+  --floris-secondary-fg: #E8C9AE;
+  --floris-accent: #E8C9AE;
+  --floris-accent-soft: #3D6FA6;
+  --floris-accent-fg: #17120F;
+  --floris-border: #3B3028;
+  --floris-ring: #7BA5CE;
+  --floris-success: #6FBF8E;
+  --floris-warning: #E2AE61;
+  --floris-danger: #E07872;
+  --floris-swatch-porcelain-blue: #3D6FA6;
+  --floris-swatch-frost-sky-blue: #7BA5CE;
+  --floris-swatch-pine-needle-green: #234224;
+  --floris-swatch-warm-wall-peach: #E8C9AE;
+  --floris-swatch-porcelain-ivory: #F0EBE1;
+  --floris-swatch-walnut-wood: #6B472E;
+  --floris-swatch-dark-curtain-brown: #332118;
+}
+
