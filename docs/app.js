@@ -1,7 +1,8 @@
 import { PALETTES } from './data/palettes.js';
-import { getKitPromptSpec, initKitLibrary } from './kit-library.js?v=20261231g';
-import { getAnimPromptSpec, initAnimationsLab } from './animations-lab.js?v=20261231g';
-import { getMicroWidgetPromptSpec, initMicroWidgets } from './micro-widgets.js?v=20261231g';
+import { getKitPromptSpec, initKitLibrary } from './kit-library.js?v=20261231h';
+import { getAnimPromptSpec, initAnimationsLab } from './animations-lab.js?v=20261231h';
+import { getMicroWidgetPromptSpec, initMicroWidgets } from './micro-widgets.js?v=20261231h';
+import { getProShowcasePromptSpec, initProShowcases } from './pro-showcases.js?v=20261231h';
 
 const I18N = {
   en: {
@@ -1669,6 +1670,8 @@ function buildInteractionPrompt(key) {
   if (animSpec) return animSpec;
   const mwSpec = getMicroWidgetPromptSpec(key, p, state.lang);
   if (mwSpec) return mwSpec;
+  const proSpec = getProShowcasePromptSpec(key, p, state.lang);
+  if (proSpec) return proSpec;
   const l = p.modes.light;
   const d = p.modes.dark;
   const s = p.swatches;
@@ -3030,6 +3033,12 @@ function initMasterTabHub() {
     openPromptModal: openInteractionPromptModal,
   });
   initMicroWidgets({
+    showToast,
+    spawnParticleBurst,
+    openPromptModal: openInteractionPromptModal,
+  });
+  initProShowcases({
+    getCurrentPalette,
     showToast,
     spawnParticleBurst,
     openPromptModal: openInteractionPromptModal,
